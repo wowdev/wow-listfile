@@ -23726,6 +23726,12 @@
 3903204;SPELLS/Lightning_PreCast_Low_Hand_lod01.skin
 3903205;SPELLS/Lightning_PreCast_Low_Hand_lod02.skin
 3903481;spells/spiritarmor_impact_head_lod01.skin
+3903485;SPELLS/Cyclone_State_lod01.skin
+3903486;SPELLS/Cyclone_State_lod02.skin
+3903487;SPELLS/Cyclone_State_lod03.skin
+3903561;SPELLS/CycloneFire_State_lod01.skin
+3903562;SPELLS/CycloneFire_State_lod02.skin
+3903563;SPELLS/CycloneFire_State_lod03.skin
 3904394;SPELLS/LightningShield_Impact_Base_lod01.skin
 3904395;SPELLS/LightningShield_Impact_Base_lod02.skin
 3904396;SPELLS/LightningShield_Impact_Base_lod03.skin
@@ -23770,6 +23776,9 @@
 3908695;spells/earthshield_impact_base_lod01.skin
 3908696;spells/earthshield_impact_base_lod02.skin
 3908697;spells/earthshield_impact_base_lod03.skin
+3909468;SPELLS/CycloneEarth_State_lod01.skin
+3909469;SPELLS/CycloneEarth_State_lod02.skin
+3909470;SPELLS/CycloneEarth_State_lod03.skin
 3909480;SPELLS/DefensiveStance_Impact_Head_lod01.skin
 3909838;SPELLS/Moonfire_Impact_Base_lod01.skin
 3909839;SPELLS/Moonfire_Impact_Base_lod02.skin
@@ -28400,6 +28409,7 @@
 5204829;spells/FX_HoldingMeadMug_Aura_lod01.skin
 5204831;spells/FX_HoldingMeadMug_Aura_lod02.skin
 5204832;spells/FX_HoldingMeadMug_Aura_lod03.skin
+5205100;spells/Dust5A.blp
 5205102;spells/FX_TimeRiftSpawnFX_Impact00.skin
 5205103;spells/FX_TimeRiftSpawnFX_Impact_lod01.skin
 5205104;spells/FX_TimeRiftSpawnFX_Impact_lod02.skin
@@ -35009,6 +35019,7 @@
 7973180;SPELLS/CFX_Paladin_BlessedHammer_Missile_lod01.skin
 7973181;SPELLS/CFX_Paladin_BlessedHammer_Missile_lod02.skin
 7973182;SPELLS/CFX_Paladin_BlessedHammer_Missile_lod03.skin
+7975879;SPELLS/RIBBONBLUR1BEA_RED.blp
 7975937;SPELLS/footprint_horse_holy01_lod01.skin
 7975938;SPELLS/footprint_horse_holy01_lod02.skin
 7975939;SPELLS/footprint_horse_holy01_lod03.skin
@@ -35031,6 +35042,8 @@
 8025980;Spells/FX_MinibossDoorLockedFX_Aura_lod01.skin
 8025981;Spells/FX_MinibossDoorLockedFX_Aura_lod02.skin
 8025982;Spells/FX_MinibossDoorLockedFX_Aura_lod03.skin
+8026852;SPELLS/DefensiveStance_Impact_Head_lod02.skin
+8026853;SPELLS/DefensiveStance_Impact_Head_lod03.skin
 8026890;Spells/CFX_Hunter_ExplosiveShot_Hostile_TravelE.m2
 8027203;Spells/CFX_Hunter_ExplosiveShot_Hostile_TravelE00.skin
 8028434;Spells/FX_HexLordsDoom_Aura.m2

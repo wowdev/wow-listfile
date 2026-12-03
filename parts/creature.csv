@@ -64289,6 +64289,7 @@
 4628125;creature/saberon/saberon_lod01.skin
 4628126;creature/saberon/saberon_lod02.skin
 4628127;creature/saberon/saberon_lod03.skin
+4629137;creature/jormungar/Dust5A.blp
 4629138;creature/jormungar/dust1.blp
 4629140;creature/jormungar/OrbReflect.blp
 4629142;creature/jormungar/Frost3.blp
@@ -76369,6 +76370,7 @@
 6436485;Creature/GoblinBombBot/flare.blp
 6436487;Creature/GoblinBombBot/FirePlume64.blp
 6436489;Creature/GoblinBombBot/Shockwave10.blp
+6436491;Creature/GoblinBombBot/ToonSmoke16_2.blp
 6436495;Creature/GoblinBombBot/GoblinBombBot_lod01.skin
 6436499;Creature/GoblinBombBot/GoblinBombBot_lod02.skin
 6436502;Creature/GoblinBombBot/GoblinBombBot_lod03.skin
@@ -84334,6 +84336,12 @@
 8164328;Creature/HumanMalePeasant/HumanMalePeasant_lod01.skin
 8164329;Creature/HumanMalePeasant/HumanMalePeasant_lod02.skin
 8164330;Creature/HumanMalePeasant/HumanMalePeasant_lod03.skin
+8164529;creature/turalyon/turalyon1452-00.anim
+8164530;creature/turalyon/turalyon1206-00.anim
+8164531;creature/turalyon/turalyon1310-00.anim
+8164532;creature/turalyon/turalyon1314-00.anim
+8164533;creature/turalyon/turalyon1312-00.anim
+8164784;creature/turalyon/turalyon1194-01.anim
 8166881;Creature/OxHomeMount/OxHomeMount_Ox_Brown.blp
 8174052;Creature/Satyr/Satyr_lod01.skin
 8174054;Creature/Satyr/Satyr_lod02.skin
@@ -84408,6 +84416,11 @@
 8202258;Creature/VoidWalker/VoidWalker_lod01.skin
 8202259;Creature/VoidWalker/VoidWalker_lod02.skin
 8202261;Creature/VoidWalker/VoidWalker_lod03.skin
+8202288;Creature/Drogbar/Drogbar0097-00.anim
+8202289;Creature/Drogbar/Drogbar0098-00.anim
+8202290;Creature/Drogbar/Drogbar0100-00.anim
+8202291;Creature/Drogbar/Drogbar0101-00.anim
+8202292;Creature/Drogbar/Drogbar0096-00.anim
 8202368;Creature/AxolotlPetClassic/AxolotlPet_Emissive.blp
 8202369;Creature/AxolotlPetClassic/AxolotlPet_Emissive_Scroll.blp
 8202370;Creature/AxolotlPetClassic/AxolotlPetClassic.blp
@@ -84590,6 +84603,9 @@
 8313119;Creature/BookMountDrust/7fx_alphamask_glow_blue2.blp
 8313120;Creature/BookMountDrust/7FX_AlphaMask_FlairBlur_A23.blp
 8313122;Creature/BookMountDrust/energy1b_witchspiritcontrasthori_noalpha_stripe.blp
+8353031;Creature/RockFlayer/RockFlayer_lod01.skin
+8353032;Creature/RockFlayer/RockFlayer_lod02.skin
+8353033;Creature/RockFlayer/RockFlayer_lod03.skin
 8365196;Creature/DrakeMount/DrakeMount_LightBlueSaddle.blp
 8382513;Creature/DruidBear/DruidBear_Legacy_lod01.skin
 8382514;Creature/DruidBear/DruidBear_Legacy_lod02.skin
@@ -84685,6 +84701,9 @@
 8461365;Creature/IGC_1215_Zuljarra/IGC_1215_Zuljarra1454-15.anim
 8461367;Creature/IGC_1215_Zuljarra/IGC_1215_Zuljarra1454-16.anim
 8461369;Creature/IGC_1215_Zuljarra/IGC_1215_Zuljarra1454-17.anim
+8473219;Creature/ShaBoss_Fear/ShaBoss_Fear_lod01.skin
+8473220;Creature/ShaBoss_Fear/ShaBoss_Fear_lod02.skin
+8473221;Creature/ShaBoss_Fear/ShaBoss_Fear_lod03.skin
 8475793;Creature/WinterBroom/WinterBroom.m2
 8475795;Creature/WinterBroom/WinterBroom.blp
 8475797;Creature/WinterBroom/ember_chunky_blank_a.blp
@@ -84781,3 +84800,6 @@
 8569657;Creature/Goblin/GoblinShredder_lod01.skin
 8569658;Creature/Goblin/GoblinShredder_lod02.skin
 8569659;Creature/Goblin/GoblinShredder_lod03.skin
+8620783;Creature/LesserGronn/LesserGronn_lod01.skin
+8620811;Creature/LesserGronn/LesserGronn_lod02.skin
+8620813;Creature/LesserGronn/LesserGronn_lod03.skin
