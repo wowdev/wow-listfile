@@ -175240,6 +175240,8 @@
 8144712;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidUlatek_Wing2Q.blp
 8144713;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidUlatek_Wing3Q.blp
 8144714;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidUlatek_Wing4Q.blp
+8145405;Interface/ICONS/INV_LunarGoatMount.blp
+8145463;Interface/ICONS/INV_LunarGoatPet.blp
 8145465;Interface/ExtraButton/housing-extrabutton.blp
 8145759;Interface/AdventureMap/UlatekTemple/UlatekTemple_Taxi0.blp
 8145760;Interface/AdventureMap/UlatekTemple/UlatekTemple_Taxi1.blp
@@ -176614,6 +176616,7 @@
 8510332;Interface/ICONS/INV_Misc_BoundSilver.blp
 8510709;INTERFACE/CINEMATICS/FOR_160_CM.mp3
 8512555;Interface/AddOns/Blizzard_AchievementUI/Camelot/Blizzard_AchievementUI.lua
+8512877;Interface/ICONS/INV_ParrotMountInfinite.blp
 8516310;Interface/AddOns/Blizzard_LegacySystem/Blizzard_LegacyAchievementOverrides.lua
 8516311;Interface/AddOns/Blizzard_LoadLocale/enUS/LoadLocale.lua
 8516312;Interface/AddOns/Blizzard_LoadLocale/deDE/LoadLocale.lua
