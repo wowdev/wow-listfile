@@ -332748,6 +332748,7 @@
 7851599;Item/ObjectComponents/shield/shield_1h_outdoorazerite_c_01.m2
 7851612;item/objectcomponents/weapon/Offhand_1H_OutdoorAzerite_C_01.m2
 7851613;Item/ObjectComponents/weapon/mace_2h_outdoorazerite_c_01.m2
+7851614;Item/ObjectComponents/weapon/polearm_2h_outdoorazerite_c_01.m2
 7851616;item/objectcomponents/weapon/Staff_2H_OutdoorAzerite_C_01.m2
 7851617;item/objectcomponents/weapon/Firearm_2H_OutdoorAzerite_C_01.m2
 7851620;Item/ObjectComponents/weapon/sword_2h_outdoorazerite_c_0100.skin
@@ -340102,6 +340103,10 @@
 8146798;Item/ObjectComponents/head/helm_armor_baker_b_01_Ed_f_lod01.skin
 8146800;Item/ObjectComponents/head/helm_armor_baker_b_01_Ed_f_lod02.skin
 8146802;Item/ObjectComponents/head/helm_armor_baker_b_01_Ed_f_lod03.skin
+8147673;Item/ObjectComponents/weapon/polearm_2h_outdoorazerite_c_0100.skin
+8147674;Item/ObjectComponents/weapon/polearm_2h_outdoorazerite_c_01_lod01.skin
+8147675;Item/ObjectComponents/weapon/polearm_2h_outdoorazerite_c_01_lod02.skin
+8147676;Item/ObjectComponents/weapon/polearm_2h_outdoorazerite_c_01_lod03.skin
 8147924;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Bronze.blp
 8147928;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Red.blp
 8147929;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Silver.blp

@@ -310133,6 +310133,7 @@
 7736336;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_Decor_Chair_Porchswing01.m2
 7736337;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_Decor_Chair_Porchswing02.m2
 7736494;World/Expansion11/Doodads/Titan/ArmorReflect_Hard_BlueGreen.blp
+7736500;World/Expansion11/Doodads/Titan/blur_alpha.blp
 7738028;World/MapTextures/3077/3077_55_20_n.blp
 7738030;World/MapTextures/3077/3077_56_20_n.blp
 7738032;World/MapTextures/3077/3077_57_20_n.blp
@@ -310740,6 +310741,9 @@
 7827466;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_VenthyrDecor_Globe01_lod02.skin
 7827468;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_VenthyrDecor_Globe01_lod03.skin
 7828442;World/Expansion12/Doodads/Titan/wispymagic_vert_azeritemist_blue_128_greyrotate_blend.blp
+7828477;World/Expansion11/Doodads/Titan/8FX_Glow_Dot_Irregular_Round.blp
+7828479;World/Expansion11/Doodads/Titan/wispymagic_vert_azeritemist_blue_128_greyrotate_blend.blp
+7828483;World/Expansion11/Doodads/Titan/7FX_AlphaMask_Glow_Blend.blp
 7828484;World/Expansion11/Doodads/Titan/White8x8.blp
 7828749;World/MapTextures/3095/3095_30_26_n.blp
 7828751;World/MapTextures/3095/3095_31_26_n.blp
@@ -311726,6 +311730,7 @@
 7961722;world/generic/passivedoodads/oktoberfest/beerfest_banner03_lod01.skin
 7961725;world/generic/passivedoodads/oktoberfest/beerfest_banner03_lod02.skin
 7961727;world/generic/passivedoodads/oktoberfest/beerfest_banner03_lod03.skin
+7962347;World/Expansion11/Doodads/Titan/7fx_energyscroll_holy_desatbright.blp
 7964226;World/Generic/ActiveDoodads/SpellPortals/glowball.blp
 7964281;World/Kalimdor/MAURADON/PASSIVEDOODADS/SatyrHangingBraziers/glowball.blp
 7964282;World/Kalimdor/MAURADON/PASSIVEDOODADS/SatyrHangingBraziers/star5a.blp
@@ -312286,6 +312291,8 @@
 8107917;World/Azeroth/ELWYNN/PASSIVEDOODADS/Campfire/LavaLump2.blp
 8107923;World/Azeroth/ELWYNN/PASSIVEDOODADS/Campfire/ElwynnCampfire_lod03.skin
 8108012;World/DREAMING/PASSIVEDOODADS/TREES/waterfalldropssmall.blp
+8110968;World/Expansion11/Doodads/Titan/aura_square_b.blp
+8110971;World/Expansion11/Doodads/Titan/Glow128.blp
 8116217;World/Azeroth/BurningSteppes/PassiveDoodads/FallingEmbers/ember.blp
 8116229;World/Expansion10/Doodads/WildElves/11WE_WildElves_Navigation_RootPortal02.m2
 8116230;World/Expansion10/Doodads/WildElves/11WE_WildElves_Navigation_RootPortal0200.skin
@@ -313667,12 +313674,14 @@
 8595515;World/Expansion06/Doodads/Artifact/7AF_Paladin_Candelabra01_lod01.skin
 8595517;World/Expansion06/Doodads/Artifact/7AF_Paladin_Candelabra01_lod02.skin
 8595520;World/Expansion06/Doodads/Artifact/7AF_Paladin_Candelabra01_lod03.skin
+8596375;World/Expansion12/Doodads/Titan/8FX_Line_Soft.blp
 8597287;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfHatred01.m2
 8597288;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfHatred02.m2
 8597289;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfMalice01.m2
 8597290;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfMalice02.m2
 8597291;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfVengeance01.m2
 8597292;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfVengeance02.m2
+8597887;World/Expansion12/Doodads/Titan/7FX_EnergyScroll_Gray_Bright.blp
 8599981;World/MapTextures/3232/3232_24_19_n.blp
 8599983;World/MapTextures/3232/3232_25_19_n.blp
 8599985;World/MapTextures/3232/3232_26_19_n.blp
