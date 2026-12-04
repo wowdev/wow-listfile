@@ -76700,6 +76700,7 @@
 6693316;Creature/DimensiusBoss01/Gray_64.blp
 6693324;Creature/DimensiusBoss01/8FX_Fire_Toon_BW.blp
 6693329;Creature/DimensiusBoss01/7FX_Crystal_Geometric_Sharp.blp
+6693330;Creature/DimensiusBoss01/AlphaMask_CornerGradient.blp
 6693331;Creature/DimensiusBoss01/DimensiusBoss0100.skin
 6693332;Creature/DimensiusBoss01/DimensiusBoss01_lod01.skin
 6693333;Creature/DimensiusBoss01/DimensiusBoss01_lod02.skin
@@ -76853,6 +76854,7 @@
 6700567;Creature/VoidWraithBoss/grey50percentsquare16x16_a.blp
 6700569;Creature/VoidWraithBoss/7FX_AlphaMask_Glow_512_02.blp
 6700570;Creature/VoidWraithBoss/white_64.blp
+6700572;Creature/VoidWraithBoss/AlphaMask_CornerGradient.blp
 6700573;Creature/VoidWraithBoss/7FX_AlphaMask_Glow_Blue3.blp
 6700576;Creature/VoidWraithBoss/7FX_Crystal_Geometric_Small.blp
 6700578;Creature/VoidWraithBoss/7fx_alphamask_glow.blp
@@ -76861,6 +76863,7 @@
 6700585;Creature/IGC_Xalatath/grey50percentsquare16x16_a.blp
 6700587;Creature/IGC_Xalatath/7FX_AlphaMask_Glow_512_02.blp
 6700589;Creature/IGC_Xalatath/white_64.blp
+6700592;Creature/IGC_Xalatath/AlphaMask_CornerGradient.blp
 6700594;Creature/IGC_Xalatath/7FX_AlphaMask_Glow_Blue3.blp
 6700598;Creature/IGC_Xalatath/7FX_AlphaMask_Glow.blp
 6700602;Creature/IGC_Xalatath/7FX_Crystal_Geometric_Small.blp
@@ -76868,6 +76871,7 @@
 6700689;Creature/IGC_Xalatath2/grey50percentsquare16x16_a.blp
 6700690;Creature/IGC_Xalatath2/7FX_AlphaMask_Glow_512_02.blp
 6700691;Creature/IGC_Xalatath2/white_64.blp
+6700693;Creature/IGC_Xalatath2/AlphaMask_CornerGradient.blp
 6700694;Creature/IGC_Xalatath2/7FX_AlphaMask_Glow_Blue3.blp
 6700696;Creature/IGC_Xalatath2/7FX_AlphaMask_Glow.blp
 6700698;Creature/IGC_Xalatath2/7FX_Crystal_Geometric_Small.blp
@@ -76898,6 +76902,7 @@
 6707664;Creature/DimensiusBoss02/Gray_64.blp
 6707676;Creature/DimensiusBoss02/8FX_Fire_Toon_BW.blp
 6707686;Creature/DimensiusBoss02/7FX_Crystal_Geometric_Sharp.blp
+6707688;Creature/DimensiusBoss02/AlphaMask_CornerGradient.blp
 6707694;Creature/DimensiusBoss02/DimensiusBoss0200.skin
 6709879;Creature/PirateDragonMount/PirateDragonMount_Gear.blp
 6709881;Creature/PirateDragonMount/PirateDragonMount_Body.blp
@@ -77244,6 +77249,7 @@
 6789820;Creature/DimensiusBoss03/Gray_64.blp
 6789842;Creature/DimensiusBoss03/8FX_Fire_Toon_BW.blp
 6789857;Creature/DimensiusBoss03/7FX_Crystal_Geometric_Sharp.blp
+6789860;Creature/DimensiusBoss03/AlphaMask_CornerGradient.blp
 6789863;Creature/DimensiusBoss03/DimensiusBoss0300.skin
 6789866;Creature/DimensiusBoss03/DimensiusBoss03_lod01.skin
 6789869;Creature/DimensiusBoss03/DimensiusBoss03_lod02.skin
@@ -78018,6 +78024,7 @@
 6917001;Creature/RutaaniBirdMount/RutaaniBirdMount_lod03.skin
 6917792;Creature/DragonHawk2VoidMount/Smoke_Soft_01.blp
 6917794;Creature/DragonHawk2VoidMount/grey50percentsquare16x16_a.blp
+6917796;Creature/DragonHawk2VoidMount/AlphaMask_CornerGradient.blp
 6917797;Creature/DragonHawk2VoidMount/7FX_AlphaMask_Glow_Blue3.blp
 6917799;Creature/DragonHawk2VoidMount/7FX_AlphaMask_Glow.blp
 6917801;Creature/DragonHawk2VoidMount/white_64.blp
@@ -78073,16 +78080,19 @@
 6927196;Creature/BasiliskMount/BasaliskMount_Red.blp
 6927355;Creature/VoidWraithCaster/smoke_soft_01.blp
 6927357;Creature/VoidWraithCaster/grey50percentsquare16x16_a.blp
+6927360;Creature/VoidWraithCaster/AlphaMask_CornerGradient.blp
 6927361;Creature/VoidWraithCaster/7FX_AlphaMask_GlowBright.blp
 6927362;Creature/VoidWraithCaster/white_64.blp
 6927366;Creature/VoidWraithCaster/VoidWraithCaster0060-00.anim
 6927367;Creature/VoidWraithSoldier/smoke_soft_01.blp
 6927369;Creature/VoidWraithSoldier/grey50percentsquare16x16_a.blp
+6927372;Creature/VoidWraithSoldier/AlphaMask_CornerGradient.blp
 6927373;Creature/VoidWraithSoldier/7FX_AlphaMask_GlowBright.blp
 6927374;Creature/VoidWraithSoldier/white_64.blp
 6927378;Creature/VoidWraithSoldier/VoidWraithSoldier0060-00.anim
 6927379;Creature/VoidWraithMelee/smoke_soft_01.blp
 6927383;Creature/VoidWraithMelee/grey50percentsquare16x16_a.blp
+6927389;Creature/VoidWraithMelee/AlphaMask_CornerGradient.blp
 6927391;Creature/VoidWraithMelee/7FX_AlphaMask_GlowBright.blp
 6927393;Creature/VoidWraithMelee/white_64.blp
 6927400;Creature/VoidWraithMelee/VoidWraithMelee0060-00.anim
@@ -78378,6 +78388,7 @@
 7009256;Creature/Xalatath/Smoke_Soft_01.blp
 7009261;Creature/Xalatath/grey50percentsquare16x16_a.blp
 7009264;Creature/Xalatath/7FX_Crystal_Geometric_Small.blp
+7009273;Creature/Xalatath/AlphaMask_CornerGradient.blp
 7009276;Creature/Xalatath/7FX_AlphaMask_Glow.blp
 7009279;Creature/Xalatath/white_64.blp
 7009282;Creature/Xalatath/7FX_AlphaMask_Glow_Blue3.blp
@@ -80538,6 +80549,7 @@
 7377607;Creature/VoidWraithRaidBoss/white8x8.blp
 7377609;Creature/VoidWraithRaidBoss/gray_64.blp
 7377611;Creature/VoidWraithRaidBoss/armorreflect4.blp
+7377614;Creature/VoidWraithRaidBoss/AlphaMask_CornerGradient.blp
 7377616;Creature/VoidWraithRaidBoss/7FX_AlphaMask_GlowBright.blp
 7377618;Creature/VoidWraithRaidBoss/white_64.blp
 7377625;Creature/VoidWraithRaidBoss/7FX_AlphaMask_Glow_512_02.blp
@@ -82442,6 +82454,7 @@
 7648983;creature/chimera3mount/chimera3mount0099-00.anim
 7649150;Creature/VoidSurfboardMount/Smoke_Soft_01.blp
 7649152;Creature/VoidSurfboardMount/grey50percentsquare16x16_a.blp
+7649156;Creature/VoidSurfboardMount/AlphaMask_CornerGradient.blp
 7649157;Creature/VoidSurfboardMount/7fx_alphamask_glow_blue3.blp
 7649159;Creature/VoidSurfboardMount/7FX_AlphaMask_Glow.blp
 7649160;Creature/VoidSurfboardMount/White_64.blp
@@ -83685,6 +83698,7 @@
 7897000;Creature/BabyMurlocXalatath/7FX_AlphaMask_Glow_Blue3.blp
 7897001;Creature/BabyMurlocXalatath/T_VFX_Border_Circle_Shaded_orangeTint.blp
 7897004;Creature/BabyMurlocXalatath/7FX_Crystal_Geometric_Small.blp
+7897007;Creature/BabyMurlocXalatath/AlphaMask_CornerGradient.blp
 7897010;Creature/BabyMurlocXalatath/7FX_AlphaMask_Glow_Blue.blp
 7897011;Creature/BabyMurlocXalatath/7FX_AlphaMask_Glow_01.blp
 7897013;Creature/BabyMurlocXalatath/7FX_LightraysUp_Bright_NoBits.blp
