@@ -235086,6 +235086,9 @@
 8366919;spells/textures/textureblendset_4665_8366919.blp
 8366958;spells/textures/decal_775_8366958.blp
 8367005;models/item/unk_exp00_8367005/8367005.m2
+8367035;Sound/Creature/Dagran_Thaurissan_II/VO_1217_Dagran_Thaurissan_II_8367035.ogg
+8367038;Sound/Creature/Dagran_Thaurissan_II/VO_1217_Dagran_Thaurissan_II_8367038.ogg
+8367087;Sound/Creature/Dagran_Thaurissan_II/VO_1217_Dagran_Thaurissan_II_8367087.ogg
 8367110;World/WMO/autogen-names/unknown/7XP_SARGERASSWORD_ROCK01.blp
 8367111;World/WMO/autogen-names/unknown/19346_8367111.blp
 8367119;Sound/Creature/Lady_Jaina_Proudmoore/VO_1217_Lady_Jaina_Proudmoore_8367119.ogg
@@ -240217,8 +240220,16 @@
 8527091;Interface/Icons/Unknown_8527091.blp
 8527092;Interface/Icons/WarboundPackofVeteranPrismcrests_8527092.blp
 8527093;Interface/Icons/VenerableSatchelofVeteranPrismcrests_8527093.blp
+8527118;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527118.ogg
+8527131;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527131.ogg
 8527145;Sound/Creature/High_Exarch_Turalyon/VO_122_High_Exarch_Turalyon_8527145.ogg
+8527203;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527203.ogg
 8527206;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527206.ogg
+8527209;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527209.ogg
+8527215;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527215.ogg
+8527218;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527218.ogg
+8527227;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527227.ogg
+8527239;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8527239.ogg
 8527277;item/objectcomponents/collections/Leather_RaidDruidWorldsoul_D_01_Za_f_8527277.blp
 8527347;models/creature/unk_exp00_8527347/8527347.m2
 8527353;models/creature/unk_exp00_8527347/8527347_8527353.blp
