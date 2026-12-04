@@ -173257,6 +173257,7 @@
 8026887;Interface/ICONS/INV_Knife_1H_RaidWorldSoul_D_01.blp
 8027209;Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleAnimRadialProgressAPIDocumentation.lua
 8027272;Interface/ICONS/INV_FlyingSerpentMount_Black.blp
+8027274;Interface/ICONS/INV_FlyingSerpentMount_Purple.blp
 8027540;Interface/WorldMap/EasternKingdoms_c60/EasternKingdoms_c60_Highlight.blp
 8028501;Interface/ICONS/INV_ChameleonMount_Red.blp
 8028502;Interface/ICONS/INV_ChameleonMount_Blue.blp
@@ -175655,6 +175656,9 @@
 8147626;Interface/AddOns/Blizzard_StatusTrackingBar/Mainline/GameModeExpBar.xml
 8147627;Interface/AddOns/Blizzard_StatusTrackingBar/Mainline/GameModeExpBar.lua
 8147672;Interface/ICONS/INV_Polearm_2H_OutdoorAzerite_C_01.blp
+8147685;Interface/Icons/INV_Red_BabyGeodeWorm.blp
+8147686;Interface/Icons/INV_Teal_BabyGeodeWorm.blp
+8147687;Interface/Icons/INV_Yellow_BabyGeodeWorm.blp
 8147926;Interface/ICONS/INV_Shield_1H_RaidWorldSoul_D_01.blp
 8148139;Interface/WorldMap/MicroDungeon/Ulatek/Ulatek_Crypt_Denied/Ulatek_Crypt_Denied1.blp
 8148140;Interface/WorldMap/MicroDungeon/Ulatek/Ulatek_Crypt_Denied/Ulatek_Crypt_Denied10.blp
@@ -175716,6 +175720,7 @@
 8148196;Interface/WorldMap/MicroDungeon/Ulatek/Ulatek_Lost_Warrior_A/Ulatek_Lost_Warrior_A7.blp
 8148197;Interface/WorldMap/MicroDungeon/Ulatek/Ulatek_Lost_Warrior_A/Ulatek_Lost_Warrior_A8.blp
 8148198;Interface/WorldMap/MicroDungeon/Ulatek/Ulatek_Lost_Warrior_A/Ulatek_Lost_Warrior_A9.blp
+8152469;Interface/ICONS/INV_BabyManaWyrm_Azerite.blp
 8154509;Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraButton.lua
 8154510;Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraContainer.xml
 8154511;Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraContainer.toc
@@ -175841,6 +175846,9 @@
 8181802;Interface/AddOns/Blizzard_Collections/Camelot/Blizzard_Wardrobe.lua
 8181803;Interface/AddOns/Blizzard_Collections/Standard/Blizzard_Wardrobe.lua
 8186625;Interface/Glues/CharacterCreate/KioskModeScreenc60.blp
+8186657;Interface/Icons/INV_ShaleBatPet_Red.blp
+8186658;Interface/Icons/INV_ShaleBatPet_Teal.blp
+8186659;Interface/Icons/INV_ShaleBatPet_Yellow.blp
 8186664;INTERFACE/CINEMATICS/MDN_1210_URF.srt
 8187491;Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraContainerFrameProviders.lua
 8187492;Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraContainerGroups.lua
@@ -175957,6 +175965,7 @@
 8203343;Interface/AddOns/Blizzard_RestrictedAddOnEnvironment/SecureAuraHeader.lua
 8203344;Interface/AddOns/Blizzard_RestrictedAddOnEnvironment/SecureAuraHeader.xml
 8204654;Interface/ICONS/INV_Polearm_2H_RaidWorldSoul_D_01.blp
+8205256;Interface/ICONS/INV_Bow_1H_RaidWorldSoul_D_01.blp
 8205333;Interface/Glues/COMMON/Glues-WoW-ForeverLogo.blp
 8205428;Interface/AddOns/Blizzard_RaidFrame/Mainline/RaidFrameSocialView.xml
 8205429;Interface/AddOns/Blizzard_RaidFrame/Mainline/RaidFrameSocialView.lua
@@ -177150,6 +177159,10 @@
 8580582;Interface/ICONS/INV_Cape_Special_Domanaar_D_01.blp
 8580583;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_01.blp
 8580584;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_02.blp
+8580585;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_03.blp
+8580586;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_04.blp
+8580587;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_05.blp
+8580592;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_06.blp
 8580593;Interface/ICONS/INV_Belt_Armor_DomanaarCaster_C_01.blp
 8580594;Interface/ICONS/INV_Bracer_Armor_DomanaarCaster_C_01.blp
 8580595;Interface/ICONS/INV_Cape_Armor_DomanaarCaster_C_01.blp
