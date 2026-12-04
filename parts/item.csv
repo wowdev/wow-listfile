@@ -332243,6 +332243,7 @@
 7820119;Item/ObjectComponents/collections/mail_outdoorarathor_d_01_robe_Hr_m_lod01.skin
 7820120;Item/ObjectComponents/collections/mail_outdoorarathor_d_01_robe_Hr_m_lod02.skin
 7820121;Item/ObjectComponents/collections/mail_outdoorarathor_d_01_robe_Hr_m_lod03.skin
+7824922;Item/ObjectComponents/Weapon/Knife_1H_XalatathLegendary_D_01.m2
 7824923;Item/ObjectComponents/weapon/bow_2h_skybornec60_b_0100.skin
 7824924;Item/ObjectComponents/weapon/bow_2h_skybornec60_b_01_lod01.skin
 7824925;Item/ObjectComponents/weapon/bow_2h_skybornec60_b_01_lod02.skin
@@ -333118,6 +333119,10 @@
 7867937;Item/ObjectComponents/Weapon/Mace_1H_Badlands_C_01_lod01.skin
 7867938;Item/ObjectComponents/Weapon/Mace_1H_Badlands_C_01_lod02.skin
 7867939;Item/ObjectComponents/Weapon/Mace_1H_Badlands_C_01_lod03.skin
+7868269;Item/ObjectComponents/Weapon/Knife_1H_XalatathLegendary_D_0100.skin
+7868271;Item/ObjectComponents/Weapon/Knife_1H_XalatathLegendary_D_01_lod01.skin
+7868273;Item/ObjectComponents/Weapon/Knife_1H_XalatathLegendary_D_01_lod02.skin
+7868275;Item/ObjectComponents/Weapon/Knife_1H_XalatathLegendary_D_01_lod03.skin
 7868592;Item/ObjectComponents/head/helm_armor_venthyr_d_01_Za_f00.skin
 7868596;Item/ObjectComponents/head/helm_armor_venthyr_d_01_Za_f_lod01.skin
 7868597;Item/ObjectComponents/head/helm_armor_venthyr_d_01_Za_f_lod02.skin
@@ -334828,6 +334833,7 @@
 7902245;Item/ObjectComponents/weapon/axe_1h_taretha_c_01_lod02.skin
 7902249;Item/ObjectComponents/weapon/axe_1h_taretha_c_01_lod03.skin
 7914430;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_01.m2
+7914431;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_02.m2
 7926328;Item/ObjectComponents/collections/bracelete_armor_bracelet_c_01_Be_m.m2
 7926329;Item/ObjectComponents/collections/bracelete_armor_bracelet_c_01_Be_f.m2
 7926330;Item/ObjectComponents/collections/bracelete_armor_bracelet_c_01_Dr_m.m2
@@ -335029,6 +335035,10 @@
 7930138;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_01_lod01.skin
 7930140;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_01_lod02.skin
 7930143;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_01_lod03.skin
+7930268;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_0200.skin
+7930270;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_02_lod01.skin
+7930272;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_02_lod02.skin
+7930274;item/objectcomponents/weapon/Mace_1H_TitanForgemaster_D_02_lod03.skin
 7930276;item/objectcomponents/collections/Armor_HexLordMalacrass_D_01_Purple.blp
 7932330;Item/ObjectComponents/shoulder/shoulder_armor_bearloa_d_01_l00.skin
 7932335;Item/ObjectComponents/shoulder/shoulder_armor_bearloa_d_01_l_lod01.skin
