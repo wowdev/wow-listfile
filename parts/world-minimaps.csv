@@ -131913,6 +131913,7 @@
 7555051;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_012_01_01.blp
 7555125;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Tavern01_004_00_00.blp
 7555127;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Tavern02_003_00_00.blp
+7556202;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Community_Tavern01_002_00_00.blp
 7556206;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_002_02_00.blp
 7556208;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_002_02_01.blp
 7556210;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_002_00_02.blp
@@ -132054,6 +132055,7 @@
 7609057;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_015_01_00.blp
 7609059;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_015_00_01.blp
 7609061;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_015_01_01.blp
+7609111;World/Minimaps/WMO/Expansion11/Human/12HU_Human_Community_Tavern01_001_00_00.blp
 7636501;World/Minimaps/3001/map32_41.blp
 7646692;World/Minimaps/2970/map24_56.blp
 7646694;World/Minimaps/2970/map24_57.blp
@@ -132625,6 +132627,7 @@
 7727657;World/Minimaps/3062/map35_28.blp
 7727661;World/Minimaps/3062/map34_29.blp
 7727663;World/Minimaps/3062/map35_29.blp
+7728678;World/Minimaps/WMO/Expansion11/Human/12HU_Human_Community_TownHall01_001_00_00.blp
 7730676;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_016_00_00.blp
 7730678;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_016_01_00.blp
 7730680;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_016_00_01.blp
@@ -133064,6 +133067,7 @@
 7790494;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_019_00_00.blp
 7790496;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_020_00_00.blp
 7790498;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_021_00_00.blp
+7790502;World/Minimaps/WMO/Expansion11/Human/12HU_Human_Community_TownHall02_002_00_00.blp
 7790520;World/Minimaps/WMO/Expansion11/12XP_CorewayEntrance01_001_00_00.blp
 7790522;World/Minimaps/WMO/Expansion11/12XP_CorewayEntrance01_002_00_00.blp
 7790524;World/Minimaps/WMO/Expansion11/12XP_CorewayEntrance01_002_01_00.blp
@@ -133317,6 +133321,7 @@
 7819686;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_122_00_01.blp
 7819688;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_122_01_01.blp
 7819690;World/Minimaps/WMO/Expansion11/Exterior/Blockouts/12PH_Sanctum01_006_00_00.blp
+7819692;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Community_Sanctum02_004_00_00.blp
 7826116;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_011_03_00.blp
 7826118;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_011_03_01.blp
 7826120;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_011_03_02.blp
@@ -133463,6 +133468,8 @@
 7865065;World/Minimaps/3099/map33_31.blp
 7865071;World/Minimaps/3099/map33_32.blp
 7865077;World/Minimaps/3099/map33_33.blp
+7866827;World/Minimaps/WMO/Expansion11/Human/12HU_Human_Community_Mill01_000_00_00.blp
+7866847;World/Minimaps/WMO/Expansion11/Human/12HU_Human_Community_Mill03_000_00_00.blp
 7868325;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_004_00_01.blp
 7868327;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_008_00_00.blp
 7868329;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_Crypts01_009_00_00.blp
@@ -134137,6 +134144,7 @@
 8041490;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_068_01_00.blp
 8041492;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_068_00_01.blp
 8041494;World/Minimaps/WMO/Expansion11/Delves/12XP_DelveLabyrinthKindoJan01_068_01_01.blp
+8043560;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Community_Market02_000_00_00.blp
 8068754;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_053_02_00.blp
 8068756;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_053_00_01.blp
 8068758;World/Minimaps/WMO/Dungeon/Ulatek/12DU_Ulatek_Raid01_053_01_01.blp
@@ -134422,6 +134430,7 @@
 8301748;World/Minimaps/WMO/Expansion11/Troll/12TR_Ulatek_Tomb01_025_01_02.blp
 8301750;World/Minimaps/WMO/Expansion11/Troll/12TR_Ulatek_Tomb01_025_02_02.blp
 8301752;World/Minimaps/WMO/Expansion11/Troll/12TR_Amani_LabyrinthEntrance01_001_00_00.blp
+8301824;World/Minimaps/WMO/Expansion11/Orc/12OR_Orc_Community_Market01_000_00_00.blp
 8313138;World/Minimaps/3183/map29_31.blp
 8313140;World/Minimaps/3183/map30_31.blp
 8313142;World/Minimaps/3183/map29_32.blp
