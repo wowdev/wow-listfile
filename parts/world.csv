@@ -313326,6 +313326,7 @@
 8500445;world/expansion07/doodads/witch/8wi_witch_hangingeffigy05_lod02.skin
 8500449;world/expansion07/doodads/witch/8wi_witch_hangingeffigy05_lod03.skin
 8503096;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_Short01.m2
+8503098;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_LowLong01.m2
 8503915;World/Expansion11/Doodads/WorldCore/Smoke_Wispy_Mask_BlendAdd.blp
 8503918;World/Expansion11/Doodads/WorldCore/7fx_arcane_wisps_blank.blp
 8504504;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_Short0100.skin
@@ -313451,6 +313452,10 @@
 8517621;World/Expansion11/Doodads/PlayerHousing/12PH_8XP_Drustvar_Witch_GroundCrack01_Doodad01.m2
 8517635;World/Expansion11/Doodads/PlayerHousing/8fx_lightningcracks_noise_01.blp
 8517641;World/Expansion11/Doodads/PlayerHousing/12PH_8XP_Drustvar_Witch_GroundCrack01_Doodad0100.skin
+8518897;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_LowLong0100.skin
+8518898;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_LowLong01_lod01.skin
+8518899;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_LowLong01_lod02.skin
+8518900;World/Expansion10/Doodads/Earthen/11EA_Earthen_Special_Elevator_LowLong01_lod03.skin
 8519362;World/Expansion11/Doodads/PlayerHousing/12PH_Holiday_XMasGift01.m2
 8519363;World/Expansion11/Doodads/PlayerHousing/12PH_Holiday_XMasGift01_NoRibbon.m2
 8519364;World/Expansion11/Doodads/PlayerHousing/12PH_Holiday_XMasGift01_RibbonOnly.m2
