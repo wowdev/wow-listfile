@@ -176666,6 +176666,7 @@
 8343177;Interface/CHARACTERFRAME/TemporaryPortrait-Male-Troll_SD.blp
 8344036;Interface/CastingBar/UISwingTimerBar2xc60.blp
 8344057;Interface/CastingBar/UICastingBarFXc60.BLP
+8344622;Interface/ICONS/INV_FlyingGlassElementalAzeriteMount.blp
 8346410;Interface/AddOns/Blizzard_APIDocumentationGenerated/WeatherConstantsDocumentation.lua
 8346411;Interface/AddOns/Blizzard_APIDocumentationGenerated/WeatherScriptDocumentation.lua
 8346415;Interface/AddOns/Blizzard_WoWHackCharacterUI/Blizzard_CharacterListHeader.lua
@@ -177241,6 +177242,8 @@
 8653615;Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Camelot/CombatOverrides.lua
 8653616;Interface/AddOns/Blizzard_SocialUI/Camelot/SocialUITemplatesOverrides.lua
 8655055;Interface/AddOns/Blizzard_UIPanels_Game/Shared/QuestInfo.xml
+8655386;Interface/Icons/INV_CrystalGolemMount.blp
+8655391;Interface/Icons/INV_CrystalGolemMountNemesis.blp
 8655404;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.lua
 8655405;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml
 8657900;Interface/AddOns/Blizzard_UIErrorsFrame/UIErrorsFrame.xml
