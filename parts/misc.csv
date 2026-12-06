@@ -178841,6 +178841,32 @@
 3858388;textures/bakednpctextures/creaturedisplayextra-150932_hd.blp
 3858390;textures/bakednpctextures/creaturedisplayextra-150933_hd.blp
 3858895;DBFilesClient/SoulbindConduitRankProperties.db2
+3859096;Dungeons/Textures/10TI_Titan/10TI_Titan_Arches01.blp
+3859097;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone01.blp
+3859098;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim01.blp
+3859099;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim01.blp
+3859100;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim02.blp
+3859101;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim02.blp
+3859102;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim03.blp
+3859103;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone02.blp
+3859104;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco01.blp
+3859105;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim04.blp
+3859106;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone03.blp
+3859107;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone04.blp
+3859108;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim05.blp
+3859109;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalWindow01.blp
+3859110;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalWindow02.blp
+3859111;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim06.blp
+3859112;Dungeons/Textures/10TI_Titan/10TI_Titan_Pillar01.blp
+3859113;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone05.blp
+3859114;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco02.blp
+3859115;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall01.blp
+3859116;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone06.blp
+3859117;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone07.blp
+3859118;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone08.blp
+3859119;Dungeons/Textures/10TI_Titan/10TI_Titan_Metal01.blp
+3859120;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco03.blp
+3859121;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco04.blp
 3859401;tileset/expansion08/9mxt_dirt01_512.blp
 3859402;tileset/expansion08/9mxt_dirt01_512_h.blp
 3859403;tileset/expansion08/9mxt_dirt01_512_s.blp
@@ -178870,6 +178896,11 @@
 3874596;textures/bakednpctextures/e6ede22732390aa1552058689d07c430.blp
 3885172;textures/bakednpctextures/creaturedisplayextra-150938_hd.blp
 3885174;textures/bakednpctextures/creaturedisplayextra-150939_hd.blp
+3886757;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile01.blp
+3886758;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile02.blp
+3886759;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile03.blp
+3886760;Dungeons/Textures/10TI_Titan/10TI_Titan_Runes01.blp
+3886761;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone09.blp
 3886997;textures/bakednpctextures/creaturedisplayextra-150941_hd.blp
 3886999;textures/bakednpctextures/creaturedisplayextra-150942_hd.blp
 3887001;textures/bakednpctextures/creaturedisplayextra-150943_hd.blp
@@ -178881,6 +178912,8 @@
 3887333;xtextures/10_lava/fx_lava_specular.blp
 3887649;textures/bakednpctextures/creaturedisplayextra-150945_hd.blp
 3887651;textures/bakednpctextures/creaturedisplayextra-150946_hd.blp
+3888331;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim07.blp
+3888332;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile04.blp
 3888378;textures/bakednpctextures/creaturedisplayextra-150947_hd.blp
 3888632;xtextures/10_lava/fx_lava_deep_molten.blp
 3889597;textures/bakednpctextures/creaturedisplayextra-150948_hd.blp
@@ -178977,6 +179010,12 @@
 3922689;tileset/expansion09/10hgl_dirt01_512.blp
 3922690;tileset/expansion09/10hgl_dirt01_512_h.blp
 3922691;tileset/expansion09/10hgl_dirt01_512_s.blp
+3922869;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone10.blp
+3922870;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone11.blp
+3922871;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco05.blp
+3922872;Dungeons/Textures/10TI_Titan/10TI_Titan_Arches02.blp
+3922873;Dungeons/Textures/10TI_Titan/10TI_Titan_Arches03.blp
+3922874;Dungeons/Textures/10TI_Titan/10TI_Titan_Arches04.blp
 3923421;DBFilesClient/QuestXUiWidgetSet.db2
 3924072;character/kultiran/female/kultiranfemale1220-00.anim
 3924337;character/pandaren/male/pandarenmale1220-00.anim
@@ -179311,6 +179350,9 @@
 3948016;tileset/expansion08/9du_roadtile02_2048.blp
 3948017;tileset/expansion08/9du_roadtile02_2048_h.blp
 3948018;tileset/expansion08/9du_roadtile02_2048_s.blp
+3948180;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim08.blp
+3948181;Dungeons/Textures/10TI_Titan/10TI_Titan_Stairs01.blp
+3948182;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim09.blp
 3948185;textures/bakednpctextures/creaturedisplayextra-151081_hd.blp
 3948191;textures/bakednpctextures/creaturedisplayextra-151082_hd.blp
 3949326;Environments/ColorGrading/ColorGrading_9ori_mawtouchedsky.blp
@@ -179349,6 +179391,9 @@
 3996923;environments/stars/9maw_torghastraidsky01_lod02.skin
 3996924;environments/stars/9maw_torghastraidsky01_lod03.skin
 3997283;utils32/vivoxsdk.dll
+3997820;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim10.blp
+3997821;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim11.blp
+3997822;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone12.blp
 3997970;textures/bakednpctextures/creaturedisplayextra-151128_hd.blp
 3997973;utils32/wowvoiceproxyt.exe
 3997974;utils32/wowvoiceproxy.exe
@@ -179371,7 +179416,32 @@
 3999265;gametables/chancetospellcrit.txt
 3999684;textures/bakednpctextures/creaturedisplayextra-151132_hd.blp
 3999693;textures/bakednpctextures/creaturedisplayextra-151133_hd.blp
+4000237;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone13.blp
+4000238;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone14.blp
+4000239;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall02.blp
+4000240;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco01.blp
+4000241;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco02.blp
+4000242;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco03.blp
+4000243;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco04.blp
+4000244;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone15.blp
+4000245;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim03.blp
+4000246;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall03.blp
+4000247;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco05.blp
+4000248;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco06.blp
+4000249;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco07.blp
+4000250;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall04.blp
+4000251;Dungeons/Textures/10TI_Titan/10TI_Titan_Marble01.blp
+4000252;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile05.blp
+4000253;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall05.blp
+4000254;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall06.blp
+4000255;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco08.blp
+4000256;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco09.blp
+4000257;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco10.blp
+4000258;Dungeons/Textures/10TI_Titan/10TI_Titan_FloorDeco01.blp
+4000259;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco11.blp
 4000299;textures/bakednpctextures/creaturedisplayextra-151134.blp
+4000421;Dungeons/Textures/10TI_Titan/10TI_Titan_Pillar02.blp
+4000422;Dungeons/Textures/10TI_Titan/10TI_Titan_FloorDeco02.blp
 4006503;character/human/female/humanfemale_hd1220-00.anim
 4007143;DBFilesClient/GarrMission.scn
 4007145;DBFilesClient/PlayerCondition.scn
@@ -179685,6 +179755,13 @@
 4050498;World of Warcraft Classic Test.app/Contents/Resources/zh-Hans.lproj/InfoPlist.strings
 4050499;World of Warcraft Classic Test.app/Contents/Resources/en.lproj/InfoPlist.strings
 4050937;DBFilesClient/ItemDisplayInfoModelMatRes.db2
+4051376;Dungeons/Textures/10TI_Titan/10TI_Titan_Rubble01.blp
+4051377;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile06.blp
+4051378;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneDeco01.blp
+4051379;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneDeco02.blp
+4051380;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim04.blp
+4051381;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim05.blp
+4051382;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim06.blp
 4056282;environments/stars/9maw_sky_torghastraid_sylvanaschains01.m2
 4059613;tileset/expansion09/10dg_tile02_512.blp
 4059614;tileset/expansion09/10dg_tile02_512_h.blp
@@ -179714,8 +179791,16 @@
 4061324;tileset/expansion09/10hgl_mineralpool01_1024_h.blp
 4061325;tileset/expansion09/10hgl_mineralpool01_1024_s.blp
 4061370;textures/bakednpctextures/creaturedisplayextra-151159_hd.blp
+4061598;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim12.blp
+4061599;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim13.blp
+4061600;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim07.blp
+4061601;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim08.blp
+4061602;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco12.blp
+4061603;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco13.blp
+4061604;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim09.blp
 4062280;textures/bakednpctextures/creaturedisplayextra-151160_hd.blp
 4062285;textures/bakednpctextures/creaturedisplayextra-151161_hd.blp
+4064181;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneDeco03.blp
 4065278;DBFilesClient/UIDungeonScoreRarity.db2
 4067390;textures/bakednpctextures/creaturedisplayextra-151162.blp
 4067473;DBFilesClient/MythicPlusSeasonTrackedAffix.db2
@@ -179768,6 +179853,7 @@
 4093640;Shaders/Vertex/DefaultEngineToolsParticle_Internal.bls
 4093814;textures/bakednpctextures/creaturedisplayextra-151193.blp
 4094170;environments/stars/10CAN_ClearSky01.m2
+4094570;Dungeons/Textures/10TI_Titan/8KUL_Snow02_1024_h.blp
 4094669;particles/bloodspurts/glowball.blp
 4094670;particles/bloodspurts/starflash_grey.blp
 4094785;textures/bakednpctextures/creaturedisplayextra-151194_hd.blp
@@ -179798,6 +179884,7 @@
 4184492;Shaders/Vertex/DefaultEngineToolsMesh_Internal.bls
 4184494;Shaders/Pixel/DefaultEngineToolsMesh_Internal.bls
 4184531;textures/bakednpctextures/creaturedisplayextra-151200.blp
+4186569;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone16.blp
 4186620;environments/stars/9ori_sky01_lod01.skin
 4186621;environments/stars/9ori_sky01_lod02.skin
 4186622;environments/stars/9ori_sky01_lod03.skin
@@ -179819,6 +179906,8 @@
 4186821;utils/blizzardbrowser.app/contents/frameworks/blizzardbrowser helper (renderer).app/contents/macos/blizzardbrowser helper (renderer)
 4186822;utils/blizzardbrowser.app/contents/frameworks/blizzardbrowser helper (renderer).app/contents/resources/icon.icns
 4187224;Tileset/Terrain Cube Maps/TCM_10XP_IceReflect01.blp
+4188157;Dungeons/Textures/10TI_Titan/10TI_Titan_Metal02.blp
+4192843;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco14.blp
 4195187;DBFilesClient/ChrSelectBackgroundCDI.db2
 4196267;tileset/expansion09/10hgl_yellowgrass01_1024.blp
 4196268;tileset/expansion09/10hgl_yellowgrass01_1024_h.blp
@@ -179846,10 +179935,15 @@
 4210249;tileset/expansion09/10hgl_grass12_512.blp
 4210250;tileset/expansion09/10hgl_grass12_512_h.blp
 4210251;tileset/expansion09/10hgl_grass12_512_s.blp
+4211366;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim10.blp
+4211367;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco15.blp
+4211368;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco16.blp
 4211372;DBFilesClient/VoiceOverPriority.db2
 4212777;tileset/expansion09/10hgl_packedsnow01_1024.blp
 4212778;tileset/expansion09/10hgl_packedsnow01_1024_h.blp
 4212779;tileset/expansion09/10hgl_packedsnow01_1024_s.blp
+4213274;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim11.blp
+4213275;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone17.blp
 4213286;textures/bakednpctextures/creaturedisplayextra-151208_hd.blp
 4213396;Data/interface_vanilla/framexml/audiooptionspanels.xml
 4213397;Data/interface_tbc/addons/blizzard_sharedmapdataproviders/worldquestdataprovider.lua
@@ -180610,6 +180704,7 @@
 4366436;textures/bakednpctextures/creaturedisplayextra-151496.blp
 4366438;textures/bakednpctextures/creaturedisplayextra-151497.blp
 4366440;DBFilesClient/AuctionHouseCategory.db2
+4367173;Dungeons/Textures/10TI_Titan/10TI_Titan_Metal03.blp
 4373536;DBFilesClient/CraftingDifficulty.db2
 4373537;DBFilesClient/CraftingDifficultyQuality.db2
 4373538;DBFilesClient/CraftingQuality.db2
@@ -180632,6 +180727,9 @@
 4390038;textures/bakednpctextures/creaturedisplayextra-151507_hd.blp
 4390077;textures/bakednpctextures/creaturedisplayextra-151508_hd.blp
 4393232;textures/bakednpctextures/creaturedisplayextra-151510_hd.blp
+4393373;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile07.blp
+4393374;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneDeco04.blp
+4393375;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneDeco05.blp
 4394300;textures/bakednpctextures/creaturedisplayextra-151512.blp
 4394305;textures/bakednpctextures/creaturedisplayextra-151513.blp
 4394668;textures/bakednpctextures/creaturedisplayextra-151514.blp
@@ -180713,6 +180811,8 @@
 4416900;textures/bakednpctextures/creaturedisplayextra-151525_hd.blp
 4417213;textures/bakednpctextures/creaturedisplayextra-151526_hd.blp
 4417455;textures/bakednpctextures/creaturedisplayextra-151529_hd.blp
+4419055;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile08.blp
+4419056;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim14.blp
 4419098;character/dracthyr/dracthyrdragon0075-00.anim
 4419100;character/dracthyr/dracthyrdragon0113-00.anim
 4419647;shaders/compute/dx_5_0/cmaa2_computedispatchargs.bls
@@ -180758,6 +180858,10 @@
 4421513;character/dracthyr/dracthyrdragon0520-00.anim
 4421514;character/dracthyr/dracthyrdragon0518-00.anim
 4421563;textures/bakednpctextures/creaturedisplayextra-151535_hd.blp
+4423345;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone18.blp
+4423346;Dungeons/Textures/10TI_Titan/10TI_Titan_GreenMoss01.blp
+4423347;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile09.blp
+4423348;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone19.blp
 4423713;character/dracthyr/dracthyrdragon0097-00.anim
 4423714;character/dracthyr/dracthyrdragon0096-00.anim
 4423715;character/dracthyr/dracthyrdragon0098-00.anim
@@ -180767,6 +180871,8 @@
 4438864;environments/stars/10HGL_HighlandsSky01_lod02.skin
 4438867;environments/stars/10HGL_HighlandsSky01_lod03.skin
 4452078;DBFilesClient/ProfessionPropPoints.db2
+4467691;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim15.blp
+4467692;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim15_Mossy.blp
 4478659;textures/bakednpctextures/creaturedisplayextra-151537_hd.blp
 4479213;textures/bakednpctextures/creaturedisplayextra-151539_hd.blp
 4479377;textures/bakednpctextures/creaturedisplayextra-151541_hd.blp
@@ -180798,6 +180904,10 @@
 4479439;textures/bakednpctextures/creaturedisplayextra-151565_hd.blp
 4479441;textures/bakednpctextures/creaturedisplayextra-151566_hd.blp
 4479479;textures/bakednpctextures/creaturedisplayextra-151569.blp
+4484216;Dungeons/Textures/10TI_Titan/10TI_Titan_Tile10.blp
+4484217;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone20.blp
+4484218;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim12.blp
+4484219;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim13.blp
 4484252;textures/bakednpctextures/creaturedisplayextra-151571.blp
 4484255;textures/bakednpctextures/creaturedisplayextra-151573_hd.blp
 4484268;textures/bakednpctextures/creaturedisplayextra-151574.blp
@@ -180876,6 +180986,7 @@
 4496925;environments/stars/10HGL_TundraSky01_lod02.skin
 4496929;environments/stars/10HGL_TundraSky01_lod03.skin
 4496994;textures/bakednpctextures/creaturedisplayextra-151630_hd.blp
+4497418;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim14.blp
 4497645;textures/bakednpctextures/creaturedisplayextra-151643_hd.blp
 4497648;textures/bakednpctextures/creaturedisplayextra-151644_hd.blp
 4497837;textures/bakednpctextures/creaturedisplayextra-151646_hd.blp
@@ -181036,6 +181147,8 @@
 4511799;tileset/expansion09/10hgl_rubble01_512.blp
 4511800;tileset/expansion09/10hgl_rubble01_512_h.blp
 4511801;tileset/expansion09/10hgl_rubble01_512_s.blp
+4511804;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim15.blp
+4511805;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim16.blp
 4511912;textures/bakednpctextures/creaturedisplayextra-151789.blp
 4511917;textures/bakednpctextures/creaturedisplayextra-151790.blp
 4516748;textures/bakednpctextures/creaturedisplayextra-151799_hd.blp
@@ -181101,6 +181214,7 @@
 4524216;DBFilesClient/TraitCurrency.db2
 4524218;DBFilesClient/TraitTreeXTraitCurrency.db2
 4524402;textures/bakednpctextures/creaturedisplayextra-151858.blp
+4524711;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco17.blp
 4525118;textures/bakednpctextures/creaturedisplayextra-151859_hd.blp
 4525120;textures/bakednpctextures/creaturedisplayextra-151860_hd.blp
 4525367;xtextures/eternitywater/eternitywaterdiffuse_dark.blp
