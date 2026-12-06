@@ -219829,6 +219829,11 @@
 8076712;Sound/Spell/ObliterationRay_channelstart_loop_8076712.ogg
 8076714;Sound/Spell/ObliterationRay_channelstart_loop_8076714.ogg
 8076716;Sound/Spell/ObliterationRay_channelstart_loop_8076716.ogg
+8076760;Sound/Creature/Mobog/VO_1217_Mobog_8076760.ogg
+8076762;Sound/Creature/Mobog/VO_1217_Mobog_8076762.ogg
+8076764;Sound/Creature/Mobog/VO_1217_Mobog_8076764.ogg
+8076766;Sound/Creature/Mobog/VO_1217_Mobog_8076766.ogg
+8076768;Sound/Creature/Mobog/VO_1217_Mobog_8076768.ogg
 8076787;Sound/Creature/Mobog/VO_1217_Mobog_8076787.ogg
 8076789;Sound/Creature/Mobog/VO_1217_Mobog_8076789.ogg
 8076828;Sound/Creature/Granny_Greenthumb/VO_1217_Granny_Greenthumb_8076828.ogg
@@ -227644,6 +227649,11 @@
 8246335;Creature/CrystalGolemMount/CrystalGolemMount_8246335.blp
 8246336;models/unktextures/ArmorReflect_Hard_8246336.blp
 8246337;Creature/CrystalGolemMountNemesis/CrystalGolemMountNemesis_8246337.blp
+8247720;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247720.ogg
+8247721;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247721.ogg
+8247722;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247722.ogg
+8247723;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247723.ogg
+8247724;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247724.ogg
 8247859;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247859.ogg
 8247861;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247861.ogg
 8247862;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8247862.ogg
@@ -227764,6 +227774,8 @@
 8248719;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8248719.ogg
 8248733;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8248733.ogg
 8248736;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8248736.ogg
+8248800;Sound/Creature/Tyr/VO_122_Tyr_8248800.ogg
+8248801;Sound/Creature/Tyr/VO_122_Tyr_8248801.ogg
 8248852;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8248852.ogg
 8248858;Sound/Creature/Dagran_Thaurissan_II/VO_122_Dagran_Thaurissan_II_8248858.ogg
 8248861;Sound/Creature/High_Speaker_Brinthe/VO_122_High_Speaker_Brinthe_8248861.ogg
@@ -231106,7 +231118,8 @@
 8430744;models/creature/unk_exp00_8414734/8414734_lod02.skin
 8430745;models/creature/unk_exp00_8414734/8414734_lod03.skin
 8430976;models/world/unk_exp11_7557640/7557640_8430976.blp
-8432274;Sound/Creature/Ragnaros/VO_1217_Ragnaros_8432274.ogg
+8432270;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432270.ogg
+8432271;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432271.ogg
 8432279;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432279.ogg
 8432280;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432280.ogg
 8432281;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432281.ogg
