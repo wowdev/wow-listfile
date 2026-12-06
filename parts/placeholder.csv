@@ -65042,7 +65042,7 @@
 4684100;World/Expansion09/Doodads/Primalist/10PM_Primalist_ElementalCrack02_4684100.blp
 4684103;World/Expansion09/Doodads/Primalist/10PM_Primalist_ElementalCrack01_4684103.blp
 4684247;world/wmo/expansion09/NightElf/10NE_NightElf_WatchTower01_4684247.blp
-4684263;world/wmo/expansion09/NightElf/10NE_NightElf_WatchTower01_4684263.blp
+4684263;world/wmo/expansion09/NightElf/8swg_wall01_4684263.blp
 4684281;sound/creature/crabmount/crabmount_cast_oneshot_4684281.ogg
 4684283;sound/creature/crabmount/crabmount_cast_oneshot_4684283.ogg
 4684285;sound/creature/crabmount/crabmount_cast_oneshot_4684285.ogg
@@ -107050,7 +107050,7 @@
 5656373;spells/textures/textureblendset_1383_5656373.blp
 5656374;spells/textures/textureblendset_1383_5656374.blp
 5656493;models/unktextures/7fx_shockwave_holy_01_5656493.blp
-5656494;models/unktextures/Fire_Sparse_Pieces_5656494.blp
+5656494;models/unktextures/8des_sethraliss_fire01_5656494.blp
 5656495;models/unktextures/Dirt_Scroll_Wispy_firecloudtest_5656495.blp
 5656496;models/unktextures/draenei_wire_spark_5656496.blp
 5656497;models/unktextures/Ember_Offset_5656497.blp
@@ -143647,8 +143647,8 @@
 6433285;models/creature/unk_exp11_6433189/T_VFX_FLAR_BLUR_64.blp
 6433288;models/creature/unk_exp11_6433189/T_VFX_FLARE05_A.blp
 6433292;models/creature/unk_exp11_6433189/ShaHauntFlakes01_white.blp
-6433296;models/creature/unk_exp11_6433189/6433189_6433296.blp
-6433300;models/creature/unk_exp11_6433189/6433189_6433300.blp
+6433296;models/creature/unk_exp11_6433189/T_VFX_Smoke_C64.blp
+6433300;models/creature/unk_exp11_6433189/T_VFX_EXPLOSION01_ALPHA.blp
 6433304;models/creature/unk_exp11_6433189/T_VFX_HERO_AURA_01.blp
 6433308;models/creature/unk_exp11_6433189/T_VFX_FLARE05_DARK.blp
 6433313;models/creature/unk_exp11_6433189/T_VFX_SmokeAnim02_Blured.blp
