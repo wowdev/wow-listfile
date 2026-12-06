@@ -80189,6 +80189,7 @@
 3749505;World/WMO/Expansion08/Vampire/9VM_Vampire_Mausoleum01_000_lod3_l.blp
 3749506;World/WMO/Expansion08/Vampire/9VM_Vampire_Mausoleum01_000_lod3.wmo
 3749969;World/WMO/Dungeon/HallUldamanUprez/10DU_HallUldamanUprez_Main01.wmo
+3750077;World/WMO/Expansion11/Delves/COLOR_14.blp
 3750123;World/WMO/Dungeon/Torghast/9DU_Torghast_Main04_002.wmo
 3750127;World/WMO/Dungeon/Torghast/9DU_Torghast_Main04_003.wmo
 3750131;World/WMO/Dungeon/Torghast/9DU_Torghast_Main04_004.wmo
@@ -81300,6 +81301,7 @@
 3801422;world/wmo/expansion09/wildhammer/gryphonroost_000_lod1.wmo
 3801423;world/wmo/expansion09/wildhammer/gryphonroost_000_lod2.wmo
 3801425;world/wmo/expansion09/wildhammer/gryphonroost_000_lod3.wmo
+3802938;World/WMO/Expansion11/Earthen/BLACK_ALPHA.blp
 3802949;World/WMO/Expansion08/Human/9HU_Human_House01_001_lod1.blp
 3802950;World/WMO/Expansion08/Human/9HU_Human_House01_001_lod1_l.blp
 3802951;World/WMO/Expansion08/Human/9HU_Human_House01_001_lod2.blp
@@ -105374,6 +105376,7 @@
 5393245;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod1.blp
 5393246;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod2.blp
 5393247;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod3.blp
+5393248;World/WMO/Expansion11/Earthen/ORANGE.blp
 5393266;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod1.wmo
 5393267;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod2.wmo
 5393268;World/WMO/Expansion10/Exterior/11XT_Underground_Ceiling_Main01_006_lod3.wmo
@@ -110609,6 +110612,7 @@
 5716100;World/WMO/Expansion10/Karesh/11KRS_Ruins_AncientRuins23_Debris03_000_lod1.wmo
 5716101;World/WMO/Expansion10/Karesh/11KRS_Ruins_AncientRuins23_Debris03_000_lod2.wmo
 5716102;World/WMO/Expansion10/Karesh/11KRS_Ruins_AncientRuins23_Debris03_000_lod3.wmo
+5716112;World/WMO/Expansion11/Troll/Helm_Cloth_RaidPriestMythic_O_01_FX.blp
 5716113;World/WMO/Expansion10/Delves/11XP_ArathorZealots01_001_lod1.blp
 5716114;World/WMO/Expansion10/Delves/11XP_ArathorZealots01_001_lod1_l.blp
 5716115;World/WMO/Expansion10/Delves/11XP_ArathorZealots01_001_lod2.blp
@@ -116326,6 +116330,7 @@
 5946365;World/WMO/Expansion10/Goblin/11GO_Goblin_Conveyor_Room_01_004_lod2.wmo
 5946367;World/WMO/Expansion10/Goblin/11GO_Goblin_Conveyor_Room_01_006_lod1.wmo
 5946368;World/WMO/Expansion10/Goblin/11GO_Goblin_Conveyor_Room_01_006_lod2.wmo
+5946396;World/WMO/Expansion11/Troll/GREY_04.blp
 5946425;World/WMO/Expansion10/Goblin/11GO_Goblin_Depot_01_004.wmo
 5946489;World/Wmo/Expansion10/11XP_Anniversary_TransmogPlatform_01_000_lod1.blp
 5946490;World/Wmo/Expansion10/11XP_Anniversary_TransmogPlatform_01_000_lod2.blp
@@ -122707,6 +122712,7 @@
 6373532;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Stairs11_000_lod1_l.blp
 6373533;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Stairs11_000_lod2_l.blp
 6373534;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Stairs11_000_lod3_l.blp
+6373914;World/WMO/Expansion11/Exterior/Black64.blp
 6374500;World/WMO/Expansion11/Troll/12TR_Amani_Crypts05_002_lod1.blp
 6374502;World/WMO/Expansion11/Troll/12TR_Amani_Crypts05_002_lod2.blp
 6374504;World/WMO/Expansion11/Troll/12TR_Amani_Crypts05_002_lod3.blp
@@ -139738,7 +139744,6 @@
 7344884;World/WMO/Expansion11/Troll/12TR_Ulatek_Delve_Entrance01_001.wmo
 7344885;World/WMO/Expansion11/Troll/12TR_Ulatek_Delve_Entrance01_001_lod1.wmo
 7344886;World/WMO/Expansion11/Troll/12TR_Ulatek_Delve_Entrance01_001_lod2.wmo
-7345859;World/WMO/Expansion11/Troll/Helm_Cloth_RaidPriestMythic_O_01_FX.blp
 7348893;World/WMO/Expansion11/Exterior/12XT_CeilingRock16.wmo
 7348894;World/WMO/Expansion11/Exterior/12XT_CeilingRock17.wmo
 7348895;World/WMO/Expansion11/Exterior/12XT_CeilingRock18.wmo
@@ -154011,6 +154016,7 @@
 8354472;World/WMO/Expansion11/Exterior/12XT_RockCave03_001_lod1_l.blp
 8354473;World/WMO/Expansion11/Exterior/12XT_RockCave03_001_lod2_l.blp
 8354474;World/WMO/Expansion11/Exterior/12XT_RockCave03_001_lod3_l.blp
+8367110;World/WMO/Expansion11/Exterior/7XP_SARGERASSWORD_ROCK01.blp
 8367639;World/WMO/Dungeon/Abyssal_Maw/Abyssal_Maw_004_lod1.blp
 8367640;World/WMO/Dungeon/Abyssal_Maw/Abyssal_Maw_004_lod1_l.blp
 8367641;World/WMO/Dungeon/Abyssal_Maw/Abyssal_Maw_008_lod1.blp
