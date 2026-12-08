@@ -152305,8 +152305,11 @@
 7867304;World/WMO/Expansion11/PlayerHousing/Room/12PH_Option_Cosmetic_0_Generic22_000_lod2_e.blp
 7867305;World/WMO/Expansion11/PlayerHousing/Room/12PH_Option_Cosmetic_0_Generic22_000_lod3_e.blp
 7867306;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod1.blp
+7867307;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod1_e.blp
 7867308;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod2.blp
+7867309;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod2_e.blp
 7867310;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod3.blp
+7867311;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod3_e.blp
 7867312;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000.wmo
 7867313;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod1.wmo
 7867314;World/WMO/Expansion11/Exterior/12XT_AzeriteCrack01_000_lod2.wmo
@@ -154524,6 +154527,9 @@
 8532750;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_060.wmo
 8532751;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_061.wmo
 8532752;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_062.wmo
+8532753;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_063.wmo
+8532754;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_064.wmo
+8532755;World/WMO/Expansion11/Delves/12XP_WorldCoreDelve01_065.wmo
 8538555;World/WMO/Kalimdor/Buildings/OrcBarracks/AbandonedOrcBarracks_003_lod1.blp
 8538557;World/WMO/Kalimdor/Buildings/OrcBarracks/AbandonedOrcBarracks_003_lod2.blp
 8538558;World/WMO/Kalimdor/Buildings/OrcBarracks/AbandonedOrcBarracks_003_lod3.blp
