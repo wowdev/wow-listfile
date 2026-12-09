@@ -176781,6 +176781,7 @@
 8428219;Interface/EncounterJournal/UI-EJ-LOREBG-LairAzeriteBat.blp
 8428228;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-LairAzeriteBat.blp
 8428247;Interface/LFGFRAME/UI-LFG-BACKGROUND-LairAzeriteBat.blp
+8428262;interface/calendar/holidays/calendar_LairAzeriteBat.blp
 8429719;Interface/AddOns/Blizzard_Kiosk/ReadinessCheck.lua
 8429958;Interface/Scenarios/ScoreboardEvergreen.blp
 8430026;Interface/MacroFrame/MacroPopupc60.BLP
@@ -177173,6 +177174,7 @@
 8572874;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing2.blp
 8572875;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing3.blp
 8572876;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing4.blp
+8572877;interface/calendar/holidays/calendar_RaidAssaultOnWorldsoul.blp
 8572884;Interface/AddOns/Blizzard_ActionBar/Camelot/ActionButtonUtilOverrides.lua
 8573816;Interface/AddOns/Blizzard_LFGUtil/Shared/LFGVoiceChatUtil.lua
 8574653;Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingDecorModeSharedDocumentation.lua
