@@ -177068,6 +177068,7 @@
 8428321;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig2Q.blp
 8428322;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig3Q.blp
 8428325;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig4Q.blp
+8429054;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Lair_Azeritebat.blp
 8429719;Interface/AddOns/Blizzard_Kiosk/ReadinessCheck.lua
 8429958;Interface/Scenarios/ScoreboardEvergreen.blp
 8430026;Interface/MacroFrame/MacroPopupc60.BLP
@@ -177437,6 +177438,7 @@
 8450945;Interface/AddOns/Blizzard_Statistics/Camelot/StatisticsFrame.xml
 8452065;Interface/FrameGeneral/UINotificationFramec60.blp
 8452068;Interface/FrameGeneral/UINotificationFrame2xc60.blp
+8452460;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Zone_MantleVault.blp
 8453036;Interface/AddOns/Blizzard_FriendsFrame/Camelot/FriendsFrame.xml
 8453037;Interface/AddOns/Blizzard_FriendsFrame/Camelot/FriendsFrame.lua
 8453038;Interface/AddOns/Blizzard_GroupFinder_VanillaStyle/Mainline/Templates.lua
@@ -178001,6 +178003,7 @@
 8529191;Interface/AddOns/Blizzard_NewPlayerExperience/Mainline/Blizzard_TutorialKeyboardMouseFrame.xml
 8529192;Interface/AddOns/Blizzard_TutorialManager/Camelot/Blizzard_TutorialManagerOverrides.lua
 8531288;Interface/ICONS/INV_StegodonPrimalMount_Blue.blp
+8531387;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_CalibrationChamber.blp
 8531508;Interface/Buttons/TalkToMe_Listen.m2
 8531687;Interface/Buttons/TalkToMe_Listen00.skin
 8531689;Interface/Buttons/TalkToMe_Listen_lod01.skin
@@ -178103,6 +178106,7 @@
 8572056;Interface/ICONS/INV_Shoulder_Armor_Igneos_d_01.blp
 8572143;Interface/ICONS/INV_Shield_1H_Tough_C_01.blp
 8572716;Interface/ICONS/INV_Cape_Special_Tough_C_01.blp
+8572851;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Raid_AssaultOnWorldSoul.blp
 8572861;Interface/LFGFRAME/LFGIcon-RaidAssaultOnWorldsoul.blp
 8572862;Interface/EncounterJournal/UI-EJ-BACKGROUND-RaidAssaultOnWorldsoul.blp
 8572863;Interface/EncounterJournal/UI-EJ-LOREBG-RaidAssaultOnWorldsoul.blp

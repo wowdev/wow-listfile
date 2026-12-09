@@ -231058,7 +231058,6 @@
 8428260;item/objectcomponents/collections/Leather_RaidRogueWorldsoul_D_01_Be_m_8428260.blp
 8428261;item/objectcomponents/collections/Leather_RaidRogueWorldsoul_D_01_Be_m_8428261.blp
 8428342;Interface/Icons/Unknown_8428342.blp
-8429054;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_TheGearhold_8429054.blp
 8429426;Sound/Creature/Alexandre_Dozsenc/VO_1217_Alexandre_Dozsenc_8429426.ogg
 8429427;Sound/Creature/Alexandre_Dozsenc/VO_1217_Alexandre_Dozsenc_8429427.ogg
 8430095;models/unknown/unk_exp11_8430095/8430095.m2
@@ -231436,7 +231435,6 @@
 8452265;models/unknown/unk_exp11_8298774/8298774_lod02.skin
 8452269;models/unknown/unk_exp11_8298774/8298774_lod03.skin
 8452459;Interface/Icons/MantleVaultOutdoorActivities_8452459.blp
-8452460;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_TheMantleVault_8452460.blp
 8452596;models/unktextures/8FX_Fire_Toon_BW_8452596.blp
 8452614;World/WMO/autogen-names/thraegardungeon/20875_lightcookie_8452614.blp
 8452684;Sound/Creature/8032132/8032132_fidget6_8452684.ogg
@@ -234052,7 +234050,6 @@
 8530969;World/Kalimdor/FELWOOD/PASSIVEDOODADS/TREE/FelwoodTree06_8530969.blp
 8531194;World/Expansion08/Doodads/babylonzone/9pln_duckweed_B02_8531194.blp
 8531292;Housing/Icons/INV_8494572_8531292.blp
-8531387;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_CalibrationChamber_8531387.blp
 8531436;models/creature/unk_exp00_8531436/8531436.m2
 8531997;models/creature/unk_exp00_8531436/85314360069-00.anim
 8531998;models/creature/unk_exp00_8531436/853143600.skin
@@ -235335,7 +235332,6 @@
 8572715;Item/ObjectComponents/cape/cape_special_tough_c_01_8572715.blp
 8572717;Item/ObjectComponents/cape/cape_special_tough_c_01_8572717.blp
 8572718;Item/ObjectComponents/cape/cape_special_tough_c_01_8572718.blp
-8572851;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_TheWorldcore_8572851.blp
 8572854;Interface/Icons/Unknown_8572854.blp
 8573252;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Vanity01_8573252.blp
 8573254;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Vanity01_DyeColorMap_8573254.blp
@@ -235372,7 +235368,6 @@
 8573504;Housing/Icons/INV_7du_karazhanb_globe01_8573504.blp
 8573508;Housing/Icons/INV_8hu_kultiras_azeritebowl01_8573508.blp
 8573510;Housing/Icons/INV_8230080_8573510.blp
-8573785;models/item/unk_exp11_8573785/8573785.m2
 8573790;models/unknown/unk_exp11_8573790/8573790.m2
 8573823;models/unknown/unk_exp11_8546957/854695700.skin
 8574591;models/unknown/unk_exp11_8574591/8574591.m2
@@ -236916,7 +236911,7 @@
 8637080;Housing/Thumbnails/11EA_Earthen_StoneWall01_8637080.blp
 8637082;Housing/Thumbnails/11EA_Earthen_Rack03_8637082.blp
 8637083;Housing/Thumbnails/11EA_Earthen_BannerStanding03_8637083.blp
-8640992;models/item/unk_exp11_8573785/8573785_8640992.blp
+8640992;Item/ObjectComponents/Weapon/Sword_2H_Filigreed_C_01_8640992.blp
 8641653;models/unktextures/8und_sporebush01_8641653.blp
 8641906;World/Expansion03/Doodads/TwilightHammer/Lamps/TwilightsHammer_LampWall_01_8641906.blp
 8642059;models/unktextures/GREY_04_8642059.blp
@@ -237054,10 +237049,6 @@
 8647668;models/item/unk_exp11_8573785/8573785_8647668.blp
 8647669;models/item/unk_exp11_8573785/8573785_8647669.blp
 8647670;models/item/unk_exp11_8573785/8573785_8647670.blp
-8647698;models/item/unk_exp11_8573785/857378500.skin
-8647703;models/item/unk_exp11_8573785/8573785_lod01.skin
-8647707;models/item/unk_exp11_8573785/8573785_lod02.skin
-8647710;models/item/unk_exp11_8573785/8573785_lod03.skin
 8647987;models/creature/unk_exp11_8647987/8647987.m2
 8648083;models/unknown/unk_exp11_8648083/8648083.m2
 8648084;models/unknown/unk_exp11_8648084/8648084.m2
