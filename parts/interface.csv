@@ -177164,6 +177164,11 @@
 8572056;Interface/ICONS/INV_Shoulder_Armor_Igneos_d_01.blp
 8572143;Interface/ICONS/INV_Shield_1H_Tough_C_01.blp
 8572716;Interface/ICONS/INV_Cape_Special_Tough_C_01.blp
+8572861;Interface/LFGFRAME/LFGIcon-RaidAssaultOnWorldsoul.blp
+8572862;Interface/EncounterJournal/UI-EJ-BACKGROUND-RaidAssaultOnWorldsoul.blp
+8572863;Interface/EncounterJournal/UI-EJ-LOREBG-RaidAssaultOnWorldsoul.blp
+8572864;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-RaidAssaultOnWorldsoul.blp
+8572865;Interface/LFGFRAME/UI-LFG-BACKGROUND-RaidAssaultOnWorldsoul.blp
 8572884;Interface/AddOns/Blizzard_ActionBar/Camelot/ActionButtonUtilOverrides.lua
 8573816;Interface/AddOns/Blizzard_LFGUtil/Shared/LFGVoiceChatUtil.lua
 8574653;Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingDecorModeSharedDocumentation.lua
