@@ -176961,6 +176961,10 @@
 8500163;Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackCharacterStatsDocumentation.lua
 8500164;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Dungeon_Thraegar.blp
 8500167;Interface/LFGFRAME/LFGIcon-Dungeonthraegar.blp
+8500168;Interface/EncounterJournal/UI-EJ-BACKGROUND-DungeonThraegar.blp
+8500169;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-DungeonThraegar.blp
+8500170;Interface/EncounterJournal/UI-EJ-LOREBG-DungeonThraegar.blp
+8500171;Interface/LFGFRAME/UI-LFG-BACKGROUND-DungeonThraegar.blp
 8503321;Interface/PetStableFrame/HunterPetStable2xc60.blp
 8503326;Interface/PetStableFrame/HunterPetStablec60.blp
 8503523;Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackAppearanceDocumentation.lua
@@ -177231,6 +177235,7 @@
 8631109;Interface/AddOns/Blizzard_Game/Camelot/EventImplementationUtils.lua
 8631110;Interface/AddOns/Blizzard_Game/Mainline/EventImplementationUtils.lua
 8636940;Interface/AddOns/Blizzard_MainMenuBarBagButtons/Mainline/PvPTrinketHelpTip.lua
+8640601;Interface/Delves/122DelvesEntranceBackgrounds.BLP
 8640709;Interface/AddOns/Blizzard_APIDocumentationGenerated/ScriptErrorsDocumentation.lua
 8640710;Interface/AddOns/Blizzard_ScriptErrors/Blizzard_ScriptErrorsDisplayQueue.lua
 8642479;Interface/AddOns/Blizzard_Tutorials/Camelot/Blizzard_TutorialsOverrides.lua
