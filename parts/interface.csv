@@ -176630,8 +176630,12 @@
 8297216;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidKithix_Wing4Q.blp
 8297428;Interface/AddOns/Blizzard_QuestTimer/Classic/Blizzard_QuestTimerOverrides.lua
 8297429;Interface/AddOns/Blizzard_QuestTimer/Mainline/Blizzard_QuestTimerOverrides.lua
+8298492;Interface/QuestionFrame/Answer-Endeavor-Worldcore.blp
+8298493;Interface/QuestionFrame/Answer-Endeavor-Worldcore-large.blp
 8299907;Interface/AddOns/Blizzard_GenericTraitUI/WoWHack/Blizzard_GenericWoWHackTraitsLayouts.lua
 8300570;Interface/PlayerChoice/TaleboundCharacterSheetBackground.blp
+8300585;Interface/QuestionFrame/Answer-Endeavor-Dorn.blp
+8300586;Interface/QuestionFrame/Answer-Endeavor-Dorn-large.blp
 8308982;Interface/AddOns/Blizzard_APIDocumentationGenerated/InstanceRunSaveMgrConstantsDocumentation.lua
 8311977;Interface/CastingBar/UICastingBarc60.BLP
 8311982;Interface/CastingBar/UICastingBar2xc60.BLP
@@ -176955,6 +176959,8 @@
 8496375;Interface/AddOns/Blizzard_TokenUI/WoWHack/Blizzard_TokenUI.xml
 8496377;Interface/AddOns/Blizzard_UnitFrame/Mainline/BossFrame/BossFrameUtil.lua
 8500163;Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackCharacterStatsDocumentation.lua
+8500164;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Dungeon_Thraegar.blp
+8500167;Interface/LFGFRAME/LFGIcon-Dungeonthraegar.blp
 8503321;Interface/PetStableFrame/HunterPetStable2xc60.blp
 8503326;Interface/PetStableFrame/HunterPetStablec60.blp
 8503523;Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackAppearanceDocumentation.lua
@@ -176971,6 +176977,8 @@
 8510709;INTERFACE/CINEMATICS/FOR_160_CM.mp3
 8512555;Interface/AddOns/Blizzard_AchievementUI/Camelot/Blizzard_AchievementUI.lua
 8512877;Interface/ICONS/INV_ParrotMountInfinite.blp
+8516295;Interface/QuestionFrame/Answer-Endeavor-Nazjatar.blp
+8516296;Interface/QuestionFrame/Answer-Endeavor-Nazjatar-large.blp
 8516310;Interface/AddOns/Blizzard_LegacySystem/Blizzard_LegacyAchievementOverrides.lua
 8516311;Interface/AddOns/Blizzard_LoadLocale/enUS/LoadLocale.lua
 8516312;Interface/AddOns/Blizzard_LoadLocale/deDE/LoadLocale.lua
@@ -177261,6 +177269,7 @@
 8659081;Interface/AddOns/Blizzard_GamepadInputStack/Secure.lua
 8661284;Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitPredicatesDocumentation.lua
 8663743;Interface/AddOns/Blizzard_GamepadInputStack/InputSignalBinding.lua
+8666723;Interface/AddOns/Blizzard_EditMode/Camelot/EditModeSettingDisplayInfoOverrides.lua
 8666775;Interface/AddOns/Blizzard_Collections/Mainline/Blizzard_CollectionsTabs.xml
 8669762;Interface/AddOns/Blizzard_Settings_Shared/Controls/AddOnDisabledLabel.lua
 8669763;Interface/AddOns/Blizzard_Settings_Shared/Controls/AddOnDisabledLabel.xml
