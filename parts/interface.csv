@@ -176776,6 +176776,11 @@
 8427344;Interface/ICONS/INV_Helm_Leather_RaidRogueWorldsoul_D_01.blp
 8427345;Interface/ICONS/INV_Pant_Leather_RaidRogueWorldsoul_D_01.blp
 8427346;Interface/ICONS/INV_Shoulder_Leather_RaidRogueWorldsoul_D_01.blp
+8428176;Interface/LFGFRAME/LFGIcon-LairAzeriteBat.blp
+8428218;Interface/EncounterJournal/UI-EJ-BACKGROUND-LairAzeriteBat.blp
+8428219;Interface/EncounterJournal/UI-EJ-LOREBG-LairAzeriteBat.blp
+8428228;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-LairAzeriteBat.blp
+8428247;Interface/LFGFRAME/UI-LFG-BACKGROUND-LairAzeriteBat.blp
 8429719;Interface/AddOns/Blizzard_Kiosk/ReadinessCheck.lua
 8429958;Interface/Scenarios/ScoreboardEvergreen.blp
 8430026;Interface/MacroFrame/MacroPopupc60.BLP
