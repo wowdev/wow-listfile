@@ -177169,6 +177169,10 @@
 8572863;Interface/EncounterJournal/UI-EJ-LOREBG-RaidAssaultOnWorldsoul.blp
 8572864;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-RaidAssaultOnWorldsoul.blp
 8572865;Interface/LFGFRAME/UI-LFG-BACKGROUND-RaidAssaultOnWorldsoul.blp
+8572868;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing1.blp
+8572874;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing2.blp
+8572875;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing3.blp
+8572876;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidAssaultOnWorldsoul_Wing4.blp
 8572884;Interface/AddOns/Blizzard_ActionBar/Camelot/ActionButtonUtilOverrides.lua
 8573816;Interface/AddOns/Blizzard_LFGUtil/Shared/LFGVoiceChatUtil.lua
 8574653;Interface/AddOns/Blizzard_APIDocumentationGenerated/HousingDecorModeSharedDocumentation.lua
