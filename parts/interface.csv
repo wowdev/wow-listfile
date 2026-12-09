@@ -178122,6 +178122,8 @@
 8575111;Interface/Glues/COMMON/Glues-WoW-TaleboundLogo.blp
 8575208;Interface/AddOns/Blizzard_SharedTalentUI/WoWHack/Blizzard_WoWHackCharacterStats.lua
 8575547;Interface/ICONS/INV_Axe_1H_Tough_C_01.blp
+8577399;Interface/ICONS/INV_Hand_1H_Filigreed_C_01.blp
+8578168;Interface/ICONS/INV_Bow_2H_Filigreed_C_01.blp
 8578853;Interface/Splash/Splash1217.blp
 8580582;Interface/ICONS/INV_Cape_Special_Domanaar_D_01.blp
 8580583;Interface/ICONS/INV_Shoulder_Armor_Domanaar_C_01.blp
@@ -178199,6 +178201,8 @@
 8643789;Interface/ICONS/INV_Knife_1H_RaidWorldSoul_D_02.blp
 8647083;Interface/AddOns/Blizzard_APIDocumentationGenerated/LegacySystemDocumentation.lua
 8647084;Interface/AddOns/Blizzard_APIDocumentationGenerated/MawBuffsDocumentation.lua
+8647671;Interface/ICONS/INV_Sword_2H_Filigreed_C_01_Bronze.blp
+8647686;Interface/ICONS/INV_Sword_1H_Filigreed_C_01_Bronze.blp
 8648860;Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretTagConstantsDocumentation.lua
 8648861;Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabStrip.lua
 8648862;Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabStrip.xml

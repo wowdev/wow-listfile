@@ -65374,7 +65374,7 @@
 4742922;creature/terros/terros_lod07.skin
 4743155;Creature/MoleMount/Organic_Smooth.blp
 4743156;Creature/MoleMount/ArmorReflect4.blp
-4743157;Creature/MoleMount/MoleMount_CandleFlames.blp
+4743157;Creature/MoleMount/Candle_Flipbook.blp
 4743158;Creature/MoleMount/GenericGlow_Alpha_128.blp
 4743159;Creature/MoleMount/MoleMount00.skin
 4743160;Creature/MoleMount/MoleMount_lod01.skin
@@ -65384,10 +65384,10 @@
 4743165;Creature/MoleMount/MoleMount_Saddle_Blue.blp
 4743166;Creature/MoleMount/MoleMount_Saddle_Purple.blp
 4743167;Creature/MoleMount/MoleMount_Saddle_Red.blp
-4743168;Creature/MoleMount/MoleMount_Saddle_Black2.blp
-4743169;Creature/MoleMount/MoleMount_Saddle_Blue2.blp
-4743170;Creature/MoleMount/MoleMount_Saddle_Purple2.blp
-4743171;Creature/MoleMount/MoleMount_Saddle_Red2.blp
+4743168;Creature/MoleMount/MoleMountBasic_Saddle_Black.blp
+4743169;Creature/MoleMount/MoleMountBasic_Saddle_Blue.blp
+4743170;Creature/MoleMount/MoleMountBasic_Saddle_Purple.blp
+4743171;Creature/MoleMount/MoleMountBasic_Saddle_Red.blp
 4743193;Creature/MoleMount/MoleMount_Brown.blp
 4743194;Creature/MoleMount/MoleMount_Dark.blp
 4743195;Creature/MoleMount/MoleMount_Gray.blp
@@ -83057,6 +83057,8 @@
 7732137;Creature/CaveGiantCrystal/CaveGiantCrystal_lod01.skin
 7732139;Creature/CaveGiantCrystal/CaveGiantCrystal_lod02.skin
 7732142;Creature/CaveGiantCrystal/CaveGiantCrystal_lod03.skin
+7734052;Creature/MoleMount/MoleMount_Deepskar.blp
+7734053;Creature/MoleMount/MoleMount_Saddle_Deepskar.blp
 7734319;creature/salamanderwaterbaby/salamanderwaterbaby0100-00.anim
 7734320;creature/salamanderwaterbaby/salamanderwaterbaby0100-01.anim
 7734321;creature/salamanderwaterbaby/salamanderwaterbaby0101-00.anim
