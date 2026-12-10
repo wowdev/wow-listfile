@@ -177917,6 +177917,9 @@
 8505233;INTERFACE/CINEMATICS/FOR_160_CM_1280.avi
 8505234;INTERFACE/CINEMATICS/FOR_160_CM_1920.avi
 8505327;Interface/AddOns/Blizzard_APIDocumentationGenerated/MultiSelectUIDocumentation.lua
+8505328;Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelect.toc
+8505329;Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.xml
+8505330;Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua
 8506963;Interface/AddOns/Blizzard_GroupFinder_VanillaStyle/Blizzard_LFGVanilla_VoiceChat.lua
 8507400;Interface/AddOns/Blizzard_ProjectConstants/Camelot/ProjectConstants.lua
 8508140;Interface/Gamepad/GamepadPressAndHoldc60.blp
