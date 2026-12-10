@@ -184589,6 +184589,8 @@
 7436921;World/WMO/autogen-names/hyjalsummit/19601_001_lod3.wmo
 7436948;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_IBE01_Platform_Beam_7436948.blp
 7436955;World/WMO/autogen-names/hyjalsummit/19600_003.wmo
+7436956;World/WMO/autogen-names/hyjalsummit/19600_003_lod1.wmo
+7436957;World/WMO/autogen-names/hyjalsummit/19600_003_lod2.wmo
 7436979;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_IBE01_Platform_Circle_7436979.blp
 7436980;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_IBE01_Platform_S_7436980.blp
 7436983;World/Expansion11/Doodads/PlayerHousing/12PH_BloodElf_IBE01_Platform_L_7436983.blp
@@ -231263,7 +231265,6 @@
 8428259;item/objectcomponents/collections/Leather_RaidRogueWorldsoul_D_01_Be_m_8428259.blp
 8428260;item/objectcomponents/collections/Leather_RaidRogueWorldsoul_D_01_Be_m_8428260.blp
 8428261;item/objectcomponents/collections/Leather_RaidRogueWorldsoul_D_01_Be_m_8428261.blp
-8428342;Interface/Icons/Unknown_8428342.blp
 8429426;Sound/Creature/Alexandre_Dozsenc/VO_1217_Alexandre_Dozsenc_8429426.ogg
 8429427;Sound/Creature/Alexandre_Dozsenc/VO_1217_Alexandre_Dozsenc_8429427.ogg
 8430095;models/unknown/unk_exp11_8430095/8430095.m2
@@ -231641,7 +231642,6 @@
 8452263;models/unknown/unk_exp11_8298774/8298774_lod01.skin
 8452265;models/unknown/unk_exp11_8298774/8298774_lod02.skin
 8452269;models/unknown/unk_exp11_8298774/8298774_lod03.skin
-8452459;Interface/Icons/MantleVaultOutdoorActivities_8452459.blp
 8452596;models/unktextures/8FX_Fire_Toon_BW_8452596.blp
 8452614;World/WMO/autogen-names/thraegardungeon/20875_lightcookie_8452614.blp
 8452684;Sound/Creature/8032132/8032132_fidget6_8452684.ogg
@@ -233013,7 +233013,6 @@
 8499978;Sound/Creature/Sherpa/Sherpa_fidget_8499978.ogg
 8499980;Sound/Creature/Sherpa/Sherpa_fidget_8499980.ogg
 8499982;Sound/Creature/Sherpa/Sherpa_fidget_8499982.ogg
-8500165;Interface/Icons/PathoftheThraegarHunter_8500165.blp
 8500895;Housing/Thumbnails/8xp_holiday_orangebird01_8500895.blp
 8500896;Housing/Thumbnails/10XP_Xmaspresent01_8500896.blp
 8500897;Housing/Thumbnails/10XP_Xmaspresent02_8500897.blp
@@ -235544,7 +235543,6 @@
 8572715;Item/ObjectComponents/cape/cape_special_tough_c_01_8572715.blp
 8572717;Item/ObjectComponents/cape/cape_special_tough_c_01_8572717.blp
 8572718;Item/ObjectComponents/cape/cape_special_tough_c_01_8572718.blp
-8572854;Interface/Icons/Unknown_8572854.blp
 8573252;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Vanity01_8573252.blp
 8573254;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Vanity01_DyeColorMap_8573254.blp
 8573256;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Vanity01_DyeInfluenceMap_8573256.blp

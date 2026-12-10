@@ -177068,6 +177068,7 @@
 8428321;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig2Q.blp
 8428322;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig3Q.blp
 8428325;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_LairAzeriteBat_Wnig4Q.blp
+8428342;Interface/ICONS/INV_Achievement_Lair_AzeriteBat.blp
 8429054;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Lair_Azeritebat.blp
 8429719;Interface/AddOns/Blizzard_Kiosk/ReadinessCheck.lua
 8429958;Interface/Scenarios/ScoreboardEvergreen.blp
@@ -177438,6 +177439,7 @@
 8450945;Interface/AddOns/Blizzard_Statistics/Camelot/StatisticsFrame.xml
 8452065;Interface/FrameGeneral/UINotificationFramec60.blp
 8452068;Interface/FrameGeneral/UINotificationFrame2xc60.blp
+8452459;Interface/ICONS/INV_Achievement_Zone_MantleVault.blp
 8452460;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Zone_MantleVault.blp
 8453036;Interface/AddOns/Blizzard_FriendsFrame/Camelot/FriendsFrame.xml
 8453037;Interface/AddOns/Blizzard_FriendsFrame/Camelot/FriendsFrame.lua
@@ -177904,6 +177906,7 @@
 8496377;Interface/AddOns/Blizzard_UnitFrame/Mainline/BossFrame/BossFrameUtil.lua
 8500163;Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackCharacterStatsDocumentation.lua
 8500164;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Dungeon_Thraegar.blp
+8500165;Interface/ICONS/INV_Achievement_Dungeon_Thraegar.blp
 8500167;Interface/LFGFRAME/LFGIcon-Dungeonthraegar.blp
 8500168;Interface/EncounterJournal/UI-EJ-BACKGROUND-DungeonThraegar.blp
 8500169;Interface/EncounterJournal/UI-EJ-DUNGEONBUTTON-DungeonThraegar.blp
@@ -178110,6 +178113,7 @@
 8572143;Interface/ICONS/INV_Shield_1H_Tough_C_01.blp
 8572716;Interface/ICONS/INV_Cape_Special_Tough_C_01.blp
 8572851;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Raid_AssaultOnWorldSoul.blp
+8572854;Interface/ICONS/INV_Achievement_Raid_AssaultOnWorldSoul.blp
 8572861;Interface/LFGFRAME/LFGIcon-RaidAssaultOnWorldsoul.blp
 8572862;Interface/EncounterJournal/UI-EJ-BACKGROUND-RaidAssaultOnWorldsoul.blp
 8572863;Interface/EncounterJournal/UI-EJ-LOREBG-RaidAssaultOnWorldsoul.blp
