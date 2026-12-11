@@ -176002,6 +176002,7 @@
 8213197;Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintCollectionEntry.lua
 8214194;Interface/ICONS/INV_1215_Raid_Achievement_Kithix.blp
 8214195;Interface/EncounterJournal/UI-EJ-BOSS-Kithix.blp
+8215299;Interface/ICONS/INV_Polearm_2H_ThraegarHunter_D_01.blp
 8215416;Interface/Professions/ProfessionsFXLockpickingc60.blp
 8215421;Interface/Professions/ProfessionsFXResearchc60.blp
 8215423;Interface/Professions/ProfessionsFXPoisonsc60.blp
@@ -177218,7 +177219,15 @@
 8448187;Interface/WorldMap/WorldCore/DevouringIngress17.blp
 8448188;Interface/WorldMap/WorldCore/DevouringIngress18.blp
 8448189;Interface/WorldMap/WorldCore/DevouringIngress19.blp
+8448190;Interface/WorldMap/WorldCore/DevouringIngress2.blp
 8448191;Interface/WorldMap/WorldCore/DevouringIngress20.blp
+8448192;Interface/WorldMap/WorldCore/DevouringIngress3.blp
+8448193;Interface/WorldMap/WorldCore/DevouringIngress4.blp
+8448194;Interface/WorldMap/WorldCore/DevouringIngress5.blp
+8448195;Interface/WorldMap/WorldCore/DevouringIngress6.blp
+8448196;Interface/WorldMap/WorldCore/DevouringIngress7.blp
+8448197;Interface/WorldMap/WorldCore/DevouringIngress8.blp
+8448198;Interface/WorldMap/WorldCore/DevouringIngress9.blp
 8448199;Interface/WorldMap/WorldCore/EasternConduits1.blp
 8448200;Interface/WorldMap/WorldCore/EasternConduits10.blp
 8448201;Interface/WorldMap/WorldCore/EasternConduits11.blp
@@ -177284,6 +177293,7 @@
 8448273;Interface/WorldMap/WorldCore/InfiniteDeep17.blp
 8448274;Interface/WorldMap/WorldCore/InfiniteDeep18.blp
 8448275;Interface/WorldMap/WorldCore/InfiniteDeep19.blp
+8448276;Interface/WorldMap/WorldCore/InfiniteDeep2.blp
 8448277;Interface/WorldMap/WorldCore/InfiniteDeep20.blp
 8448278;Interface/WorldMap/WorldCore/InfiniteDeep21.blp
 8448279;Interface/WorldMap/WorldCore/InfiniteDeep22.blp
@@ -177294,6 +177304,7 @@
 8448284;Interface/WorldMap/WorldCore/InfiniteDeep27.blp
 8448285;Interface/WorldMap/WorldCore/InfiniteDeep28.blp
 8448286;Interface/WorldMap/WorldCore/InfiniteDeep29.blp
+8448287;Interface/WorldMap/WorldCore/InfiniteDeep3.blp
 8448288;Interface/WorldMap/WorldCore/InfiniteDeep30.blp
 8448289;Interface/WorldMap/WorldCore/InfiniteDeep31.blp
 8448290;Interface/WorldMap/WorldCore/InfiniteDeep32.blp
@@ -177304,9 +177315,15 @@
 8448295;Interface/WorldMap/WorldCore/InfiniteDeep37.blp
 8448296;Interface/WorldMap/WorldCore/InfiniteDeep38.blp
 8448297;Interface/WorldMap/WorldCore/InfiniteDeep39.blp
+8448298;Interface/WorldMap/WorldCore/InfiniteDeep4.blp
 8448299;Interface/WorldMap/WorldCore/InfiniteDeep40.blp
 8448300;Interface/WorldMap/WorldCore/InfiniteDeep41.blp
 8448301;Interface/WorldMap/WorldCore/InfiniteDeep42.blp
+8448302;Interface/WorldMap/WorldCore/InfiniteDeep5.blp
+8448303;Interface/WorldMap/WorldCore/InfiniteDeep6.blp
+8448304;Interface/WorldMap/WorldCore/InfiniteDeep7.blp
+8448305;Interface/WorldMap/WorldCore/InfiniteDeep8.blp
+8448306;Interface/WorldMap/WorldCore/InfiniteDeep9.blp
 8448307;Interface/WorldMap/WorldCore/PistonField1.blp
 8448308;Interface/WorldMap/WorldCore/PistonField10.blp
 8448309;Interface/WorldMap/WorldCore/PistonField11.blp
