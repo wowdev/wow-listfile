@@ -140436,7 +140436,7 @@
 6358716;Item/ObjectComponents/weapon/sword_1h_bloodelfdefense_c_01_6358716.blp
 6358721;Item/ObjectComponents/weapon/bow_1h_bloodelfdefense_c_01_6358721.blp
 6358729;models/unknown/unk_exp11_6357318/6357318_6358729.blp
-6358734;models/unknown/unk_exp11_6357318/6357318_6358734.blp
+6358734;tileset/terrain cube maps/tcm_243_s_6358734.blp
 6358739;models/unknown/unk_exp11_6357318/635731800.skin
 6358744;models/unknown/unk_exp11_6357318/6357318_lod01.skin
 6358749;models/unknown/unk_exp11_6357318/6357318_lod02.skin
@@ -158152,16 +158152,16 @@
 6889214;Spells/CFX_FungalGrowth_Aura_6889214.blp
 6889215;Spells/CFX_FungalGrowth_Aura_6889215.blp
 6889216;Spells/12FX_UlatekRaid_TheLostExplorers_FungalBurst_Cast_6889216.blp
-6889217;models/unknown/unk_exp11_6740074/6740074_6889217.blp
+6889217;spells/textures/spellchaineffect_8600_6889217.blp
 6889218;models/unknown/unk_exp11_6740074/6740074_6889218.blp
 6889219;Spells/FX_Infested_Aura_6889219.blp
 6889220;models/unknown/unk_exp11_6740074/6740074_6889220.blp
 6889221;models/unknown/unk_exp11_6740074/6740074_6889221.blp
 6889222;models/unknown/unk_exp11_6740074/6740074_6889222.blp
 6889223;models/unknown/unk_exp11_6740074/6740074_6889223.blp
-6889224;models/unknown/unk_exp11_6740074/6740074_6889224.blp
+6889224;spells/textures/spellchaineffect_8600_6889224.blp
 6889225;Spells/12FX_TheVoidspire_CrownoftheCosmos_UmbralTether_Missile_6889225.blp
-6889226;models/unknown/unk_exp11_6740074/6740074_6889226.blp
+6889226;spells/textures/spellchaineffect_8602_6889226.blp
 6889227;Spells/12FX_TheVoidspire_CrownoftheCosmos_UmbralTether_Missile_6889227.blp
 6889228;models/unknown/unk_exp11_6740074/674007400.skin
 6889230;Spells/11FX_VoidBarrierBreak01_6889230.blp
@@ -173478,7 +173478,7 @@
 7230439;Creature/TheLastArchitect/TheLastArchitect_7230439.blp
 7230943;models/world/unk_exp11_7076593/Smoke_Loose_02_256_Blend_Blur.blp
 7230944;models/world/unk_exp11_7076593/8FX_Painted_CloudScroll_04_Sparse.blp
-7230945;models/world/unk_exp11_7076593/7076593_7230945.blp
+7230945;spells/textures/textureblendset_5284_7230945.blp
 7230946;models/world/unk_exp11_7076593/7076593_7230946.blp
 7230947;models/world/unk_exp11_7076593/grey50percentsquare16x16_a.blp
 7230948;models/world/unk_exp11_7076593/7FX_Starfield_Dark_A.blp
@@ -186475,7 +186475,7 @@
 7469348;models/world/unk_exp11_7300897/7300897_7469348.blp
 7469350;models/world/unk_exp11_7300897/7300897_7469350.blp
 7469351;models/world/unk_exp11_7300897/7300897_7469351.blp
-7469353;models/world/unk_exp11_7300897/7300897_7469353.blp
+7469353;spells/textures/spellchaineffect_9102_7469353.blp
 7469355;models/world/unk_exp11_7300897/8FX_Painted_CloudScroll_04_Sparse.blp
 7469357;models/world/unk_exp11_7300897/7300897_7469357.blp
 7469359;models/world/unk_exp11_7300897/8fx_cloud_gradient.blp
@@ -190457,7 +190457,7 @@
 7506675;models/world/unk_exp11_7506544/7506544_7506675.blp
 7506676;models/world/unk_exp11_7506544/7506544_7506676.blp
 7506677;models/world/unk_exp11_7506544/7506544_7506677.blp
-7506678;models/world/unk_exp11_7506544/7506544_7506678.blp
+7506678;spells/textures/textureblendset_7044_7506678.blp
 7506679;models/world/unk_exp11_7506544/7506544_7506679.blp
 7506680;models/world/unk_exp11_7506544/750654400.skin
 7506681;models/world/unk_exp11_7506544/7506544_lod01.skin
@@ -210036,7 +210036,7 @@
 7851067;models/world/unk_exp11_7786725/7786725_7851067.blp
 7851071;models/world/unk_exp11_7786725/7786725_7851071.blp
 7851073;models/world/unk_exp11_7786725/7786725_7851073.blp
-7851076;models/world/unk_exp11_7786725/7786725_7851076.blp
+7851076;spells/textures/spellchaineffect_9465_7851076.blp
 7851079;models/world/unk_exp11_7786725/7786725_7851079.blp
 7851081;models/world/unk_exp11_7786725/7786725_7851081.blp
 7851083;models/unknown/unk_exp11_7710149/7710149_7851083.blp
@@ -211732,7 +211732,6 @@
 7880363;models/unknown/unk_exp11_7864760/8FX_General_WindTile_B_Arcane_BA.blp
 7880364;models/unknown/unk_exp11_7864760/7864760_7880364.blp
 7880365;models/unknown/unk_exp11_7864760/7864760_7880365.blp
-7880366;models/unknown/unk_exp11_7864760/White8x8.blp
 7880367;models/unknown/unk_exp11_7864760/11FX_Arcane_Flare_Blues.blp
 7880368;models/unknown/unk_exp11_7864760/ArmorReflect4.blp
 7880369;models/unknown/unk_exp11_7864760/7864760_7880369.blp
@@ -222760,7 +222759,7 @@
 8118719;Spells/FX_FangsoftheCrucible_Aura_8118719.blp
 8118720;models/world/unk_exp11_7850883/7850883_8118720.blp
 8118724;models/unknown/unk_exp11_8060390/806039000.skin
-8118725;models/unknown/unk_exp11_8060374/8060374_8118725.blp
+8118725;spells/textures/textureblendset_6002_8118725.blp
 8118728;models/unknown/unk_exp11_8060376/806037600.skin
 8118785;models/unknown/unk_exp11_8060374/806037400.skin
 8118786;models/unknown/unk_exp11_8060375/806037500.skin
@@ -224898,7 +224897,6 @@
 8166296;models/unktextures/Fire_SmokeFire_YellowRedDesat_AlphaLift_8166296.blp
 8166297;models/unktextures/white32_8166297.blp
 8166301;models/unktextures/7fx_heroaura_shadowflame52_vertical_8166301.blp
-8166390;models/world/unk_exp11_8159789/wispymagic_necro_alift.blp
 8166393;models/world/unk_exp11_8159789/7FX_LightraysUp_Bright.blp
 8166395;models/world/unk_exp11_8159789/8159789_8166395.blp
 8166398;models/world/unk_exp11_8159789/wispymagic_necro_thin_a.blp
@@ -227460,7 +227458,6 @@
 8211053;models/creature/unk_exp11_8174029/8174029_lod03.skin
 8211110;World/Expansion10/Doodads/Goblin/11GO_Goblin_Sign02_8211110.blp
 8211401;World/WMO/Expansion12/Titan/13TI_Titan_WorldCorePlatform01_8211401.blp
-8212818;models/item/unk_exp11_8212818/8212818.m2
 8212822;World/Expansion10/Doodads/Goblin/11GO_Goblin_Sign03_8212822.blp
 8212935;World/Expansion11/Doodads/PlayerHousing/12PH_Goblin_Sign04_8212935.blp
 8212936;World/Expansion10/Doodads/Goblin/11GO_Goblin_Sign04_8212936.blp
@@ -227551,10 +227548,6 @@
 8214277;World/Expansion11/Doodads/Dungeon/12DU_worldsoul_crystal_door_03_8214277.blp
 8215274;item/objectcomponents/weapon/Polearm_2H_ThraegarHunter_D_01_8215274.blp
 8215275;item/objectcomponents/weapon/Polearm_2H_ThraegarHunter_D_01_8215275.blp
-8215287;models/item/unk_exp11_8212818/821281800.skin
-8215290;models/item/unk_exp11_8212818/8212818_lod01.skin
-8215293;models/item/unk_exp11_8212818/8212818_lod02.skin
-8215296;models/item/unk_exp11_8212818/8212818_lod03.skin
 8215447;Spells/7fx_energyscroll_holy_dull_8215447.blp
 8215448;Spells/12FX_WorldSoul01_8215448.blp
 8215449;Spells/fb_azeriteshimmer_colored_ba_512x256_8215449.blp
@@ -233617,7 +233610,6 @@
 8516076;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_8516076.blp
 8516094;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_8516094.blp
 8516132;Interface/Icons/ForgingStrike_8516132.blp
-8516229;models/item/unk_exp11_8516229/8516229.m2
 8516239;models/world/unk_exp00_8202386/8202386_8516239.blp
 8516240;models/world/unk_exp00_8202386/White8x8.blp
 8516241;models/world/unk_exp00_8202386/Ember_Offset_Streak.blp

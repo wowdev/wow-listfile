@@ -313787,6 +313787,7 @@
 8493883;World/Expansion10/Doodads/Arathor/11AT_Arathor_Furniture_LargeKitchenShelf01_lod01.skin
 8493887;World/Expansion10/Doodads/Arathor/11AT_Arathor_Furniture_LargeKitchenShelf01_lod02.skin
 8493891;World/Expansion10/Doodads/Arathor/11AT_Arathor_Furniture_LargeKitchenShelf01_lod03.skin
+8494572;World/Expansion11/Doodads/PlayerHousing/9pln_duckweed_B02.m2
 8495900;world/expansion07/doodads/8xp_holiday_orangebird01_lod01.skin
 8495903;world/expansion07/doodads/8xp_holiday_orangebird01_lod02.skin
 8495906;world/expansion07/doodads/8xp_holiday_orangebird01_lod03.skin
@@ -314013,6 +314014,7 @@
 8529020;World/Expansion11/Doodads/Dungeon/12DU_WorldCore_Navigation_TrueTitanDoor02_lod02.skin
 8529025;World/Expansion11/Doodads/Dungeon/12DU_WorldCore_Navigation_TrueTitanDoor02_lod03.skin
 8530970;World/Kalimdor/FELWOOD/PASSIVEDOODADS/TREE/PartRock.blp
+8531196;World/Expansion11/Doodads/PlayerHousing/9pln_duckweed_B0200.skin
 8533601;World/Generic/ActiveDoodads/InstancePortal/White8x8.blp
 8537949;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Lockbox0100.skin
 8537951;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_Lockbox01_lod01.skin
@@ -314157,6 +314159,16 @@
 8595517;World/Expansion06/Doodads/Artifact/7AF_Paladin_Candelabra01_lod02.skin
 8595520;World/Expansion06/Doodads/Artifact/7AF_Paladin_Candelabra01_lod03.skin
 8596375;World/Expansion12/Doodads/Titan/8FX_Line_Soft.blp
+8596504;World/Expansion11/Doodads/PlayerHousing/6dr_Draenei_chair01.m2
+8596506;World/Expansion11/Doodads/PlayerHousing/7vr_Vrykul_chair03.m2
+8597199;World/Expansion11/Doodads/PlayerHousing/6dr_Draenei_chair0100.skin
+8597200;World/Expansion11/Doodads/PlayerHousing/6dr_Draenei_chair01_lod01.skin
+8597203;World/Expansion11/Doodads/PlayerHousing/6dr_Draenei_chair01_lod02.skin
+8597205;World/Expansion11/Doodads/PlayerHousing/6dr_Draenei_chair01_lod03.skin
+8597210;World/Expansion11/Doodads/PlayerHousing/7vr_Vrykul_chair0300.skin
+8597211;World/Expansion11/Doodads/PlayerHousing/7vr_Vrykul_chair03_lod01.skin
+8597212;World/Expansion11/Doodads/PlayerHousing/7vr_Vrykul_chair03_lod02.skin
+8597213;World/Expansion11/Doodads/PlayerHousing/7vr_Vrykul_chair03_lod03.skin
 8597287;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfHatred01.m2
 8597288;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfHatred02.m2
 8597289;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_CryOfMalice01.m2
