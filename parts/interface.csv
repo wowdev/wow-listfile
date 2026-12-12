@@ -177706,6 +177706,7 @@
 8470470;Interface/AddOns/Blizzard_Collections/Shared/Blizzard_CollectionsConstants.lua
 8470471;Interface/AddOns/Blizzard_UIPanels_Game/Camelot/DressUpFramesOverrides.lua
 8471235;Interface/ICONS/INV_Shield_1H_RaidWorldSoul_D_02.blp
+8471828;Interface/ICONS/INV_122_Lair_Gearhold_Screechmaw.blp
 8471829;Interface/ICONS/INV_122_Raid_WorldCore_AzeriteElemental.blp
 8471830;Interface/ICONS/INV_122_Raid_WorldCore_EchoOfArchaedas.blp
 8471831;Interface/ICONS/INV_122_Raid_WorldCore_ForgewatcherExcudis.blp
@@ -177721,6 +177722,7 @@
 8471848;Interface/EncounterJournal/UI-EJ-BOSS_Kethrezar.blp
 8471849;Interface/EncounterJournal/UI-EJ-BOSS_Monokk.blp
 8471850;Interface/EncounterJournal/UI-EJ-BOSS_Oracle.blp
+8471851;Interface/EncounterJournal/UI-EJ-BOSS_Screechmaw.blp
 8471853;Interface/EncounterJournal/UI-EJ-BOSS_Vixiliath.blp
 8472160;Interface/AddOns/Blizzard_UnitFrame/Camelot/UnitFramePvPIndicatorStyle.lua
 8472161;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFramePvPIndicatorStyle.lua
