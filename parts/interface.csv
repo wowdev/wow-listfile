@@ -177705,6 +177705,11 @@
 8470470;Interface/AddOns/Blizzard_Collections/Shared/Blizzard_CollectionsConstants.lua
 8470471;Interface/AddOns/Blizzard_UIPanels_Game/Camelot/DressUpFramesOverrides.lua
 8471235;Interface/ICONS/INV_Shield_1H_RaidWorldSoul_D_02.blp
+8471829;Interface/ICONS/INV_122_Raid_WorldCore_AzeriteElemental.blp
+8471830;Interface/ICONS/INV_122_Raid_WorldCore_EchoOfArchaedas.blp
+8471839;Interface/ICONS/INV_122_Raid_WorldCore_GemellusPrime.blp
+8471840;Interface/ICONS/INV_122_Raid_WorldCore_Kethrezar.blp
+8471841;Interface/ICONS/INV_122_Raid_WorldCore_Oracle.blp
 8472160;Interface/AddOns/Blizzard_UnitFrame/Camelot/UnitFramePvPIndicatorStyle.lua
 8472161;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFramePvPIndicatorStyle.lua
 8473050;Interface/AddOns/Blizzard_FrameXMLUtil/Camelot/ItemUtil.lua
