@@ -177690,7 +177690,14 @@
 8467861;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFrameUtil.lua
 8467862;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.lua
 8467863;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.xml
+8469897;Interface/ICONS/INV_Azerite_Beam.blp
 8469898;Interface/Icons/INV_Azerite_Buff.blp
+8469899;Interface/ICONS/INV_Azerite_Debuff.blp
+8469900;Interface/ICONS/INV_Azerite_Groundstate.blp
+8469901;Interface/ICONS/INV_Azerite_Missile.blp
+8469902;Interface/ICONS/INV_Azerite_Nova.blp
+8469903;Interface/ICONS/INV_Azerite_Orb.blp
+8469904;Interface/ICONS/INV_Azerite_Wave.blp
 8470111;Interface/ICONS/INV_Belt_Leather_RaidMonkWorldsoul_D_01.blp
 8470112;Interface/ICONS/INV_Boot_Leather_RaidMonkWorldsoul_D_01.blp
 8470113;Interface/ICONS/INV_Bracer_Leather_RaidMonkWorldsoul_D_01.blp
