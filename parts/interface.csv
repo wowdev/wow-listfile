@@ -177690,6 +177690,7 @@
 8467861;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFrameUtil.lua
 8467862;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.lua
 8467863;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.xml
+8469898;Interface/Icons/INV_Azerite_Buff.blp
 8470111;Interface/ICONS/INV_Belt_Leather_RaidMonkWorldsoul_D_01.blp
 8470112;Interface/ICONS/INV_Boot_Leather_RaidMonkWorldsoul_D_01.blp
 8470113;Interface/ICONS/INV_Bracer_Leather_RaidMonkWorldsoul_D_01.blp
@@ -177713,6 +177714,7 @@
 8471841;Interface/ICONS/INV_122_Raid_WorldCore_Oracle.blp
 8471842;Interface/ICONS/INV_122_Raid_WorldCore_Vixiliath.blp
 8471843;Interface/EncounterJournal/UI-EJ-BOSS_AzeriteElemental.blp
+8471844;Interface/EncounterJournal/UI-EJ-BOSS_DeepScarDuo.blp
 8471845;Interface/EncounterJournal/UI-EJ-BOSS_EchoOfArchaedas.blp
 8471846;Interface/EncounterJournal/UI-EJ-BOSS_ForgewatcherExcudis.blp
 8471847;Interface/EncounterJournal/UI-EJ-BOSS_GemellusPrime.blp

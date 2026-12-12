@@ -113686,6 +113686,12 @@
 5838210;World/Wmo/Expansion10/Goblin/11GO_Goblin_MicroMine_01_5838210.blp
 5838211;World/Wmo/Expansion10/Goblin/11GO_Goblin_MicroMine_01_5838211.blp
 5838212;World/Wmo/Expansion10/Goblin/11GO_Goblin_MicroMine_01_5838212.blp
+5838294;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838294.ogg
+5838296;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838296.ogg
+5838298;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838298.ogg
+5838300;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838300.ogg
+5838302;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838302.ogg
+5838304;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5838304.ogg
 5839557;World/Expansion10/Doodads/Nerubian/11NB_Nerubian_LargeEgg03_5839557.blp
 5839558;World/Expansion10/Doodads/Nerubian/11NB_Nerubian_LargeEgg03_5839558.blp
 5839559;World/Expansion10/Doodads/Nerubian/8fx_wavey_smokemask_horizontalbrightlift_5839559.blp
@@ -113747,6 +113753,10 @@
 5841181;spells/CFX_Rogue_UnseenBlade_Impact_5841181.blp
 5841191;spells/CFX_Rogue_UnseenBlade_Impact_5841191.blp
 5845852;item/objectcomponents/weapon/polearm_2h_earthenspear_b_01_5845852.blp
+5845857;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5845857.ogg
+5845861;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5845861.ogg
+5845863;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5845863.ogg
+5845867;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5845867.ogg
 5845890;item/objectcomponents/weapon/axe_1h_earthenaxe_b_01_5845890.blp
 5845898;item/objectcomponents/weapon/mace_1h_earthensmithingtool_b_01_5845898.blp
 5845930;sound/creature/Kobyss/Kobyss_fidget_5845930.ogg
@@ -114632,6 +114642,11 @@
 5871032;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871032.ogg
 5871034;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871034.ogg
 5871036;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871036.ogg
+5871038;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5871038.ogg
+5871040;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5871040.ogg
+5871042;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5871042.ogg
+5871044;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5871044.ogg
+5871046;Sound/Spell/RTPC/IsleofQuelDanasEnvironmentSet02_5871046.ogg
 5871048;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871048.ogg
 5871050;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871050.ogg
 5871052;sound/ambience/zoneambience/amb_vaultsofatalutek_day_5871052.ogg
@@ -231956,7 +231971,6 @@
 8469895;Interface/Icons/PreystalkersRage_8469895.blp
 8469896;Interface/Icons/PreystalkersAgony_8469896.blp
 8469897;Interface/Icons/UIWidgetIconDummy19_8469897.blp
-8469898;Interface/Icons/AmplifiedResonance_8469898.blp
 8469899;Interface/Icons/AzeriteRunoff_8469899.blp
 8469900;Interface/Icons/Unknown_8469900.blp
 8469901;Interface/Icons/AzeriteOverwhelm_8469901.blp
