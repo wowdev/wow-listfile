@@ -173024,6 +173024,7 @@
 2831778;d3d12.dll
 2832592;textures/bakednpctextures/creaturedisplayextra-149342_hd.blp
 2832594;textures/bakednpctextures/creaturedisplayextra-149343_hd.blp
+2833866;Dungeons/Textures/Effects/TrippyEffect.blp
 2833882;Dungeons/Textures/9VM_Vampire/9VM_Vampire_Wall04.blp
 2833932;textures/bakednpctextures/creaturedisplayextra-149348_hd.blp
 2833988;tileset/expansion08/9bas_road02_1024.blp
@@ -173061,6 +173062,7 @@
 2835736;textures/bakednpctextures/creaturedisplayextra-149361.blp
 2836988;tileset/expansion08/9cas_burngrass01_512.blp
 2836989;tileset/expansion08/9cas_burngrass01_512_s.blp
+2839123;Dungeons/Textures/Testing/COLOR_22.blp
 2839124;textures/bakednpctextures/creaturedisplayextra-149367_hd.blp
 2839126;textures/bakednpctextures/creaturedisplayextra-149368_hd.blp
 2839128;textures/bakednpctextures/creaturedisplayextra-149369_hd.blp
@@ -173407,6 +173409,7 @@
 2913097;textures/bakednpctextures/creaturedisplayextra-149617.blp
 2913099;textures/bakednpctextures/creaturedisplayextra-149618.blp
 2913325;textures/bakednpctextures/creaturedisplayextra-149619_hd.blp
+2913431;Dungeons/Textures/Effects/ShinyEffect.blp
 2913468;textures/bakednpctextures/creaturedisplayextra-149620.blp
 2914872;textures/bakednpctextures/creaturedisplayextra-149621_hd.blp
 2914878;Environments/ColorGrading/ColorGrading_9dev_landofthegods3.blp
@@ -173534,6 +173537,9 @@
 2958728;textures/bakednpctextures/creaturedisplayextra-149718.blp
 2958972;Dungeons/Textures/9VM_Vampire/9VM_Vampire_Marble04.blp
 2958973;Dungeons/Textures/9VM_Vampire/9VM_Vampire_Trim03.blp
+2959137;Dungeons/Textures/9OB_Oribos/9OB_Oribos_Stone01.blp
+2959138;Dungeons/Textures/9OB_Oribos/9OB_Oribos_Stone02.blp
+2959139;Dungeons/Textures/9OB_Oribos/9OB_Oribos_StoneDeco01.blp
 2959207;textures/bakednpctextures/creaturedisplayextra-149719_hd.blp
 2959890;textures/bakednpctextures/creaturedisplayextra-149720_hd.blp
 2960060;textures/bakednpctextures/creaturedisplayextra-149721.blp
@@ -175290,6 +175296,7 @@
 2991313;textures/bakednpctextures/creaturedisplayextra-149773.blp
 2991315;DBFilesClient/MawPower.db2
 2991318;textures/bakednpctextures/creaturedisplayextra-149774.blp
+2991506;Dungeons/Textures/8XP_PortalRooms/8XP_CavernsOfTimePortalStand01.blp
 2991513;textures/bakednpctextures/creaturedisplayextra-149775.blp
 2991515;textures/bakednpctextures/creaturedisplayextra-149776.blp
 2991607;textures/bakednpctextures/creaturedisplayextra-149777.blp
@@ -175485,6 +175492,7 @@
 3007314;character/mechagnome/female/mechagnomefemale0083-00.anim
 3007315;character/mechagnome/female/mechagnomefemale0060-00.anim
 3007316;character/mechagnome/female/mechagnomefemale0065-00.anim
+3007398;Dungeons/Textures/9OB_Oribos/9OB_Oribos_Stone03.blp
 3007447;textures/bakednpctextures/creaturedisplayextra-149941.blp
 3007449;textures/bakednpctextures/creaturedisplayextra-149942.blp
 3007451;textures/bakednpctextures/creaturedisplayextra-149943.blp
@@ -176799,6 +176807,7 @@
 3079597;textures/bakednpctextures/creaturedisplayextra-150221.blp
 3079598;textures/bakednpctextures/creaturedisplayextra-150221_e.blp
 3081207;DBFilesClient/RafActivity.db2
+3083951;Dungeons/Textures/9OB_Oribos/9OB_Oribos_Stone04.blp
 3084150;tileset/expansion08/9ard_moss04_1024.blp
 3084151;tileset/expansion08/9ard_moss04_1024_h.blp
 3084152;tileset/expansion08/9ard_moss04_1024_s.blp
@@ -179363,6 +179372,9 @@
 3951543;tileset/expansion08/9mxt_roadtile01_1024_h.blp
 3951544;tileset/expansion08/9mxt_roadtile01_1024_s.blp
 3952714;DBFilesClient/ChrCustItemGeoModify.db2
+3952808;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim16.blp
+3952809;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalTrim17.blp
+3952810;Dungeons/Textures/10TI_Titan/10TI_Titan_MetalDeco06.blp
 3953445;character/bloodelf/male/bloodelfmale_hd1220-00.anim
 3953485;gametables/octregenhp.txt
 3953486;gametables/regenhpperspt.txt
@@ -179821,6 +179833,8 @@
 4074558;tileset/expansion09/10hgl_crackedrock01_512.blp
 4074559;tileset/expansion09/10hgl_crackedrock01_512_h.blp
 4074560;tileset/expansion09/10hgl_crackedrock01_512_s.blp
+4074870;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall07.blp
+4076836;Dungeons/Textures/10DG_Dragon/10DG_Dragon_StoneDeco01.blp
 4078648;textures/bakednpctextures/creaturedisplayextra-151165_hd.blp
 4079542;textures/bakednpctextures/creaturedisplayextra-151166_hd.blp
 4079722;textures/bakednpctextures/creaturedisplayextra-151167_hd.blp
@@ -179907,6 +179921,7 @@
 4186822;utils/blizzardbrowser.app/contents/frameworks/blizzardbrowser helper (renderer).app/contents/resources/icon.icns
 4187224;Tileset/Terrain Cube Maps/TCM_10XP_IceReflect01.blp
 4188157;Dungeons/Textures/10TI_Titan/10TI_Titan_Metal02.blp
+4190992;Dungeons/Textures/10TI_Titan/10TI_Titan_Wall08.blp
 4192843;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco14.blp
 4195187;DBFilesClient/ChrSelectBackgroundCDI.db2
 4196267;tileset/expansion09/10hgl_yellowgrass01_1024.blp
@@ -180475,6 +180490,7 @@
 4263305;textures/bakednpctextures/creaturedisplayextra-151387.blp
 4263306;textures/bakednpctextures/creaturedisplayextra-151387_e.blp
 4266572;DBFilesClient/AreaTriggerBoundedPlane.db2
+4267885;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco18.blp
 4268286;textures/bakednpctextures/creaturedisplayextra-139953_hd_e.blp
 4268292;textures/bakednpctextures/creaturedisplayextra-136792_hd_e.blp
 4268299;textures/bakednpctextures/creaturedisplayextra-136712_hd_e.blp
@@ -180987,6 +181003,7 @@
 4496929;environments/stars/10HGL_TundraSky01_lod03.skin
 4496994;textures/bakednpctextures/creaturedisplayextra-151630_hd.blp
 4497418;Dungeons/Textures/10TI_Titan/10TI_Titan_StoneTrim14.blp
+4497454;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco19.blp
 4497645;textures/bakednpctextures/creaturedisplayextra-151643_hd.blp
 4497648;textures/bakednpctextures/creaturedisplayextra-151644_hd.blp
 4497837;textures/bakednpctextures/creaturedisplayextra-151646_hd.blp
@@ -181143,6 +181160,7 @@
 4509875;textures/bakednpctextures/creaturedisplayextra-151776.blp
 4509933;textures/bakednpctextures/creaturedisplayextra-151782.blp
 4509934;textures/bakednpctextures/creaturedisplayextra-151782_e.blp
+4510306;Dungeons/Textures/10TI_Titan/10TI_Titan_WallDeco20.blp
 4510675;character/dracthyr/dracthyrdragon0070-00.anim
 4511799;tileset/expansion09/10hgl_rubble01_512.blp
 4511800;tileset/expansion09/10hgl_rubble01_512_h.blp
@@ -181268,6 +181286,7 @@
 4531251;textures/bakednpctextures/creaturedisplayextra-151896_hd.blp
 4532040;textures/bakednpctextures/creaturedisplayextra-151897.blp
 4532041;textures/bakednpctextures/creaturedisplayextra-151897_e.blp
+4532802;Dungeons/Textures/10TI_Titan/10TI_Titan_Grate01.blp
 4533174;DBFilesClient/UIModifiedInstance.scn
 4533199;textures/bakednpctextures/creaturedisplayextra-151899_hd.blp
 4533229;textures/bakednpctextures/creaturedisplayextra-151900_hd.blp
@@ -181404,6 +181423,7 @@
 4550326;textures/bakednpctextures/creaturedisplayextra-152027.blp
 4550336;textures/bakednpctextures/creaturedisplayextra-152028.blp
 4550357;textures/bakednpctextures/creaturedisplayextra-152029_hd.blp
+4550465;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone21.blp
 4551102;textures/bakednpctextures/creaturedisplayextra-152030.blp
 4551115;textures/bakednpctextures/creaturedisplayextra-152031.blp
 4551282;textures/bakednpctextures/creaturedisplayextra-152032_hd.blp
@@ -181676,6 +181696,7 @@
 4611776;textures/bakednpctextures/creaturedisplayextra-152263.blp
 4611859;textures/bakednpctextures/creaturedisplayextra-152264.blp
 4611860;textures/bakednpctextures/creaturedisplayextra-152264_e.blp
+4611912;Dungeons/Textures/10TI_Titan/10TI_Titan_FloorDeco03.blp
 4611957;textures/bakednpctextures/creaturedisplayextra-152265.blp
 4611959;textures/bakednpctextures/creaturedisplayextra-152266.blp
 4611962;textures/bakednpctextures/creaturedisplayextra-152267.blp
@@ -181863,6 +181884,7 @@
 4626164;character/dracthyr/dracthyrdragon1194-00.anim
 4626200;textures/bakednpctextures/creaturedisplayextra-152420.blp
 4626260;textures/bakednpctextures/creaturedisplayextra-152421.blp
+4626281;Dungeons/Textures/10TI_Titan/10TI_Titan_Stone22.blp
 4627216;textures/bakednpctextures/creaturedisplayextra-152422.blp
 4627220;textures/bakednpctextures/creaturedisplayextra-152423.blp
 4627374;textures/bakednpctextures/creaturedisplayextra-152424.blp
@@ -183186,6 +183208,7 @@
 4866732;character/troll/male/trollmale_hd_lod05.skin
 4866733;character/troll/male/trollmale_hd_lod06.skin
 4867000;textures/bakednpctextures/creaturedisplayextra-153491_hd.blp
+4867003;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneTrim01.blp
 4867049;textures/bakednpctextures/creaturedisplayextra-153492_hd.blp
 4867051;textures/bakednpctextures/creaturedisplayextra-153493_hd.blp
 4867501;character/bloodelf/female/bloodelffemale_hd_lod04.skin
@@ -183354,6 +183377,7 @@
 4885031;tileset/expansion10/11nr_rot03_1024_h.blp
 4885032;tileset/expansion10/11nr_rot03_1024_s.blp
 4885589;textures/bakednpctextures/creaturedisplayextra-153589_hd.blp
+4885641;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneTrim02.blp
 4885833;textures/bakednpctextures/creaturedisplayextra-153590.blp
 4885839;textures/bakednpctextures/creaturedisplayextra-153591.blp
 4885841;textures/bakednpctextures/creaturedisplayextra-153592.blp
@@ -183740,6 +183764,8 @@
 5128111;DBFilesClient/ItemCondition.db2
 5140189;textures/bakednpctextures/creaturedisplayextra-153965_hd.blp
 5140777;textures/bakednpctextures/creaturedisplayextra-153966_hd.blp
+5143117;Dungeons/Textures/11EA_Earthen/11EA_Earthen_Stone01.blp
+5143119;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneDeco01.blp
 5143343;character/CompanionNetherwingDrake/CompanionNetherwingDrake.m2
 5143396;tileset/expansion10/11ar_crystal_green01_1024.blp
 5143401;tileset/expansion10/11ar_crystal_green01_1024_h.blp
@@ -183834,6 +183860,7 @@
 5161845;textures/bakednpctextures/creaturedisplayextra-154007.blp
 5161893;textures/bakednpctextures/creaturedisplayextra-154008.blp
 5161908;DBFilesClient/MusicOverride.db2
+5161950;Dungeons/Textures/11EA_Earthen/11EA_Earthen_FloorDeco01.blp
 5163003;DBFilesClient/HouseRoom.db2
 5163391;textures/bakednpctextures/creaturedisplayextra-154009.blp
 5163410;DBFilesClient/CollectableSourceVendor.db2
@@ -184277,6 +184304,7 @@
 5222828;tileset/expansion10/11nr_road02_512.blp
 5222829;tileset/expansion10/11nr_road02_512_h.blp
 5222830;tileset/expansion10/11nr_road02_512_s.blp
+5223205;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneTrim03.blp
 5224444;textures/bakednpctextures/creaturedisplayextra-154372_hd.blp
 5224445;textures/bakednpctextures/creaturedisplayextra-154372_hd_e.blp
 5224478;textures/bakednpctextures/creaturedisplayextra-154373_hd.blp
@@ -184317,6 +184345,7 @@
 5228784;character/RostrumFaerieDragon/RostrumFaerieDragon_Armor_SilverBlue.blp
 5228785;character/RostrumFaerieDragon/RostrumFaerieDragon_Armor_GoldPurple.blp
 5228808;textures/bakednpctextures/creaturedisplayextra-154397.blp
+5228964;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneFloor01.blp
 5229080;textures/bakednpctextures/creaturedisplayextra-154399.blp
 5239366;textures/bakednpctextures/creaturedisplayextra-154400_hd.blp
 5240656;textures/bakednpctextures/creaturedisplayextra-154401_hd.blp
@@ -184353,6 +184382,7 @@
 5242568;character/companionpterrodax/White8x8.blp
 5242569;character/companiondrake/fire_blurred_mod2x_a.blp
 5242570;character/companiondrake/ArmorReflect4.blp
+5242818;Dungeons/Textures/11EA_Earthen/11EA_Earthen_StoneFloor02.blp
 5243024;textures/bakednpctextures/creaturedisplayextra-154415.blp
 5243030;textures/bakednpctextures/creaturedisplayextra-154416_hd.blp
 5243032;textures/bakednpctextures/creaturedisplayextra-154417.blp
@@ -184700,6 +184730,7 @@
 5364186;Shaders/Vertex/dx_5_0/TerrainLightMap.bls
 5364187;Shaders/Vertex/dx_6_0/TerrainLightMap.bls
 5364188;Shaders/Vertex/mtl_1_1/TerrainLightMap.bls
+5364199;Dungeons/Textures/11EA_Earthen/11EA_Earthen_Gems01.blp
 5364271;textures/bakednpctextures/creaturedisplayextra-154645.blp
 5366006;textures/bakednpctextures/creaturedisplayextra-154646.blp
 5366008;textures/bakednpctextures/creaturedisplayextra-154647.blp
@@ -186846,6 +186877,8 @@
 5715842;textures/bakednpctextures/creaturedisplayextra-156199.blp
 5715945;textures/bakednpctextures/creaturedisplayextra-156200.blp
 5715947;textures/bakednpctextures/creaturedisplayextra-156201.blp
+5715951;Dungeons/Textures/11EA_Earthen/11EA_Earthen_MetalTrim01.blp
+5715952;Dungeons/Textures/11EA_Earthen/11EA_Earthen_MetalTrim02.blp
 5715966;textures/bakednpctextures/creaturedisplayextra-156202.blp
 5715968;textures/bakednpctextures/creaturedisplayextra-156203.blp
 5716122;textures/bakednpctextures/creaturedisplayextra-155420.blp
@@ -188308,6 +188341,8 @@
 5913013;textures/bakednpctextures/creaturedisplayextra-157370.blp
 5913025;textures/bakednpctextures/creaturedisplayextra-157371_hd.blp
 5913089;textures/bakednpctextures/creaturedisplayextra-157372_hd.blp
+5913122;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim01.blp
+5913123;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim02.blp
 5913219;textures/bakednpctextures/creaturedisplayextra-157373.blp
 5913269;textures/bakednpctextures/creaturedisplayextra-157374.blp
 5913368;textures/bakednpctextures/creaturedisplayextra-157375.blp
@@ -188604,7 +188639,15 @@
 5933048;textures/bakednpctextures/creaturedisplayextra-157555.blp
 5933055;textures/bakednpctextures/creaturedisplayextra-157556.blp
 5933808;textures/bakednpctextures/creaturedisplayextra-157557_hd.blp
+5934193;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallTrim03.blp
+5934194;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallTrim04.blp
+5934195;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallBrightRed01.blp
+5934196;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallBrightRed02.blp
+5934199;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallOffWhite01.blp
+5934200;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallOffWhite02.blp
+5934205;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallDeco01.blp
 5935162;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood04.blp
+5935163;Dungeons/Textures/12OR_Orc/JLO_WORC_ENVMAP02.blp
 5935164;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood05.blp
 5935165;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood06.blp
 5935167;textures/bakednpctextures/creaturedisplayextra-157560.blp
@@ -189914,6 +189957,8 @@
 6211088;textures/bakednpctextures/creaturedisplayextra-158513.blp
 6211090;textures/bakednpctextures/creaturedisplayextra-158514.blp
 6211325;textures/bakednpctextures/creaturedisplayextra-158515.blp
+6211553;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallTrim05.blp
+6211554;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_WallTrim06.blp
 6211598;textures/bakednpctextures/creaturedisplayextra-158517_hd.blp
 6211600;textures/bakednpctextures/creaturedisplayextra-158518_hd.blp
 6211602;textures/bakednpctextures/creaturedisplayextra-158519.blp
@@ -191686,6 +191731,10 @@
 6694664;textures/bakednpctextures/creaturedisplayextra-160148_hd.blp
 6694669;textures/bakednpctextures/creaturedisplayextra-160149.blp
 6694711;textures/bakednpctextures/creaturedisplayextra-160150.blp
+6694728;Dungeons/Textures/12OR_Orc/12OR_Orc_Rope02.blp
+6694729;Dungeons/Textures/12OR_Orc/12OR_Orc_MetalDeco01.blp
+6694731;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood12.blp
+6694732;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim03.blp
 6694736;Dungeons/Textures/12OR_Orc/12OR_Orc_Gradient01.blp
 6694737;Dungeons/Textures/12OR_Orc/12OR_Orc_WoodTrim02.blp
 6694961;Tileset/Expansion11/12RTL_Rock03_2048.blp
@@ -192134,6 +192183,8 @@
 6783607;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_RoofRed04.blp
 6783720;Dungeons/Textures/12HU_Human/12HU_Human_Wood_Wall_01.blp
 6783740;Dungeons/Textures/12OR_Orc/12OR_Orc_Plaster02.blp
+6783742;Dungeons/Textures/12OR_Orc/12OR_Orc_Dirt01.blp
+6783743;Dungeons/Textures/12OR_Orc/12OR_Orc_Stone03.blp
 6783744;Dungeons/Textures/12OR_Orc/12OR_Orc_Metal09.blp
 6783946;textures/bakednpctextures/creaturedisplayextra-160553_hd.blp
 6783961;textures/bakednpctextures/creaturedisplayextra-160554_hd.blp
@@ -192208,6 +192259,8 @@
 6795729;textures/bakednpctextures/creaturedisplayextra-160615.blp
 6795730;textures/bakednpctextures/creaturedisplayextra-160616_hd.blp
 6795731;textures/bakednpctextures/creaturedisplayextra-160617.blp
+6796401;Dungeons/Textures/12OR_Orc/12OR_Orc_Wall01.blp
+6796406;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim04.blp
 6796407;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood07.blp
 6796484;textures/bakednpctextures/creaturedisplayextra-160618.blp
 6796491;textures/bakednpctextures/creaturedisplayextra-160619.blp
@@ -192274,6 +192327,7 @@
 6838210;textures/bakednpctextures/creaturedisplayextra-160672.blp
 6838211;textures/bakednpctextures/creaturedisplayextra-160673.blp
 6838668;textures/bakednpctextures/creaturedisplayextra-160674_hd.blp
+6838852;Dungeons/Textures/12OR_Orc/12OR_Orc_Floor01.blp
 6839521;textures/bakednpctextures/creaturedisplayextra-160675_hd.blp
 6839751;textures/bakednpctextures/creaturedisplayextra-160676.blp
 6839802;textures/bakednpctextures/creaturedisplayextra-160678_hd.blp
@@ -192564,6 +192618,7 @@
 6893024;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood10.blp
 6893106;textures/bakednpctextures/creaturedisplayextra-160887.blp
 6893582;textures/bakednpctextures/creaturedisplayextra-160888.blp
+6900142;Dungeons/Textures/12BE_BloodElf/12BE_BloodElf_FloorDeco01.blp
 6905161;textures/bakednpctextures/creaturedisplayextra-160889.blp
 6905813;DBFilesClient/HolidayXTimeEvent.db2
 6906276;Environments/Stars/12ZAM_Sky01_lod01.skin
@@ -192640,6 +192695,9 @@
 6917212;textures/bakednpctextures/creaturedisplayextra-160944_hd.blp
 6917934;textures/bakednpctextures/creaturedisplayextra-160945_hd.blp
 6918249;textures/bakednpctextures/creaturedisplayextra-160946_hd.blp
+6920366;Dungeons/Textures/12OR_Orc/12OR_Orc_Stake01.blp
+6920367;Dungeons/Textures/12OR_Orc/12OR_Orc_Wall02.blp
+6920368;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim05.blp
 6920369;Dungeons/Textures/12OR_Orc/12OR_Orc_Marker01.blp
 6920444;textures/bakednpctextures/creaturedisplayextra-160947_hd.blp
 6921830;textures/bakednpctextures/creaturedisplayextra-160948_hd.blp
@@ -192692,6 +192750,7 @@
 6937963;textures/bakednpctextures/creaturedisplayextra-160962.blp
 6937969;textures/bakednpctextures/creaturedisplayextra-160963_hd.blp
 6937991;textures/bakednpctextures/creaturedisplayextra-160964_hd.blp
+6938022;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood13.blp
 6938023;Dungeons/Textures/12OR_Orc/12OR_Orc_Rock03.blp
 6938166;textures/bakednpctextures/creaturedisplayextra-160965_hd.blp
 6938167;textures/bakednpctextures/creaturedisplayextra-160966_hd.blp
@@ -192738,6 +192797,7 @@
 6980569;textures/bakednpctextures/creaturedisplayextra-161002_hd.blp
 6980713;textures/bakednpctextures/creaturedisplayextra-161003_hd.blp
 6981230;textures/bakednpctextures/creaturedisplayextra-161004.blp
+6981352;Dungeons/Textures/12OR_Orc/12OR_Orc_Stake02.blp
 6982016;DBFilesClient/ChallengeModeReward.db2
 6983357;textures/bakednpctextures/creaturedisplayextra-161005_hd.blp
 6983457;textures/bakednpctextures/creaturedisplayextra-161006_hd.blp
@@ -192778,6 +192838,9 @@
 6989417;Shaders/Pixel/dx_6_0/XRayHighlight.bls
 6989420;Shaders/Pixel/mtl_1_1/XRayHighlight.bls
 6989897;textures/bakednpctextures/creaturedisplayextra-161036_hd.blp
+6992369;Dungeons/Textures/12OR_Orc/12OR_Orc_Floor02.blp
+6992370;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim06.blp
+6992371;Dungeons/Textures/12OR_Orc/12OR_Orc_WallTrim07.blp
 6992635;textures/bakednpctextures/creaturedisplayextra-161037.blp
 6992976;textures/bakednpctextures/creaturedisplayextra-161038.blp
 6994580;textures/bakednpctextures/creaturedisplayextra-161039.blp
@@ -193246,6 +193309,8 @@
 7164259;xtextures/eternitywater/eternitywater_magic05.blp
 7164260;xtextures/eternitywater/eternitywater_magic06.blp
 7164261;xtextures/eternitywater/eternitywaterdiffuse_1.blp
+7180078;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood14.blp
+7180079;Dungeons/Textures/12OR_Orc/12OR_Orc_Wood15.blp
 7183612;Housing/Thumbnails/12vd_void_furniture_table01.blp
 7183869;character/Harronir/HarronirMale0069-01.anim
 7183970;DBFilesClient/NodeGraphParam.db2
