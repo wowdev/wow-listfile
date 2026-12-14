@@ -178151,6 +178151,15 @@
 8561795;Interface/AddOns/Blizzard_WoWHackTutorials/Blizzard_WoWHackTutorials.toc
 8561796;Interface/AddOns/Blizzard_WoWHackTutorials/WoWHackTutorials.lua
 8561797;Interface/AddOns/Blizzard_WoWHackTutorials/WoWHackTutorials.xml
+8562663;Interface/ICONS/INV_122_Trinket_ExperimentalAzeriteInfuser.blp
+8562664;Interface/ICONS/INV_122_Trinket_FragmentofEphemeralFutures.blp
+8562666;Interface/ICONS/INV_122_Trinket_KeepersForgebeacon.blp
+8562668;Interface/ICONS/INV_122_Trinket_OverloadedTitancore.blp
+8562669;Interface/ICONS/INV_122_Trinket_PrismoftheEndlessCosmos.blp
+8562670;Interface/ICONS/INV_122_Trinket_PrototypePocketForge.blp
+8562672;Interface/ICONS/INV_122_Trinket_RepurposedRealmguardCanister.blp
+8562675;Interface/ICONS/INV_122_Trinket_WorldsongEmitter.blp
+8562680;interface/ICONS/INV_122_Trinket_PurifiedHeartofMadness.blp
 8568056;Interface/AddOns/Blizzard_APIDocumentationGenerated/TrainingRoomDocumentation.lua
 8568057;Interface/AddOns/Blizzard_TrainingRoom/Blizzard_TrainingRoom.toc
 8568058;Interface/AddOns/Blizzard_TrainingRoom/TrainingRoomEncounterPanel.lua
@@ -178231,6 +178240,7 @@
 8592943;Interface/ICONS/INV_122_Ability_Xalatath_Betrayal.blp
 8592944;Interface/ICONS/INV_122_Ability_Xalatath_BreakFree.blp
 8592988;Interface/ICONS/INV_122_Ability_Xalatath_DarkRecollection.blp
+8592989;Interface/ICONS/INV_122_Ability_Xalatath_DevourtheWorldsoul.blp
 8592990;Interface/ICONS/INV_122_Ability_Xalatath_Entrap.blp
 8592991;Interface/ICONS/INV_122_Ability_Xalatath_FalsePromises.blp
 8592993;Interface/ICONS/INV_122_Ability_Xalatath_FractureTheCosmos.blp
@@ -178239,6 +178249,8 @@
 8593013;Interface/ICONS/INV_122_Ability_Xalatath_Nightmares.blp
 8593016;Interface/ICONS/INV_122_Ability_Xalatath_Torment.blp
 8593017;Interface/ICONS/INV_122_Ability_Xalatath_Tormented.blp
+8593041;Interface/ICONS/INV_122_Ability_Xalatath_TwilightExecution.blp
+8593048;Interface/ICONS/INV_122_Ability_Xalatath_WhispersofDissension.blp
 8593518;Interface/ICONS/INV_Cape_Plate_OutdoorAzerite_C_01.blp
 8593519;Interface/ICONS/INV_Chest_Plate_OutdoorAzerite_C_01.blp
 8593520;Interface/ICONS/INV_Glove_Plate_OutdoorAzerite_C_01.blp
