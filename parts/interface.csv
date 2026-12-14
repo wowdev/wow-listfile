@@ -177737,6 +177737,7 @@
 8471849;Interface/EncounterJournal/UI-EJ-BOSS_Monokk.blp
 8471850;Interface/EncounterJournal/UI-EJ-BOSS_Oracle.blp
 8471851;Interface/EncounterJournal/UI-EJ-BOSS_Screechmaw.blp
+8471852;Interface/EncounterJournal/UI-EJ-BOSS_Thraevarg.blp
 8471853;Interface/EncounterJournal/UI-EJ-BOSS_Vixiliath.blp
 8472160;Interface/AddOns/Blizzard_UnitFrame/Camelot/UnitFramePvPIndicatorStyle.lua
 8472161;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFramePvPIndicatorStyle.lua
@@ -178045,6 +178046,16 @@
 8526422;Interface/AddOns/Blizzard_InspectUI/Camelot/InspectPVPFrame.lua
 8526423;Interface/AddOns/Blizzard_InspectUI/Camelot/InspectPVPFrame.xml
 8526957;Interface/AddOns/Blizzard_UnitFrame/Camelot/TargetBoundComboPointBar.lua
+8527084;Interface/ICONS/INV_122_Crest_Worldcore_Adventurer.blp
+8527085;Interface/ICONS/INV_122_Crest_Worldcore_Adventurer_Enchanted.blp
+8527086;Interface/ICONS/INV_122_Crest_Worldcore_Champion.blp
+8527087;Interface/ICONS/INV_122_Crest_Worldcore_Champion_Enchanted.blp
+8527088;Interface/ICONS/INV_122_Crest_Worldcore_Hero.blp
+8527089;Interface/ICONS/INV_122_Crest_Worldcore_Hero_Enchanted.blp
+8527090;Interface/ICONS/INV_122_Crest_Worldcore_Myth _Enchanted.blp
+8527091;Interface/ICONS/INV_122_Crest_Worldcore_Myth.blp
+8527092;Interface/ICONS/INV_122_Crest_Worldcore_Veteran.blp
+8527093;Interface/ICONS/INV_122_Crest_Worldcore_Veteran_Enchanted.blp
 8527852;Interface/AddOns/Blizzard_Settings_Shared/Camelot/NewDefinitions.lua
 8528956;Interface/Glues/Models/UI_NightElf/White8x8.blp
 8528958;Interface/Glues/Models/UI_NightElf/7fx_alphamask_flairblur_a_snake3.blp
@@ -178248,6 +178259,7 @@
 8593011;Interface/ICONS/INV_122_Ability_Xalatath_GalaxysCloak.blp
 8593012;Interface/ICONS/INV_122_Ability_Xalatath_HungeringStrike.blp
 8593013;Interface/ICONS/INV_122_Ability_Xalatath_Nightmares.blp
+8593015;Interface/ICONS/INV_122_Ability_Xalatath_ShadesOfDarkness.blp
 8593016;Interface/ICONS/INV_122_Ability_Xalatath_Torment.blp
 8593017;Interface/ICONS/INV_122_Ability_Xalatath_Tormented.blp
 8593041;Interface/ICONS/INV_122_Ability_Xalatath_TwilightExecution.blp
@@ -178372,4 +178384,5 @@
 8669805;Interface/AddOns/Blizzard_Settings_Shared/Parts/ColorSwatch.xml
 8669806;Interface/AddOns/Blizzard_Settings_Shared/Parts/ColorSwatch.lua
 8669960;Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua
+8670951;Interface/ICONS/INV_Ore_Worldcore.blp
 8674434;Interface/AddOns/Blizzard_Deprecated/Shared/Deprecated_12_1_7.lua
