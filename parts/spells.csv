@@ -21531,6 +21531,7 @@
 2202475;spells/ribbon_artifact_fel_sharp.blp
 2202476;spells/8fx_vorpalwarp_swirl_a2.blp
 2202482;Spells/8FX_Decal_Water_F02.blp
+2202483;Spells/8FX_Decal_Water_F03.blp
 2202489;spells/8fx_motherload_echoblade.m2
 2202490;spells/8fx_motherload_echoblade_impact.m2
 2202491;spells/8fx_voldun_dunegorgerkraulok_sonicbellow_missile.m2
@@ -23895,6 +23896,7 @@
 3952787;spells/cfx_venthyr_paladin_areastate_pulsehostile00.skin
 3982249;Spells/7FX_Chunky_Soft_A_01.blp
 3982251;Spells/8FX_Painted_CloudScroll_03.blp
+3982253;Spells/9FX_HeroAura_RibbonMask_03.blp
 3989509;spells/9FX_Chunky_Dirt_01.blp
 3996644;Spells/Flare_hi.blp
 3998687;SPELLS/9FX_WindBlur_01.blp

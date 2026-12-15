@@ -131237,6 +131237,7 @@
 4280190;Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsTemplates.toc
 4280194;Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsTemplates.lua
 4280197;interface/addons/blizzard_professions/blizzard_professionshub.xml
+4280199;interface/addons/blizzard_professions/blizzard_professionshub.lua
 4280206;Interface/ICONS/INV_Tabard_EnlightenedBrokers_C_01.blp
 4280630;Interface/ICONS/INV_Offhand_1H_Priest_C_01.blp
 4280644;Interface/ICONS/INV_Staff_2H_Priest_C_01.blp
