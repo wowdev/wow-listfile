@@ -177983,6 +177983,8 @@
 8510709;INTERFACE/CINEMATICS/FOR_160_CM.mp3
 8512555;Interface/AddOns/Blizzard_AchievementUI/Camelot/Blizzard_AchievementUI.lua
 8512877;Interface/ICONS/INV_ParrotMountInfinite.blp
+8516132;Interface/ICONS/INV_Mace_2H_Celestial_D_01_Titan.blp
+8516255;Interface/ICONS/INV_Mace_2H_Celestial_D_01_Void.blp
 8516295;Interface/QuestionFrame/Answer-Endeavor-Nazjatar.blp
 8516296;Interface/QuestionFrame/Answer-Endeavor-Nazjatar-large.blp
 8516310;Interface/AddOns/Blizzard_LegacySystem/Blizzard_LegacyAchievementOverrides.lua
@@ -178162,13 +178164,19 @@
 8561795;Interface/AddOns/Blizzard_WoWHackTutorials/Blizzard_WoWHackTutorials.toc
 8561796;Interface/AddOns/Blizzard_WoWHackTutorials/WoWHackTutorials.lua
 8561797;Interface/AddOns/Blizzard_WoWHackTutorials/WoWHackTutorials.xml
+8562661;Interface/ICONS/INV_122_Trinket_CosmicCommunicator .blp
+8562662;Interface/ICONS/INV_122_Trinket_EnigmaticConstellationCarver .blp
 8562663;Interface/ICONS/INV_122_Trinket_ExperimentalAzeriteInfuser.blp
 8562664;Interface/ICONS/INV_122_Trinket_FragmentofEphemeralFutures.blp
+8562665;Interface/ICONS/INV_122_Trinket_HarbringersEclipsingOnyx.blp
 8562666;Interface/ICONS/INV_122_Trinket_KeepersForgebeacon.blp
+8562667;Interface/ICONS/INV_122_Trinket_OblivionsSeveredClaw .blp
 8562668;Interface/ICONS/INV_122_Trinket_OverloadedTitancore.blp
 8562669;Interface/ICONS/INV_122_Trinket_PrismoftheEndlessCosmos.blp
 8562670;Interface/ICONS/INV_122_Trinket_PrototypePocketForge.blp
 8562672;Interface/ICONS/INV_122_Trinket_RepurposedRealmguardCanister.blp
+8562673;Interface/ICONS/INV_122_Trinket_ScyphozoanProliferator .blp
+8562674;Interface/ICONS/INV_122_Trinket_SliverOfResonatingEchoes .blp
 8562675;Interface/ICONS/INV_122_Trinket_WorldsongEmitter.blp
 8562680;interface/ICONS/INV_122_Trinket_PurifiedHeartofMadness.blp
 8568056;Interface/AddOns/Blizzard_APIDocumentationGenerated/TrainingRoomDocumentation.lua
@@ -178183,6 +178191,7 @@
 8571979;Interface/AddOns/Blizzard_PVPMatch/Camelot/PVPMatchScoreboard.lua
 8571980;Interface/AddOns/Blizzard_PVPMatch/Camelot/PVPMatchScoreboard.xml
 8572056;Interface/ICONS/INV_Shoulder_Armor_Igneos_d_01.blp
+8572057;Interface/ICONS/INV_Staff_2H_ChenBrewMasterC60_C_01.blp
 8572143;Interface/ICONS/INV_Shield_1H_Tough_C_01.blp
 8572716;Interface/ICONS/INV_Cape_Special_Tough_C_01.blp
 8572851;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_Raid_AssaultOnWorldSoul.blp
@@ -178247,6 +178256,9 @@
 8586369;Interface/ICONS/INV_Boot_Armor_Tough_D_01.blp
 8587058;Interface/AddOns/Blizzard_GamepadSmartNavigation/SecureHelper.lua
 8587059;Interface/ICONS/INV_Pant_Armor_DomanaarMelee_C_01.blp
+8592584;Interface/ICONS/INV_122_Fabled_Fabled_Ember.blp
+8592585;Interface/ICONS/INV_122_Fabled_Fabled_Jackpot.blp
+8592586;Interface/ICONS/INV_122_Fabled_Fabled_Jackpot_2.blp
 8592921;Interface/ICONS/INV_122_Ability_Xalatath_Ascension.blp
 8592943;Interface/ICONS/INV_122_Ability_Xalatath_Betrayal.blp
 8592944;Interface/ICONS/INV_122_Ability_Xalatath_BreakFree.blp
@@ -178273,6 +178285,7 @@
 8593524;Interface/ICONS/INV_Belt_Plate_OutdoorAzerite_C_01.blp
 8593525;Interface/ICONS/INV_Boot_Plate_OutdoorAzerite_C_01.blp
 8593526;Interface/ICONS/INV_Bracer_Plate_OutdoorAzerite_C_01.blp
+8601080;Interface/ICONS/INV_MurlocChenBrewmaster_C60.blp
 8613697;Interface/AddOns/Blizzard_GamepadInfoHUD/Blizzard_GamepadInfoHUD.toc
 8613698;Interface/AddOns/Blizzard_GamepadInfoHUD/InfoHUD.xml
 8613699;Interface/AddOns/Blizzard_GamepadInfoHUD/InfoHUD.lua

@@ -153472,7 +153472,7 @@
 6843244;models/world/unk_exp11_7013988/7013988_6843244.blp
 6843245;models/world/unk_exp11_6797420/6797420_6843245.blp
 6843246;models/world/unk_exp11_6797420/6797420_6843246.blp
-6843247;models/world/unk_exp11_6797420/6797420_6843247.blp
+6843247;spells/textures/spellchaineffect_9178_6843247.blp
 6843248;Spells/FX_CosmeticAuraBearGylphGreen_Aura_6843248.blp
 6843249;models/world/unk_exp11_6797420/679742000.skin
 6843250;models/world/unk_exp11_6797420/6797420_lod01.skin
@@ -233500,13 +233500,11 @@
 8516075;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_8516075.blp
 8516076;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_8516076.blp
 8516094;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_8516094.blp
-8516132;Interface/Icons/ForgingStrike_8516132.blp
 8516239;models/world/unk_exp00_8202386/8202386_8516239.blp
 8516240;models/world/unk_exp00_8202386/White8x8.blp
 8516241;models/world/unk_exp00_8202386/Ember_Offset_Streak.blp
 8516242;models/world/unk_exp00_8202386/8202386_8516242.blp
 8516243;models/world/unk_exp00_8202386/8202386_8516243.blp
-8516255;Interface/Icons/CorruptedJudgment_8516255.blp
 8516256;models/item/unk_exp11_8516229/8516229_8516256.blp
 8516257;models/item/unk_exp11_8516229/8516229_8516257.blp
 8516258;models/item/unk_exp11_8516229/11FX_Arcane_Star_Core_A_Blue.blp
@@ -235247,13 +235245,7 @@
 8562652;World/Expansion11/Doodads/Titan/12TI_Titan_Special_Wheel01_8562652.blp
 8562654;World/Expansion11/Doodads/Titan/12TI_Titan_Special_Wheel01_8562654.blp
 8562660;models/unknown/unk_exp11_8562660/8562660.m2
-8562661;Interface/Icons/CombatMastery_8562661.blp
-8562662;Interface/Icons/Unknown_8562662.blp
-8562665;Interface/Icons/Unknown_8562665.blp
-8562667;Interface/Icons/Unknown_8562667.blp
 8562671;Interface/Icons/Unknown_8562671.blp
-8562673;Interface/Icons/MirrorCaster_8562673.blp
-8562674;Interface/Icons/Unknown_8562674.blp
 8562676;models/unknown/unk_exp11_8562660/856266000.skin
 8562677;models/unknown/unk_exp11_8562660/8562660_lod01.skin
 8562678;models/unknown/unk_exp11_8562660/8562660_lod02.skin
@@ -235366,7 +235358,6 @@
 8572037;Item/ObjectComponents/shoulder/shoulder_armor_igneos_d_01_l_8572037.blp
 8572039;Item/ObjectComponents/shoulder/shoulder_armor_igneos_d_01_r_8572039.blp
 8572040;Item/ObjectComponents/shoulder/shoulder_armor_igneos_d_01_r_8572040.blp
-8572057;Interface/Icons/Unknown_8572057.blp
 8572142;Item/ObjectComponents/shield/shield_1h_tough_c_01_8572142.blp
 8572144;Item/ObjectComponents/shield/shield_1h_tough_c_01_8572144.blp
 8572145;Item/ObjectComponents/shield/shield_1h_tough_c_01_8572145.blp
@@ -236035,9 +236026,6 @@
 8592311;Sound/Emitters/12.2Amb-Dungeon-Thraegar-ThraegarsStand-RollingMinieCars01_5_8592311.ogg
 8592313;Sound/Emitters/12.2Amb-Dungeon-Thraegar-ThraegarsStand-RollingMinieCars01_6_8592313.ogg
 8592315;Sound/Emitters/12.2Amb-Dungeon-Thraegar-ThraegarsStand-RollingMinieCars01_7_8592315.ogg
-8592584;Interface/Icons/CatalyzeResplendentFabledEmber_8592584.blp
-8592585;Interface/Icons/Unknown_8592585.blp
-8592586;Interface/Icons/FabledTitanFramework_8592586.blp
 8592742;models/creature/unk_exp11_8570465/8570465_8592742.blp
 8592744;models/creature/unk_exp11_8570465/8570465_8592744.blp
 8592774;models/unknown/unk_exp11_8592774/8592774.m2
@@ -236320,7 +236308,6 @@
 8601061;Interface/Icons/Unknown_8601061.blp
 8601065;models/unktextures/ArmorReflect4_8601065.blp
 8601066;models/unktextures/7FX_EnergyScroll_Gray_Blur_8601066.blp
-8601080;Interface/Icons/Unknown_8601080.blp
 8601091;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_FlowerVase01_8601091.blp
 8601093;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_FlowerVase01_DyeColorMap_8601093.blp
 8601095;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_ElvenLove_FlowerVase01_DyeInfluenceMap_8601095.blp
