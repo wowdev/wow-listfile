@@ -228741,7 +228741,6 @@
 8268258;World/Generic/PVP/Warsong/NightElfCTFFlagPlaceGlow_8268258.blp
 8268259;World/Generic/PVP/Warsong/NightElfCTFFlagPlaceGlow_8268259.blp
 8268271;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_DarkEclipse01_8268271.blp
-8268560;Interface/Icons/AcidbroodScourge_8268560.blp
 8268563;Interface/Icons/TwistedHorrorsTendril_8268563.blp
 8268570;models/unktextures/Caustic_Blue3_8268570.blp
 8268710;sound/creature/7478494/7478494_greetings_8268710.ogg
@@ -228809,7 +228808,6 @@
 8270501;item/texturecomponents/leguppertexture/Collections_Armor_BrewfestSkirt_C_01_lu_u_8270501.blp
 8270502;item/texturecomponents/leguppertexture/Collections_Armor_BrewfestSkirt_C_01_lu_u_8270502.blp
 8270503;item/texturecomponents/leguppertexture/Collections_Armor_BrewfestSkirt_C_01_lu_u_8270503.blp
-8270504;Interface/Icons/Unknown_8270504.blp
 8270511;Creature/CauldronDrustvarMount/CauldronDrustvarMount_8270511.blp
 8270513;Creature/CauldronDrustvarMount/CauldronDrustvarMount_8270513.blp
 8270516;Creature/CauldronDrustvarMount/CauldronDrustvarMount_8270516.blp
@@ -229582,13 +229580,6 @@
 8295270;models/unknown/unk_exp11_8295094/8295094_lod01.skin
 8295271;models/unknown/unk_exp11_8295094/8295094_lod02.skin
 8295272;models/unknown/unk_exp11_8295094/8295094_lod03.skin
-8296145;Interface/Icons/Unknown_8296145.blp
-8296146;Interface/Icons/Unknown_8296146.blp
-8296147;Interface/Icons/Unknown_8296147.blp
-8296148;Interface/Icons/Unknown_8296148.blp
-8296149;Interface/Icons/Unknown_8296149.blp
-8296150;Interface/Icons/Unknown_8296150.blp
-8296151;Interface/Icons/Unknown_8296151.blp
 8297017;models/unknown/unk_exp11_8282284/828228400.skin
 8297021;models/unknown/unk_exp11_8282284/8282284_lod01.skin
 8297025;models/unknown/unk_exp11_8282284/8282284_lod02.skin
@@ -231283,10 +231274,6 @@
 8432293;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432293.ogg
 8432294;Sound/Creature/The_Storyteller/VO_1217_The_Storyteller_8432294.ogg
 8444402;models/world/unk_exp11_8444402/8444402.m2
-8444442;Interface/Icons/WhispersoftheWorldsoul_8444442.blp
-8444443;Interface/Icons/Barrage_8444443.blp
-8444444;Interface/Icons/OppressiveExpulsion_8444444.blp
-8444445;Interface/Icons/EyesofMidnight_8444445.blp
 8444772;models/unknown/unk_exp00_8444772/8444772.m2
 8444780;models/unknown/unk_exp00_8444772/8444772_8444780.blp
 8444781;models/unknown/unk_exp00_8444772/8444772_8444781.blp
@@ -231524,7 +231511,6 @@
 8449932;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8449932.blp
 8449933;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8449933.blp
 8449934;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8449934.blp
-8449954;Interface/Icons/Unknown_8449954.blp
 8449983;spells/textures/fullscreeneffect_blend_8449983.blp
 8449984;spells/textures/fullscreeneffect_8449984.blp
 8450813;World/Expansion11/Doodads/Dungeon/12DU_WorldCore_Debris03_8450813.blp
@@ -231868,8 +231854,6 @@
 8469524;World/WMO/autogen-names/stormwindcity/21138_286_lod1.wmo
 8469525;World/WMO/autogen-names/stormwindcity/21138_286_lod2.wmo
 8469526;World/WMO/autogen-names/stormwindcity/21138_288.wmo
-8469895;Interface/Icons/PreystalkersRage_8469895.blp
-8469896;Interface/Icons/PreystalkersAgony_8469896.blp
 8469914;models/world/unk_exp11_8298765/8298765_DyeColorMap_8469914.blp
 8469919;models/world/unk_exp11_8298765/8298765_DyeInfluenceMap_8469919.blp
 8469924;models/world/8298765_8483899/8298765_8483899_8469924.blp
@@ -233563,8 +233547,6 @@
 8519059;models/unknown/unk_exp11_8487645/8487645_lod01.skin
 8519063;models/unknown/unk_exp11_8487645/8487645_lod02.skin
 8519068;models/unknown/unk_exp11_8487645/8487645_lod03.skin
-8519357;Interface/Icons/Unknown_8519357.blp
-8519358;Interface/Icons/Unknown_8519358.blp
 8519370;World/Expansion11/Doodads/PlayerHousing/12PH_Holiday_XMasGift01_RibbonOnly_8519370.blp
 8519397;World/Expansion11/Doodads/PlayerHousing/12PH_Holiday_XMasGift01_NoRibbon_8519397.blp
 8519608;models/unktextures/11FX_Flare_Holy_2x2_8519608.blp
@@ -236032,10 +236014,6 @@
 8592775;models/unknown/unk_exp11_8592775/8592775.m2
 8592776;models/unknown/unk_exp11_8592776/8592776.m2
 8592777;models/unknown/unk_exp11_8592777/8592777.m2
-8592992;Interface/Icons/SpacetimeDilation_8592992.blp
-8593014;Interface/Icons/CollectiveMemories_8593014.blp
-8593046;Interface/Icons/Pulverized_8593046.blp
-8593047;Interface/Icons/StellarCollapse_8593047.blp
 8593244;Housing/Thumbnails/ScarletBanner01_8593244.blp
 8593245;Housing/Thumbnails/PA_Book_05_8593245.blp
 8593287;Item/ObjectComponents/head/helm_plate_outdoorazerite_c_01_Be_m_8593287.blp

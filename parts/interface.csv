@@ -176448,6 +176448,7 @@
 8268284;Interface/AddOns/Blizzard_FrameXMLBase/Blizzard_FrameXMLBase.toc
 8268353;Interface/Questframe/QuestTracker2xc60.BLP
 8268356;Interface/Questframe/QuestTrackerc60.BLP
+8268560;Interface/ICONS/INV_1215_Jewelry_Ring_Kithix.blp
 8268561;Interface/Icons/INV_1215_Toy_Kithix_Hearthstone.blp
 8268562;Interface/Icons/INV_1215_Trinket_Eclipse_Sigil.blp
 8268569;Interface/Icons/INV_1215_Trinket_Shield_Fragment.blp
@@ -176483,6 +176484,7 @@
 8270410;Interface/ICONS/INV_TrikeBakerMount_Purple.blp
 8270411;Interface/ICONS/INV_TrikeBakerMount_Green.blp
 8270412;Interface/ICONS/INV_TrikeBakerMount_Blue.blp
+8270504;Interface/ICONS/INV_1215_Achievement_Aqir_Invasion.blp
 8271387;Interface/AddOns/Blizzard_ActionBar/WoWHack/ActionButtonOverrides.lua
 8271388;Interface/AddOns/Blizzard_ActionBar/WoWHack/UltimateButtonDecoration.xml
 8279819;Interface/AddOns/Blizzard_FrameXML/Camelot/InstanceDifficultyOverrides.lua
@@ -176799,6 +176801,13 @@
 8295063;Interface/HUD/TaleboundActionBarFXMask01.blp
 8295065;Interface/HUD/TaleboundActionBarFXMask022x.blp
 8295067;Interface/HUD/TaleboundActionBarFXMask02.blp
+8296145;Interface/ICONS/INV_Shield_1H_BasicSwords_A_01.blp
+8296146;Interface/ICONS/INV_Shield_1H_BasicSkull_A_01.blp
+8296147;Interface/ICONS/INV_Shield_1H_BasicKite_A_01.blp
+8296148;Interface/ICONS/INV_Shield_1H_BasicBoar_A_01.blp
+8296149;Interface/ICONS/INV_Glaive_1H_Basic_A_01.blp
+8296150;Interface/ICONS/INV_Knife_1H_Basic_A_01.blp
+8296151;Interface/ICONS/INV_Knife_1H_Basic_A_02.blp
 8297213;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidKithix_Wing1Q.blp
 8297214;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidKithix_Wing2Q.blp
 8297215;Interface/LFGFRAME/UI-LFG-BACKGROUND-WOD_RaidKithix_Wing3Q.blp
@@ -177079,6 +177088,10 @@
 8430628;Interface/HUD/UIGroupManager2xc60.BLP
 8431072;Interface/AddOns/Blizzard_FrameXMLUtil/Camelot/QuestUtilsOverrides.lua
 8431073;Interface/AddOns/Blizzard_FrameXMLUtil/Mainline/QuestUtilsOverrides.lua
+8444442;Interface/ICONS/INV_CosmicVoid_Debuff_2.blp
+8444443;Interface/ICONS/INV_CosmicVoid_Missile_2.blp
+8444444;Interface/ICONS/INV_CosmicVoid_Nova_2.blp
+8444445;Interface/ICONS/INV_CosmicVoid_Orb_2.blp
 8444693;Interface/AddOns/Blizzard_StatusTrackingBar/Shared/StatusTrackingBarConstants.lua
 8448049;Interface/WorldMap/WorldCore/Archaedas1.blp
 8448050;Interface/WorldMap/WorldCore/Archaedas10.blp
@@ -177436,6 +177449,7 @@
 8448428;Interface/WorldMap/WorldCore/SolacePoint9.blp
 8448832;Interface/AddOns/Blizzard_APIDocumentationGenerated/SwingTimerDocumentation.lua
 8449700;Interface/HUD/UINameplatesc60.BLP
+8449954;Interface/ICONS/INV_Tabard_Anguish_B_01.blp
 8449955;Interface/ICONS/INV_Belt_Plate_RaidWarriorWorldsoul_D_01.blp
 8449956;Interface/ICONS/INV_Boot_Plate_RaidWarriorWorldsoul_D_01.blp
 8449957;Interface/ICONS/INV_Bracer_Plate_RaidWarriorWorldsoul_D_01.blp
@@ -177690,6 +177704,8 @@
 8467861;Interface/AddOns/Blizzard_UnitFrame/Mainline/UnitFrameUtil.lua
 8467862;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.lua
 8467863;Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardOverview.xml
+8469895;Interface/ICONS/INV_ManaWyrm2Mount_Void_Armored.blp
+8469896;Interface/ICONS/INV_ManaWyrm2Mount_Void_Ornate.blp
 8469897;Interface/ICONS/INV_Azerite_Beam.blp
 8469898;Interface/Icons/INV_Azerite_Buff.blp
 8469899;Interface/ICONS/INV_Azerite_Debuff.blp
@@ -178012,6 +178028,8 @@
 8518870;Interface/AddOns/Blizzard_UnitFrame/Mainline/DruidComboPoint.xml
 8518871;Interface/AddOns/Blizzard_UnitFrame/Mainline/RogueComboPoint.lua
 8518872;Interface/AddOns/Blizzard_UnitFrame/Mainline/RogueComboPoint.xml
+8519357;Interface/ICONS/INV_Chest_Armor_SweatSuit_A_01_WinterVeil.blp
+8519358;Interface/ICONS/INV_Pant_Armor_SweatSuit_A_01_WinterVeil.blp
 8519489;Interface/AddOns/Blizzard_Settings_Shared/Camelot/AudioOverrides.lua
 8519490;Interface/AddOns/Blizzard_UnitFrame/Mainline/TravelerManaPip.lua
 8519491;Interface/AddOns/Blizzard_UnitFrame/Mainline/TravelerManaPip.xml
@@ -178267,14 +178285,18 @@
 8592989;Interface/ICONS/INV_122_Ability_Xalatath_DevourtheWorldsoul.blp
 8592990;Interface/ICONS/INV_122_Ability_Xalatath_Entrap.blp
 8592991;Interface/ICONS/INV_122_Ability_Xalatath_FalsePromises.blp
+8592992;Interface/ICONS/INV_122_Ability_Xalatath_Flare_CosmicVoid.blp
 8592993;Interface/ICONS/INV_122_Ability_Xalatath_FractureTheCosmos.blp
 8593011;Interface/ICONS/INV_122_Ability_Xalatath_GalaxysCloak.blp
 8593012;Interface/ICONS/INV_122_Ability_Xalatath_HungeringStrike.blp
 8593013;Interface/ICONS/INV_122_Ability_Xalatath_Nightmares.blp
+8593014;Interface/ICONS/INV_122_Ability_Xalatath_PsychicLink_CosmicVoid.blp
 8593015;Interface/ICONS/INV_122_Ability_Xalatath_ShadesOfDarkness.blp
 8593016;Interface/ICONS/INV_122_Ability_Xalatath_Torment.blp
 8593017;Interface/ICONS/INV_122_Ability_Xalatath_Tormented.blp
 8593041;Interface/ICONS/INV_122_Ability_Xalatath_TwilightExecution.blp
+8593046;Interface/ICONS/INV_122_Ability_Xalatath_TwilightHellfire_CosmicVoid.blp
+8593047;Interface/ICONS/INV_122_Ability_Xalatath_VoidShield_CosmicVoid.blp
 8593048;Interface/ICONS/INV_122_Ability_Xalatath_WhispersofDissension.blp
 8593518;Interface/ICONS/INV_Cape_Plate_OutdoorAzerite_C_01.blp
 8593519;Interface/ICONS/INV_Chest_Plate_OutdoorAzerite_C_01.blp
