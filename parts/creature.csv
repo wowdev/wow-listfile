@@ -41712,8 +41712,8 @@
 1956687;creature/ogrepirate/ogrepirate00.skin
 1956688;creature/ogrepirate/ogrepirate01.skin
 1956689;creature/ogrepirate/ArmorReflect4.blp
-1956693;creature/ogrepirate/ogrepirate_body.blp
-1956694;creature/ogrepirate/ogrepirate_body_blood.blp
+1956693;Creature/Ogrepirate/Orgrepirate_Body.blp
+1956694;Creature/Ogrepirate/Orgrepirate_Body_Bloody.blp
 1956695;creature/ogrepirate/ogrepirate_armor.blp
 1956698;creature/dolphin2/dolphin_blue.blp
 1956699;creature/dolphin2/dolphin_bluedark.blp
@@ -44066,6 +44066,9 @@
 2168123;creature/parrotmount/wagon_bits.blp
 2168127;creature/waterelemental2/waterelemental2.m2
 2168192;creature/waterelemental2/waterelemental2_teal.blp
+2168193;Creature/WaterElemental2/WaterElemental2FX_Scroll1.blp
+2168194;Creature/WaterElemental2/WaterElemental2FX_Scroll2.blp
+2168195;Creature/WaterElemental2/WaterElemental2FX_Scroll3.blp
 2168196;creature/waterelemental2/holydust_blendadd.blp
 2168197;creature/waterelemental2/oldglass.blp
 2168198;creature/waterelemental2/water_hard_blendadd_edioted.blp
@@ -44096,6 +44099,7 @@
 2168557;creature/waterelemental2/waterelemental2_asset_7.blp
 2168558;creature/waterelemental2/waterelemental2_asset_8.blp
 2168559;creature/waterelemental2/waterelemental2_asset_9.blp
+2168563;Creature/WaterElemental2/WaterElemental2FX_Scroll4.blp
 2168564;creature/waterelemental2/waterelemental2_red.blp
 2168565;creature/waterelemental2/waterelemental2_purple.blp
 2168566;creature/waterelemental2/waterelemental2_green.blp
@@ -73714,6 +73718,7 @@
 6025501;Creature/RidingPhoenix/White8x8.blp
 6025502;Creature/RidingPhoenix/PlasmaPartiBaseGlow2_Mask.blp
 6025505;Creature/RidingPhoenix2/PlasmaPartiBaseGlow2_Mask_Orange.blp
+6025507;Creature/RidingPhoenix2/Ribbon_Test1_Blur.blp
 6025966;Creature/MimicPresent/MimicPresent.m2
 6025968;Creature/MimicPresent/WaterfallMist.blp
 6025971;Creature/MimicPresent/fire_reflection.blp
@@ -80262,6 +80267,7 @@
 7304570;Creature/BullMount/8FX_Basic_Spark_Sheet_GrayScale.blp
 7304571;Creature/BullMount/8FX_Painted_CloudScroll_03_512.blp
 7304574;Creature/BullMount/8FX_Generic_Stars_Cyan.blp
+7304575;Creature/Bullmount/11FX_Arcane_Star_Core_A_Blue_Desat.blp
 7304577;Creature/BullMount/11FX_Dragonhawk_Chromatic_Energy.blp
 7304578;Creature/BullMount/10FX_EnergyStars_Lift_02.blp
 7304579;Creature/BullMount/7FX_AlphaMask_Glow_Blue7.blp

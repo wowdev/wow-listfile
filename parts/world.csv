@@ -121989,7 +121989,7 @@
 1675141;world/expansion06/doodads/eredar/7er_vindicaar_window04_purple00.skin
 1675143;world/expansion06/doodads/eredar/7er_vindicaar_window02_purple00.skin
 1675147;world/expansion07/doodads/serpentine/8se_serpentine_forge0100.skin
-1675149;world/expansion07/doodads/serpentine/Gray_64.blp
+1675149;World/Expansion07/Doodads/Serpentine/8SE_Serpentine_Forge01.blp
 1675158;world/expansion07/doodads/zuldazarzone/8zul_tallflower_b0100.skin
 1675160;world/expansion07/doodads/zuldazarzone/8zul_tallflower_01.blp
 1675161;world/expansion07/doodads/serpentine/8se_serpentine_barricade0100.skin
@@ -131566,6 +131566,8 @@
 1954160;world/expansion07/doodads/dungeon/doodads/8du_seapriest_wallscrolls01.blp
 1954191;world/expansion07/doodads/dungeon/doodads/8du_goldcity_doorway01.blp
 1954193;world/expansion07/doodads/dungeon/doodads/7fx_volumetriccloud_a.blp
+1954199;World/Expansion07/Doodads/ZuldazarZone/8ZUL_CarnivoriousPlant02.blp
+1954203;World/Expansion07/Doodads/ZuldazarZone/8ZUL_CarnivoriousPlant01.blp
 1954222;world/expansion07/doodads/fx/8fx_electric_ember.blp
 1954226;world/expansion07/doodads/fx/7fx_alphamask_glow_blue3.blp
 1954228;world/expansion07/doodads/fx/lightning_large_01.blp
@@ -233912,6 +233914,7 @@
 4640854;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod01.skin
 4640856;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod02.skin
 4640858;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod03.skin
+4640861;World/Expansion09/Doodads/Tuskarr/Water_Caustic_BlendadD4.blp
 4640862;world/expansion09/doodads/tuskarr/8fx_water_scroll_alpha2.blp
 4640932;World/Expansion09/Doodads/Dragon/10DG_Dragon_Anvil02.m2
 4641143;World/Expansion09/Doodads/Primalist/10PM_Primalist_AirSwirly01.m2
@@ -294586,6 +294589,7 @@
 6733737;World/Expansion01/Doodads/SHADOWMOON/RUNE/Star8b.blp
 6733748;World/EXPANSION03/DOODADS/FIRELANDS/Lavapool/BlackrockV2_Lava_Glow_TEX.blp
 6733749;World/EXPANSION03/DOODADS/FIRELANDS/Lavapool/firelands_lava.blp
+6733770;World/Expansion01/Doodads/Zulaman/Doors/T_VFX_Fire01_A64_Blank3.blp
 6733773;World/Expansion01/Doodads/ZULAMAN/DOORS/T_VFX_Border.blp
 6733774;World/Expansion01/Doodads/ZULAMAN/DOORS/T_VFX_FIRE01_A64_BLANK.blp
 6733775;World/Expansion01/Doodads/ZULAMAN/DOORS/Star7_twirl.blp
