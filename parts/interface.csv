@@ -178422,3 +178422,8 @@
 8669960;Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua
 8670951;Interface/ICONS/INV_Ore_Worldcore.blp
 8674434;Interface/AddOns/Blizzard_Deprecated/Shared/Deprecated_12_1_7.lua
+8676265;Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseGamepad.lua
+8676266;Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseItemPickerFrame.lua
+8676267;Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseItemPickerFrame.xml
+8682702;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.toc
+8682703;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.lua
