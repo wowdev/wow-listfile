@@ -342987,6 +342987,7 @@
 8254601;Item/ObjectComponents/Head/Helm_Mail_A_02_OrM_lod01.skin
 8254603;Item/ObjectComponents/Head/Helm_Mail_A_02_OrM_lod02.skin
 8254765;Item/ObjectComponents/Head/Helm_Robe_C_01_GnM_lod01.skin
+8254769;Item/ObjectComponents/Head/Helm_Robe_C_01_TrF_lod01.skin
 8260996;Item/ObjectComponents/weapon/polearm_2h_krampus_c_0100.skin
 8260998;Item/ObjectComponents/weapon/polearm_2h_krampus_c_01_lod01.skin
 8261003;Item/ObjectComponents/weapon/polearm_2h_krampus_c_01_lod02.skin
@@ -349584,6 +349585,10 @@
 8629978;Item/ObjectComponents/collections/chest_armor_filigreed_d_01_Za_m_lod01.skin
 8629979;Item/ObjectComponents/collections/chest_armor_filigreed_d_01_Za_m_lod02.skin
 8629980;Item/ObjectComponents/collections/chest_armor_filigreed_d_01_Za_m_lod03.skin
+8630892;Item/ObjectComponents/Head/Helm_Plate_D_04_GnF_lod01.skin
+8630894;Item/ObjectComponents/Head/Helm_Plate_D_04_GnF_lod02.skin
+8633937;Item/ObjectComponents/Head/Helm_Leather_RaidRogue_A_01_NiM_lod01.skin
+8633939;Item/ObjectComponents/Head/Helm_Leather_RaidRogue_A_01_NiM_lod02.skin
 8647667;Item/ObjectComponents/Weapon/Sword_2H_Filigreed_C_01_Platinum.blp
 8647668;Item/ObjectComponents/Weapon/Sword_2H_Filigreed_C_01_Gold.blp
 8647669;Item/ObjectComponents/Weapon/Sword_2H_Filigreed_C_01_Brass.blp
