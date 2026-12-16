@@ -49909,6 +49909,7 @@
 2903843;creature/hunterkillership/7fx_smoketile_fire_ahard.blp
 2903844;creature/hunterkillership/7fx_wavey_mask_horizontal.blp
 2903846;creature/hunterkillership/AlphaMask_VerticalGradient.blp
+2903848;creature/hunterkillership/8FX_Arc_FlowerRing_Full.blp
 2903849;creature/hunterkillership/lightning_large_01.blp
 2903850;creature/hunterkillership/soft_flare_.blp
 2903851;creature/hunterkillership/ring_distortion.blp
@@ -52597,6 +52598,7 @@
 3155386;creature/voidetherealbosstentacle02/voidetherealbosstentacle02.m2
 3155388;creature/automatonlionmount2/automatonlionmount2_silver.blp
 3155408;creature/aspirantmale/aspirantmale1194-00.anim
+3155412;creature/voidetherealbosstentacle02/8FX_Alphamask_WavyHalf_Vert.blp
 3155414;creature/voidetherealbosstentacle02/voidetherealbosstentacle0200.skin
 3155463;creature/gargoyle2_female/gargoyle2_female.m2
 3155894;creature/gargoyle2_female/ArmorReflect_Rainbow.blp
@@ -59326,6 +59328,7 @@
 4034673;creature/salamanderwater/salamanderwater_pink.blp
 4034674;creature/salamanderwater/salamanderwater_purple.blp
 4034678;creature/salamanderwater/ArmorReflect4.blp
+4034682;creature/salamanderwater/WaterElemental2FX_Scroll3.blp
 4034683;creature/salamanderwater/salamanderwater00.skin
 4034684;creature/salamanderwater/salamanderwater_lod01.skin
 4034685;creature/salamanderwater/salamanderwater_lod02.skin
@@ -59528,6 +59531,7 @@
 4038452;creature/giro/giro0062-00.anim
 4043985;creature/salamanderwatermount/salamanderwatermount.m2
 4044019;creature/salamanderwatermount/ArmorReflect4.blp
+4044023;creature/salamanderwatermount/WaterElemental2FX_Scroll3.blp
 4044024;creature/salamanderwatermount/ArmorReflect_Hard_Round.blp
 4044025;creature/salamanderwatermount/salamanderwatermount00.skin
 4044026;creature/salamanderwatermount/salamanderwatermount_lod01.skin
@@ -61267,6 +61271,7 @@
 4219443;creature/tigermount/8fx_hard_flash_.blp
 4219444;creature/tigermount/8FX_Fire_Toon_BW_02.blp
 4219447;creature/tigermount/water_tide2_seamless.blp
+4219448;creature/tigermount/7FX_Wavey_Mask_03_Vert_Blend.blp
 4220162;creature/giro/giro_lod01.skin
 4220163;creature/giro/giro_lod02.skin
 4220164;creature/giro/giro_lod03.skin
@@ -63888,6 +63893,7 @@
 4559359;creature/stormelemental/grey50percentsquare16x16_a.blp
 4559360;creature/stormelemental/Smoke_Soft_01.blp
 4559363;creature/stormelemental/White8x8.blp
+4559365;creature/stormelemental/7FX_Alphamask_GlowBright01.blp
 4559367;creature/stormelemental/7fx_lightning_scroll_trail2_v3.blp
 4559368;creature/stormelemental/10FX_General_Blip.blp
 4559369;creature/stormelemental/lightning_large_02.blp
@@ -68041,6 +68047,7 @@
 5195478;creature/Vyranoth/Smoke_Generic_PaintyMask01_Blend.blp
 5195479;creature/Vyranoth/8FX_ExplosionSmoke_A.blp
 5195480;creature/Vyranoth/10FX_ShadowEatAway_Small_White.blp
+5195481;creature/Vyranoth/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5195482;creature/Vyranoth/White8x8.blp
 5195484;creature/Vyranoth/smoke_loose_02_256_blend_contrast.blp
 5196946;Creature/UnicornMoose/UnicornMoose/ArmorReflect4.blp
@@ -68733,6 +68740,7 @@
 5262383;creature/IGC_Vyranoth/10FX_Ember_Glow_White.blp
 5262384;creature/IGC_Vyranoth/White8x8.blp
 5262385;creature/IGC_Vyranoth/10FX_ShadowEatAway_Small_White.blp
+5262386;creature/IGC_Vyranoth/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5262387;creature/IGC_Vyranoth/Smoke_Generic_PaintyMask01_Blend.blp
 5262388;creature/IGC_Vyranoth/8FX_ExplosionSmoke_A.blp
 5262389;creature/IGC_Vyranoth/smoke_loose_02_256_blend_contrast.blp
@@ -69477,6 +69485,7 @@
 5363063;creature/IGC_Vyranoth2/Smoke_Generic_PaintyMask01_Blend.blp
 5363064;creature/IGC_Vyranoth2/8FX_ExplosionSmoke_A.blp
 5363065;creature/IGC_Vyranoth2/10FX_ShadowEatAway_Small_White.blp
+5363066;creature/IGC_Vyranoth2/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5363067;creature/IGC_Vyranoth2/10FX_Ember_Glow_White.blp
 5363068;creature/IGC_Vyranoth2/White8x8.blp
 5363069;creature/IGC_Vyranoth2/smoke_loose_02_256_blend_contrast.blp
@@ -70200,6 +70209,7 @@
 5480440;creature/IGC_Vyranoth3/Smoke_Generic_PaintyMask01_Blend.blp
 5480442;creature/IGC_Vyranoth3/8FX_ExplosionSmoke_A.blp
 5480444;creature/IGC_Vyranoth3/10FX_ShadowEatAway_Small_White.blp
+5480446;creature/IGC_Vyranoth3/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5480448;creature/IGC_Vyranoth3/10FX_Ember_Glow_White.blp
 5480450;creature/IGC_Vyranoth3/White8x8.blp
 5480452;creature/IGC_Vyranoth3/FrostmourneA2.blp
@@ -70987,6 +70997,7 @@
 5569269;Creature/DwarvenMechBoss/8FX_Basic_Spark_Sheet.blp
 5569270;Creature/DwarvenMechBoss/7fx_alphamask_glow_red512.blp
 5569271;Creature/DwarvenMechBoss/7FX_AlphaMask_FlairBlur_256.blp
+5569272;Creature/DwarvenMechBoss/7FX_Alphamask_Glow_02.blp
 5569273;Creature/DwarvenMechBoss/molten_scroll.blp
 5569275;Creature/DwarvenMechBoss/7FX_AlphaMask_Glow_01.blp
 5569518;creature/stormcrowmount_solar/stormcrowmount_arcane0062-00.anim
@@ -71810,6 +71821,7 @@
 5751936;Creature/OwlPet/Ember_Offset_Grey.blp
 5751939;Creature/SnowOwlPet/RibbonBlur1.blp
 5751947;Creature/SnowOwlPet/7FX_SmokeTile_Bright_A2_Horizontal_Blur.blp
+5751951;Creature/SnowOwlPet/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5752188;Creature/SpiderPet/SpiderPet.m2
 5752316;Creature/OnyxPanther/ArmorReflect_Rainbow.blp
 5752317;Creature/OnyxPanther/OrbReflectBright.blp
@@ -72803,8 +72815,10 @@
 5880035;Creature/Yeti_Greench2/Yeti_Greench2.m2
 5880038;Creature/YetiGreench2Pet/YetiGreench2Pet.m2
 5882333;Creature/CelestialCatMount/Sparkle_Blue.blp
+5882334;Creature/CelestialCatMount/10FX_ArcaneEnergy_Bright_Alift.blp
 5882335;Creature/CelestialCatMount/grey50percentsquare16x16_a.blp
 5882338;Creature/CelestialCatMount/WispyMagic_Vert_AzeriteMist_Blue_128_LessAlpha_Sphere_Grey.blp
+5882340;Creature/CelestialCatMount/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 5882341;Creature/CelestialCatMount/7FX_AlphaMask_GlowBrightDonut_01.blp
 5882502;Creature/Hyena2GoblinMount/Hyena2GoblinMount.m2
 5882504;Creature/GoblinFlyingMachine/GoblinFlyingMachine.m2
@@ -73394,6 +73408,7 @@
 5929338;Creature/IGC_FaerinLothar/IGC_FaerinLothar1456-23.anim
 5929431;Creature/IGC_Xalatath/FB_ShadowEatAway_Void1_BA.blp
 5929432;Creature/IGC_Xalatath/Clouds01_DiscPriest_BluePurple_AlphaLift.blp
+5929452;Creature/IGC_Xalatath/7FX_Alphamask_GlowBright01.blp
 5929456;Creature/IGC_Xalatath/7FX_AlphaMask_GlowBright_SR512.blp
 5929459;Creature/IGC_Xalatath/Metal_Reflect.blp
 5929463;Creature/IGC_Xalatath/ArmorReflect4.blp
@@ -73717,6 +73732,7 @@
 6025499;Creature/RidingPhoenix/Gray8x8.blp
 6025501;Creature/RidingPhoenix/White8x8.blp
 6025502;Creature/RidingPhoenix/PlasmaPartiBaseGlow2_Mask.blp
+6025504;Creature/RidingPhoenix/Ribbon_Test1_Blur.blp
 6025505;Creature/RidingPhoenix2/PlasmaPartiBaseGlow2_Mask_Orange.blp
 6025507;Creature/RidingPhoenix2/Ribbon_Test1_Blur.blp
 6025966;Creature/MimicPresent/MimicPresent.m2
@@ -73970,6 +73986,7 @@
 6055710;Creature/Saptor/Saptor_Brown_Glow.blp
 6055711;Creature/Saptor/Saptor_Purple_Glow.blp
 6055712;Creature/Saptor/Saptor_Red_Glow.blp
+6055713;Creature/Saptor/10FX_Ember_Glow_White_BA.blp
 6055719;Creature/Saptor/Organic_Smooth.blp
 6055721;Creature/Saptor/Saptor0061-00.anim
 6055723;Creature/Saptor/Saptor0097-00.anim
@@ -74310,6 +74327,7 @@
 6119799;Creature/BlizzardPhoenixMount/White8x8.blp
 6119800;Creature/BlizzardPhoenixMount/10FX_Precast_Smoke_White.blp
 6119802;Creature/BlizzardPhoenixMount/7fx_energyscroll_desat.blp
+6119805;Creature/BlizzardPhoenixMount/8FX_Painted_CloudScroll_03_Solid.blp
 6119808;Creature/BlizzardPhoenixMount/10FX_Painted_CloudScroll_03.blp
 6119811;Creature/BlizzardPhoenixMount/7FX_AlphaMask_GlowBrighterDonut_02.blp
 6119814;Creature/BlizzardPhoenixMount/9FX_HeroAura_RibbonMask_08.blp
@@ -74500,6 +74518,7 @@
 6157078;Creature/DarkPhoenix/Gray8x8.blp
 6157080;Creature/DarkPhoenix/White8x8.blp
 6157081;Creature/DarkPhoenix/PlasmaPartiBaseGlow2_Mask.blp
+6157083;Creature/DarkPhoenix/Ribbon_Test1_Blur.blp
 6158141;creature/Ethereal2_F/Ethereal2_F00.skin
 6158142;creature/Ethereal2_F/Ethereal2_F_lod01.skin
 6158143;creature/Ethereal2_F/Ethereal2_F_lod02.skin
@@ -75022,6 +75041,7 @@
 6240541;Creature/Sporebat3/Sporebat3_Green.blp
 6240542;Creature/Sporebat3/Sporebat3_Purple.blp
 6240543;Creature/Sporebat3/Sporebat3_Red.blp
+6240588;Creature/Sporebat3/10FX_Ember_Glow_White_BA.blp
 6240595;Creature/Sporebat3/Sporebat300.skin
 6240597;Creature/Sporebat3/Sporebat3_lod01.skin
 6240599;Creature/Sporebat3/Sporebat3_lod02.skin
@@ -75152,6 +75172,7 @@
 6254067;Creature/Soulbindernaazindhri/Soulbindernaazindhri.m2
 6254071;creature/Fractillus/Fractillus.m2
 6254073;Creature/SoulScribe/SoulScribe.m2
+6254095;Creature/Sporebat3Mount/10FX_Ember_Glow_White_BA.blp
 6254104;Creature/Sporebat3Mount/Eyes_Lense.blp
 6254107;Creature/Sporebat3Mount/Sporebat3Mount00.skin
 6254109;Creature/Sporebat3Mount/Sporebat3Mount_lod01.skin
@@ -75210,6 +75231,7 @@
 6256719;Creature/RedPandaMount/White8x8.blp
 6256720;Creature/RedPandaMount/9FX_Water_Ripple_01.blp
 6256721;Creature/RedPandaMount/Water_Ripple_03.blp
+6256726;Creature/RedPandaMount/7FX_Alphamask_Glow_03.blp
 6256727;Creature/RedPandaMount/ArmorReflect4.blp
 6256733;Creature/RedPandaMount/RedPandaMount0097-00.anim
 6256735;Creature/RedPandaMount/RedPandaMount0096-00.anim
@@ -75406,6 +75428,7 @@
 6322042;Creature/ArathiLynxMount/ArathiLynxMount_Armor_Nightfall.blp
 6322043;Creature/ArathiLynxMount/ArathiLynxMount_Nightfall.blp
 6322772;Creature/FoxPetDetectiveClassic.blp
+6323295;Creature/GroveCrawler/10FX_Ember_Glow_White_BA.blp
 6323296;Creature/GroveCrawler/White8x8.blp
 6323298;Creature/GroveCrawler/ArmorReflect4.blp
 6323299;Creature/GroveCrawler/GroveCrawler00.skin
@@ -75671,6 +75694,7 @@
 6365308;Creature/VrykulFemale2/VrykulFemale2_lod02.skin
 6365310;Creature/VrykulFemale2/VrykulFemale2_lod03.skin
 6365418;creature/DRIVEMount/Skywall_Fog_Clouds_02.blp
+6365419;creature/DRIVEMount/8FX_Painted_CloudScroll_03_Solid.blp
 6365453;creature/Ethereal2_M/Ethereal2_M0084-00.anim
 6365460;creature/Ethereal2_F/Ethereal2_F0084-00.anim
 6365972;creature/GoblinTrike01_HD/Metal_Reflect.blp
@@ -75721,6 +75745,7 @@
 6368267;Creature/Nexuskingsalhadaar/Nexuskingsalhadaar0075-00.anim
 6368268;Creature/Nexuskingsalhadaar/Nexuskingsalhadaar0084-00.anim
 6368405;Creature/IGC_Gallywix/ArmorReflect4.blp
+6368412;Creature/IGC_Gallywix/7FX_Alphamask_GlowBright01.blp
 6368416;Creature/IGC_Gallywix/7FX_AlphaMask_GlowBright_SR512.blp
 6368419;Creature/IGC_Gallywix/Metal_Reflect.blp
 6368423;Creature/IGC_Gallywix/IGC_Gallywix00.skin
@@ -75730,6 +75755,7 @@
 6368486;Creature/IGC_Renzik/IGC_Renzik00.skin
 6368489;Creature/IGC_Xalatath2/FB_ShadowEatAway_Void1_BA.blp
 6368490;Creature/IGC_Xalatath2/Clouds01_DiscPriest_BluePurple_AlphaLift.blp
+6368506;Creature/IGC_Xalatath2/7FX_Alphamask_GlowBright01.blp
 6368509;Creature/IGC_Xalatath2/7FX_AlphaMask_GlowBright_SR512.blp
 6368513;Creature/IGC_Xalatath2/Metal_Reflect.blp
 6368517;Creature/IGC_Xalatath2/ArmorReflect4.blp
@@ -76511,6 +76537,7 @@
 6648527;Creature/IGC_Gallywix/IGC_Gallywix1456-09.anim
 6648529;Creature/IGC_Gallywix/IGC_Gallywix1456-10.anim
 6648531;Creature/IGC_Gallywix/IGC_Gallywix1456-11.anim
+6648563;Creature/IGC_Azir/7FX_Alphamask_GlowBright01.blp
 6648565;Creature/IGC_Azir/7FX_AlphaMask_GlowBright_SR512.blp
 6648567;Creature/IGC_Azir/Metal_Reflect.blp
 6648569;Creature/IGC_Azir/ArmorReflect4.blp
@@ -76522,6 +76549,7 @@
 6648576;Creature/IGC_Azir/IGC_Azir1452-05.anim
 6648577;Creature/IGC_Azir/IGC_Azir1452-06.anim
 6651354;Creature/GoblinShredderMechBoss/10FX_Lightning_Circle_512.blp
+6651356;Creature/GoblinShredderMechBoss/7FX_Alphamask_Glow_Blue_01.blp
 6651358;Creature/GoblinShredderMechBoss/grey50percentsquare16x16_a.blp
 6651360;Creature/GoblinShredderMechBoss/7fx_fire_puff_white_v2.blp
 6651362;Creature/GoblinShredderMechBoss/7fx_lightning_scroll_trail2_v2.blp
@@ -76554,6 +76582,7 @@
 6652683;Creature/Blistercreep/Blistercreep_lod02.skin
 6652687;Creature/Blistercreep/Blistercreep_lod03.skin
 6652727;Creature/BloodKnightCharger/BloodKnightCharger.m2
+6653101;creature/Ethereal2_M/7FX_Desat_Ghostly_Fire_Wrap_Gray.blp
 6653923;Creature/ResinRhinoMount/ResinRhinoMount.m2
 6654641;Creature/HarronirCat/HarronirCat_Body_Blue.blp
 6654642;Creature/HarronirCat/HarronirCat_Body_Dark.blp
@@ -76967,6 +76996,7 @@
 6724868;Creature/Soulbindernaazindhri/Smoke_Loose_02_256_Blend_Blur.blp
 6724870;Creature/Soulbindernaazindhri/11FX_Arcane_Smoke_Energy_Blue.blp
 6724872;Creature/Soulbindernaazindhri/11FX_Arcane_Star_Core_A_Blue.blp
+6724876;Creature/Soulbindernaazindhri/7FX_Desat_Ghostly_Fire_Wrap_Gray.blp
 6724880;Creature/Soulbindernaazindhri/grey50percentsquare16x16_a.blp
 6724885;Creature/Soulbindernaazindhri/Flares_Varied_ArcaneVarietyPinkBlue_BA.blp
 6724887;Creature/Soulbindernaazindhri/Flare1_TC_Shadow.blp
@@ -77306,6 +77336,7 @@
 6794461;Creature/IGC_Alleria3/IGC_Alleria300.skin
 6794486;Creature/IGC_Xalatath3/FB_ShadowEatAway_Void1_BA.blp
 6794487;Creature/IGC_Xalatath3/Clouds01_DiscPriest_BluePurple_AlphaLift.blp
+6794497;Creature/IGC_Xalatath3/7FX_Alphamask_GlowBright01.blp
 6794499;Creature/IGC_Xalatath3/7FX_AlphaMask_GlowBright_SR512.blp
 6794501;Creature/IGC_Xalatath3/Metal_Reflect.blp
 6794503;Creature/IGC_Xalatath3/ArmorReflect4.blp
@@ -78981,6 +79012,7 @@
 7117891;Creature/DKMount/DKMountFel2.blp
 7117892;Creature/DKMount/DKMountFel1.blp
 7117921;Creature/Tripod2/ToonSmoke16.blp
+7117923;Creature/Tripod2/10FX_Ember_Glow_White_BA.blp
 7117924;Creature/Tripod2/Tripod20061-00.anim
 7117925;Creature/Tripod2/Tripod200.skin
 7117926;Creature/Tripod2/Tripod2_lod01.skin
@@ -78998,6 +79030,7 @@
 7118811;Creature/BerserkerKaijuVoid/BerserkerKaijuVoid_lod02.skin
 7118813;Creature/BerserkerKaijuVoid/BerserkerKaijuVoid_lod03.skin
 7118817;Creature/ArcaneGolem2Mount/ArcaneGolem2Mount.m2
+7119341;Creature/GroveCrawlerMount/10FX_Ember_Glow_White_BA.blp
 7119342;Creature/GroveCrawlerMount/White8x8.blp
 7119344;Creature/GroveCrawlerMount/ArmorReflect4.blp
 7119345;Creature/GroveCrawlerMount/GroveCrawlerMount0100-00.anim
@@ -80141,6 +80174,7 @@
 7289981;Creature/TurkeyMount/TurkeyMount0101-00.anim
 7290028;Creature/DHFemaleDPS_Void/Gray8x8.blp
 7290029;Creature/DHFemaleDPS_Void/8fx_visions_void_voidformeye.blp
+7291264;Creature/Nexuskingsalhadaar/7FX_Desat_Ghostly_Fire_Wrap_Gray.blp
 7291266;Creature/Nexuskingsalhadaar/White8x8.blp
 7291267;Creature/Nexuskingsalhadaar/Flares_Varied_ArcaneVariety_BA.blp
 7291268;Creature/Nexuskingsalhadaar/11FX_Arcane_Star_Core_A_Blue.blp
@@ -80234,6 +80268,7 @@
 7299950;Creature/ArcaneGolem2/ArcaneGolem2_lod03.skin
 7300006;Creature/ArcaneGolem2/ArcaneGolem2_Green.blp
 7300196;Creature/LunarHorsePet/Smoke_Soft_02.blp
+7300197;Creature/LunarHorsePet/8FX_Painted_CloudScroll_03_Solid.blp
 7300199;Creature/LunarHorsePet/8FX_Painted_CloudScroll_03_Bright_Solid.blp
 7300201;Creature/LunarHorsePet/FLARE05_BlendAdd2_rr.blp
 7301920;Creature/BabyManaWyrm/BabyManaWyrm_Blue.blp
@@ -80843,6 +80878,7 @@
 7442763;Creature/FungalGiant2/FungalGiant2_Skin_03.blp
 7442764;Creature/FungalGiant2/ToonSmoke16.blp
 7442766;Creature/FungalGiant2/armorreflect4.blp
+7442767;Creature/FungalGiant2/10FX_Ember_Glow_White_BA.blp
 7442768;Creature/FungalGiant2/FungalGiant20060-00.anim
 7442769;Creature/FungalGiant2/FungalGiant20062-00.anim
 7442770;Creature/FungalGiant2/FungalGiant20097-00.anim
@@ -81454,6 +81490,7 @@
 7487444;Creature/StormCrowMount_Fel/StormCrowMount_Fel.m2
 7488162;Creature/Dragonhawk2Mount/White8x8.blp
 7488164;Creature/Dragonhawk2Mount/grey50percentsquare16x16_a.blp
+7488165;Creature/Dragonhawk2Mount/9FX_Heroaura_Ribbonmask_14_Gradual.blp
 7488166;Creature/Dragonhawk2Mount/8fx_energygeo_gray_a.blp
 7488167;Creature/Dragonhawk2Mount/Gray8x8.blp
 7488910;Creature/ViciousSnapLizardMount/White8x8.blp
@@ -81461,6 +81498,7 @@
 7488913;Creature/ViciousSnapLizardMount/spores_splash.blp
 7488915;Creature/ViciousSnapLizardMount/7fx_lightraysup_full.blp
 7488917;Creature/ViciousSnapLizardMount/7FX_AlphaMask_Glow_YellowOrange.blp
+7488918;Creature/ViciousSnapLizardMount/9FX_Heroaura_Ribbonmask_14_Gradual.blp
 7488921;Creature/ViciousSnapLizardMount/Gray8x8.blp
 7488922;Creature/ViciousSnapLizardMount/8FX_Bit_Glow_03.blp
 7489681;Creature/BabyFaerieDragon/BabyFaerieDragonBlack.blp
@@ -81574,6 +81612,7 @@
 7498689;Creature/BabyAmaniBear/BabyAmaniBear_lod01.skin
 7498694;Creature/BabyAmaniBear/BabyAmaniBear_lod02.skin
 7498699;Creature/BabyAmaniBear/BabyAmaniBear_lod03.skin
+7498860;Creature/HorseDragonMount/9FX_Heroaura_Ribbonmask_14_Gradual.blp
 7498861;Creature/HorseDragonMount/lightningundertile_bw_2.blp
 7498864;Creature/HorseDragonMount/soft_flare_.blp
 7502512;Creature/ManaWyrm2Mount/8fx_glow_dot_irregular.blp
@@ -81594,6 +81633,8 @@
 7502543;Creature/ManaWyrm2Mount/7FX_AlphaMask_GlowBrightDonut_01.blp
 7502548;Creature/ManaWyrm2Mount/7FX_AlphaMask_Glow_01.blp
 7502549;Creature/ManaWyrm2Mount/soft_flare_.blp
+7502550;Creature/ManaWyrm2Mount/11FX_Arcane_Star_Core_A_Blue_Desat.blp
+7502552;Creature/ManaWyrm2Mount/9FX_Heroaura_Ribbonmask_14_Gradual.blp
 7502592;Creature/ConstructionDogPetClassic/ConstructionDogPetClassic.m2
 7502594;Creature/ConstructionDogPetClassic/ConstructionDogPetClassic.blp
 7502595;Creature/ConstructionDogPetClassic/ArmorReflect4.blp
@@ -82839,6 +82880,7 @@
 7673793;Creature/Sandbox_HorseFire_Classic/ArmorReflect4.blp
 7673794;Creature/Sandbox_HorseFire_Classic/7FX_EnergyScroll_Gray_Blur.blp
 7673795;Creature/Sandbox_HorseFire_Classic/Sandbox_HorseFire_Classic00.skin
+7673796;Creature/Sporebat3MountGlowing/10FX_Ember_Glow_White_BA.blp
 7673798;Creature/Sporebat3MountGlowing/Sporebat3MountGlowing_eyereflect.blp
 7673799;Creature/Sporebat3MountGlowing/Sporebat3MountGlowing0061-00.anim
 7673800;Creature/Sporebat3MountGlowing/Sporebat3MountGlowing0060-00.anim
@@ -83967,6 +84009,7 @@
 7897010;Creature/BabyMurlocXalatath/7FX_AlphaMask_Glow_Blue.blp
 7897011;Creature/BabyMurlocXalatath/7FX_AlphaMask_Glow_01.blp
 7897013;Creature/BabyMurlocXalatath/7FX_LightraysUp_Bright_NoBits.blp
+7897017;Creature/BabyMurlocXalatath/7FX_Wavey_Mask_03_Vert_Blend.blp
 7897433;Creature/BabyFaerieDragon_Pink/BabyFaerieDragon_Pink.blp
 7897434;Creature/BabyFaerieDragon_Pink/HolyDust_BlendAdd.blp
 7897435;Creature/BabyFaerieDragon_Pink/Caustic_Med_Sharp_Rainbow.blp
@@ -84399,6 +84442,7 @@
 8019710;Creature/MothFluffyMount/White8x8.blp
 8019711;Creature/MothFluffyMount/grey50percentsquare16x16_a.blp
 8019712;Creature/MothFluffyMount/8FX_Bit_Glow_01.blp
+8019714;Creature/MothFluffyMount/8FX_Painted_CloudScroll_03_Solid.blp
 8019716;Creature/MothFluffyMount/MothFluffyMount_Orange.blp
 8019718;Creature/MothFluffyMount/7FX_EnergyScroll_Fire_Stylized_Dull.blp
 8019719;creature/mothfluffymount/gray8x8.blp
@@ -84815,6 +84859,7 @@
 8203468;Creature/CrabTuskarrMount/Water_Caustic_BlendAdd.blp
 8203469;Creature/CrabTuskarrMount/8FX_Bubbles_Pop.blp
 8203470;Creature/CrabTuskarrMount/10FX_ShadowEatAway_Small_White.blp
+8203471;Creature/CrabTuskarrMount/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 8203472;Creature/CrabTuskarrMount/grey50percentsquare16x16_a.blp
 8203474;Creature/CrabTuskarrMount/Water_Tide3_NoA.blp
 8203475;Creature/CrabTuskarrMount/white_64.blp
@@ -84823,6 +84868,7 @@
 8203480;Creature/CrabTuskarrMount/Smoke_PaintyLoose_00.blp
 8203481;Creature/CrabTuskarrMount/11FX_Poison_Bubble_05.blp
 8203482;Creature/CrabTuskarrMount/Glass_Beveled_Distortion_Grainy.blp
+8203484;Creature/CrabTuskarrMount/7FX_Alphamask_Glow_03.blp
 8203485;Creature/CrabTuskarrMount/9FX_Gradient_BrightA.blp
 8205257;Creature/VoidJellyfishBoss/Smoke_Soft_01.blp
 8205259;Creature/VoidJellyfishBoss/grey50percentsquare16x16_a.blp
@@ -85053,6 +85099,7 @@
 8313119;Creature/BookMountDrust/7fx_alphamask_glow_blue2.blp
 8313120;Creature/BookMountDrust/7FX_AlphaMask_FlairBlur_A23.blp
 8313122;Creature/BookMountDrust/energy1b_witchspiritcontrasthori_noalpha_stripe.blp
+8313126;Creature/BookMountDrust/WispyMagic_Vert_AzeriteMist_Blue_128_Blur.blp
 8344580;Creature/FlyingGlassElementalAzeriteMount/FlyingGlassElementalAzeriteMount_Glow.blp
 8344581;Creature/FlyingGlassElementalAzeriteMount/FlyingGlassElementalAzeriteMount_FX.blp
 8344594;Creature/FlyingGlassElementalAzeriteMount/FlyingGlassElementalAzeriteMount_Saddle.blp

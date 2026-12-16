@@ -318032,6 +318032,7 @@
 7451509;Item/Objectcomponents/Weapon/Mace_2h_Raidmidnight_d_01_lod01.skin
 7451511;Item/Objectcomponents/Weapon/Mace_2h_Raidmidnight_d_01_lod02.skin
 7451513;Item/Objectcomponents/Weapon/Mace_2h_Raidmidnight_d_01_lod03.skin
+7452410;Item/ObjectComponents/shoulder/10FX_Ember_Glow_White_BA.blp
 7452413;Item/ObjectComponents/shoulder/shoulder_leather_raiddruidmidnight_d_01_l00.skin
 7452414;Item/ObjectComponents/shoulder/shoulder_leather_raiddruidmidnight_d_01_l_lod01.skin
 7452415;Item/ObjectComponents/shoulder/shoulder_leather_raiddruidmidnight_d_01_l_lod02.skin
@@ -330356,6 +330357,7 @@
 7751445;Item/ObjectComponents/weapon/10FX_StarField_Tile_04.blp
 7751447;Item/ObjectComponents/weapon/7FX_AlphaMask_Glow_Blue3.blp
 7751451;Item/ObjectComponents/weapon/10FX_River_Mask_01.blp
+7751453;Item/ObjectComponents/weapon/7FX_Desat_Ghostly_Fire_Wrap_Gray.blp
 7751457;Item/ObjectComponents/weapon/staff_2h_prophuntvoid_d_0100.skin
 7751459;Item/ObjectComponents/weapon/staff_2h_prophuntvoid_d_01_lod01.skin
 7751461;Item/ObjectComponents/weapon/staff_2h_prophuntvoid_d_01_lod02.skin
@@ -345845,6 +345847,7 @@
 8516101;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_lod01.skin
 8516103;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_lod02.skin
 8516106;item/objectcomponents/weapon/Mace_2H_Celestial_D_01_lod03.skin
+8516229;Item/ObjectComponents/weapon/mace_2h_celestial_d_01_void.m2
 8516258;Item/ObjectComponents/weapon/11FX_Arcane_Star_Core_A_Blue.blp
 8516259;Item/ObjectComponents/weapon/mace_2h_celestial_d_01_void00.skin
 8516260;Item/ObjectComponents/weapon/mace_2h_celestial_d_01_void_lod01.skin
