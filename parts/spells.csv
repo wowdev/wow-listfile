@@ -19473,6 +19473,8 @@
 1987555;spells/7fx_lightning_scroll_crystal_v5.blp
 1989690;spells/8fx_azerite_generic_empower_statechest.m2
 1989692;spells/8fx_azerite_generic_empower_statechest00.skin
+1989709;Spells/WeaponTrail_Azerite_Blue01.blp
+1989711;Spells/WeaponTrail_Azerite_Gold01.blp
 1990286;spells/clouds01_gray_128a.blp
 1990331;spells/white32.blp
 1992568;spells/cfx_warlock_seedofcorruption_missile.m2
@@ -19729,8 +19731,8 @@
 2054043;spells/8fx_bloodgod_powermatrix_slow00.skin
 2054045;spells/8fx_bloodgod_powermatrix_root.m2
 2054047;spells/8fx_bloodgod_powermatrix_root00.skin
-2054049;Spells/CFX_SpellVisualPlaceholder_01.m2
-2054051;Spells/CFX_SpellVisualPlaceholder_0100.skin
+2054049;Spells/8FX_BloodGod_DarkBargan_Charm.m2
+2054051;Spells/8FX_BloodGod_Darkbargan_Charm00.skin
 2054053;Spells/8FX_BloodGod_DarkBargan_StateChest.m2
 2054055;Spells/8FX_BloodGod_DarkBargan_StateChest00.skin
 2054057;spells/8fx_bloodgod_explosivecorruption_debuff.m2
@@ -20180,6 +20182,7 @@
 2132632;spells/8fx_glow_dot_irregular.blp
 2132633;spells/8fx_rl_falloff_player_state_shadow00.skin
 2132643;spells/7fx_arcane_wisps_blank.blp
+2132644;Spells/7FX_SmokeTile_Horizontal_Purple.blp
 2132645;spells/8fx_uldir_zul_deathwish_cast_base00.skin
 2132646;spells/8fx_uldir_zul_deathwish_cast_hand00.skin
 2132647;spells/7fx_volumetriccloud_crushed_alpha.blp
@@ -20453,6 +20456,7 @@
 2174821;spells/vfx_feldrip_alpha02.blp
 2174822;spells/cfx_warlock_altarofsouls01_noalpha.blp
 2174823;spells/invert_green.blp
+2174825;Spells/Alpha_Mask_01_128.blp
 2174827;Spells/Spirit_tr2.blp
 2174828;spells/ember_offset_green_alpha.blp
 2174830;spells/cfx_warlock_altarofsouls0100.skin
@@ -21777,6 +21781,7 @@
 2394662;spells/8fx_shrineofthestorm_council_void_missile.m2
 2394663;spells/8fx_shrineofthestorm_council_void_visagefrombeyond_pillar.m2
 2394664;spells/8fx_shrineofthestorm_council_void_visagefrombeyond_pillar00.skin
+2394679;Spells/Flare_Void_Core_01.blp
 2394681;spells/8fx_shrineofthestorm_council_void_missile00.skin
 2394683;spells/8fx_shrineofthestorm_council_void_centeronly00.skin
 2394684;spells/8fx_rl_meteor_state_void00.skin
@@ -22401,6 +22406,7 @@
 2530515;spells/8fx_warfronts_ivus_earth_shockwave00.skin
 2530674;spells/7fx_smoketile_bright_na_horizontal3.blp
 2530675;spells/mask_fullscreen_01_scroll_a2.blp
+2530676;Spells/7FX_SmokeTile_Bright_Ice.blp
 2530677;spells/8fx_jaina_swirling2.blp
 2530678;spells/aura_square33_blood.blp
 2530679;spells/8fx_jaina_swirling.blp
@@ -22560,6 +22566,7 @@
 2579031;spells/8fx_bwonsamdihand.blp
 2579063;spells/8fx_fire_toon_holy_less_a.blp
 2615786;spells/7fx_wavey_mask_horizontal_darkblue.blp
+2618500;Spells/Groundcrack_Earth_Blend_Alpha.blp
 2735674;spells/wispymagic_arcane_light.blp
 2735956;spells/8kul_rock01_256.blp
 2741613;spells/8fx_tartrap_summon.blp

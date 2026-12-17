@@ -148,8 +148,6 @@
 1983598;spells/textures/spellchaineffect_6010_1983598.blp
 1983642;spells/textures/spellchaineffect_6010_1983642.blp
 1983790;spells/textures/spellchaineffect_6013_1983790.blp
-1989709;spells/weapontrail_868_1989709.blp
-1989711;spells/weapontrail_1122_1989711.blp
 1990284;spells/textures/spellchaineffect_6018_1990284.blp
 1990285;spells/textures/spellchaineffect_6066_1990285.blp
 1991754;spells/textures/spellchaineffect_6237_1991754.blp
@@ -193,7 +191,6 @@
 2132403;world/expansion07/doodads/8xp_gnome_azeritedetector01_6_2132403.blp
 2132404;world/expansion07/doodads/8xp_gnome_azeritedetector01_7_2132404.blp
 2132413;world/expansion07/doodads/8xp_encrypted03_3_2132413.blp
-2132644;Spells/11FX_Arrow01_2132644.blp
 2138657;spells/cfx_warlock_bilescourgebombers_areaimpact_5_2138657.blp
 2140513;spells/8fx_sethrakdungeon_darkheart_impact_5_2140513.blp
 2140514;spells/8fx_sethrakdungeon_darkheart_impact_6_2140514.blp
@@ -273,7 +270,6 @@
 2168592;unkmaps/maptextures/2168592_n.blp
 2173859;spells/8fx_bloodgod_explosivecorruption_state_3_2173859.blp
 2174818;spells/cfx_warlock_summonedimp_firebolt_missile_11_2174818.blp
-2174825;spells/cfx_warlock_altarofsouls01_9_2174825.blp
 2174826;spells/cfx_warlock_altarofsouls01_11_2174826.blp
 2175439;spells/cfx_warlock_summoningstone01_0_2175439.blp
 2175441;spells/cfx_warlock_summoningstone01_1_2175441.blp
@@ -562,7 +558,6 @@
 2394387;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Cave01_2394387.blp
 2394391;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2394391.blp
 2394392;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2394392.blp
-2394679;spells/8fx_vaultguardian_diamondshield_state_5_2394679.blp
 2394714;world/expansion07/doodads/dalaran/8dl_dalaran_mageportal_0_2394714.blp
 2394740;tileset/unused/2394740_512.blp
 2394741;tileset/unused/2394740_512_h.blp
@@ -918,7 +913,6 @@
 2530630;World/WMO/Expansion07/BlackEmpire/8BL_BlackEmpire_StairPlatform01_2530630.blp
 2530631;World/WMO/Expansion07/BlackEmpire/8BL_BlackEmpire_StairPlatform01_2530631.blp
 2530673;spells/8fx_jaina_frostzone_low_7_2530673.blp
-2530676;spells/8fx_jaina_flashfreeze_channel_0_2530676.blp
 2530955;world/expansion07/doodads/nazjatar/8ng_nazjatar_barricade01_0_2530955.blp
 2531289;world/expansion07/doodads/8xp_jewelcrafting_focusinglens_0_2531289.blp
 2531291;world/expansion07/doodads/8xp_jewelcrafting_focusinglens_2531291.blp
@@ -1117,7 +1111,6 @@
 2618169;item/objectcomponents/shoulder/shoulder_plate_mechagnome_c_01_2618169.blp
 2618495;models/unktextures/8hu_kultiras_ropenet02_2618495.blp
 2618498;models/unktextures/8hu_kultiras_docks_pillar_rope01_2618498.blp
-2618500;spells/groundcrack_physical_state_v2_0_2618500.blp
 2618880;models/unktextures/robospec_2618880.blp
 2618997;world/expansion07/doodads/nazjatar/8ng_nazjatar_statue01_3_2618997.blp
 2618998;world/expansion07/doodads/nazjatar/8ng_nazjatar_statue01_1_2618998.blp
@@ -62307,14 +62300,6 @@
 4626821;Sound/Spell/FrostBreath_cast_oneshot_4626821.ogg
 4626823;Sound/Spell/FrostBreath_cast_oneshot_4626823.ogg
 4626825;Sound/Spell/FrostBreath_cast_oneshot_4626825.ogg
-4626845;Sound/Spell/Freezing_auraend_oneshot_4626845.ogg
-4626847;Sound/Spell/Freezing_auraend_oneshot_4626847.ogg
-4626849;Sound/Spell/Freezing_auraend_oneshot_4626849.ogg
-4626851;Sound/Spell/Freezing_auraend_oneshot_4626851.ogg
-4626853;Sound/Spell/Freezing_auraend_oneshot_4626853.ogg
-4626855;Sound/Spell/Freezing_auraend_oneshot_4626855.ogg
-4626857;Sound/Spell/Freezing_auraend_oneshot_4626857.ogg
-4626859;Sound/Spell/Freezing_auraend_oneshot_4626859.ogg
 4626927;Sound/Spell/FreezingBreath_precaststart_loop_4626927.ogg
 4626929;Sound/Spell/FreezingBreath_precaststart_loop_4626929.ogg
 4626931;Sound/Spell/FreezingBreath_precaststart_loop_4626931.ogg
@@ -129160,7 +129145,6 @@
 6025480;Creature/RidingPhoenix2/RidingPhoenix2_6025480.blp
 6025500;Creature/RidingPhoenix/RidingPhoenix_6025500.blp
 6025503;Creature/RidingPhoenix/RidingPhoenix_6025503.blp
-6025506;Creature/RidingPhoenix2/RidingPhoenix2_6025506.blp
 6025573;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025573.blp
 6025574;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025574.blp
 6025575;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025575.blp
@@ -137762,7 +137746,6 @@
 6310755;Sound/Spell/ScrapRockets_channelstart_loop_6310755.ogg
 6310781;Creature/RedPandaMountClassic/RedPandaMountClassic_6310781.blp
 6310785;Creature/RedPandaMountClassic/RedPandaMountClassic_6310785.blp
-6310787;Creature/RedPandaMountClassic/RedPandaMountClassic_6310787.blp
 6310808;Sound/Spell/RewardFlameandCoin_precaststart_loop_6310808.ogg
 6310810;Sound/Spell/RewardFlameandCoin_precaststart_loop_6310810.ogg
 6310812;Sound/Spell/RewardFlameandCoin_precaststart_loop_6310812.ogg
@@ -197538,7 +197521,6 @@
 7678011;World/WMO/autogen-names/unknown/20606_002_lod1.wmo
 7678012;World/WMO/autogen-names/unknown/20606_002_lod2.wmo
 7678045;Creature/HorseDragonMount_Classic/HorseDragonMount_Classic_7678045.blp
-7678049;Creature/HorseDragonMount_Classic/HorseDragonMount_Classic_7678049.blp
 7678127;models/creature/unk_exp11_7678127/7678127.m2
 7678191;models/unknown/unk_exp00_7676422/7676422_7678191.blp
 7678193;models/unknown/unk_exp00_7676422/7676422_7678193.blp
@@ -214281,7 +214263,7 @@
 7955480;models/unknown/unk_exp00_7955433/T_Star2_BW.blp
 7955481;models/unknown/unk_exp00_7955433/7955433_7955481.blp
 7955482;models/unknown/unk_exp00_7955433/white_64.blp
-7955483;models/unknown/unk_exp00_7955433/7955433_7955483.blp
+7955483;models/unknown/unk_exp00_7955433/7FX_Alphamask_Glow_02.blp
 7955484;models/unknown/unk_exp00_7955433/795543300.skin
 7955485;models/unknown/unk_exp00_7955433/7955433_lod01.skin
 7955486;models/unknown/unk_exp00_7955433/7955433_lod02.skin
