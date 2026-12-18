@@ -185763,6 +185763,7 @@
 3479804;world/expansion08/doodads/fx/horizonal_fade.blp
 3479805;world/expansion08/doodads/fx/t_vfx_glow01.blp
 3479807;world/expansion08/doodads/fx/7fx_alphamask_fire_anim_stylized_desathori_03.blp
+3479819;world/expansion08/doodads/fx/Smoke_Loose_01.blp
 3479823;World/Expansion09/Doodads/EmeraldDream/Urn_Mist_Flipped_Grey_Thicker.blp
 3479835;world/expansion08/doodads/fx/7fx_alphamask_glow_ghost.blp
 3479839;world/expansion08/doodads/fx/9fx_generic_soul_brazier_doodad00.skin
@@ -286936,6 +286937,7 @@
 6330459;World/Expansion11/Doodads/Void/White8x8.blp
 6330460;World/Expansion11/Doodads/Void/Gray_64.blp
 6330461;World/Expansion11/Doodads/Void/Smoke_Soft_01.blp
+6330462;World/Expansion11/Doodads/Void/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 6330463;World/Expansion11/Doodads/Void/grey50percentsquare16x16_a.blp
 6330464;World/Expansion11/Doodads/Void/8FX_RingThick_blue.blp
 6330465;World/Expansion11/Doodads/Void/7FX_Crystal_Geometric_Sharp.blp
@@ -304379,6 +304381,7 @@
 7338177;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_Crate02.m2
 7338178;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_Crate02_OPEN.m2
 7338397;World/Expansion11/Doodads/VoidElf/Gray_64.blp
+7338399;World/Expansion11/Doodads/VoidElf/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 7338400;World/Expansion11/Doodads/VoidElf/7FX_AlphaMask_Glow_Blue3.blp
 7338401;World/Expansion11/Doodads/VoidElf/11FX_Flash_Yellow.blp
 7338402;World/Expansion11/Doodads/VoidElf/11fx_flare.blp
@@ -304860,6 +304863,7 @@
 7363128;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_Chandelier01_Void_lod02.skin
 7363129;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_Chandelier01_Void_lod03.skin
 7363148;World/Expansion11/Doodads/BloodElf/8fx_alphamask_steam_circle.blp
+7363150;World/Expansion11/Doodads/BloodElf/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 7363154;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void00.skin
 7363156;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void_lod01.skin
 7363158;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void_lod02.skin
@@ -306096,6 +306100,7 @@
 7430535;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_ThornspeakerEdgath01.m2
 7430536;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_GrothozTheBurningShadow01.m2
 7431131;World/Expansion11/Doodads/Generic/Smoke_Soft_01.blp
+7431132;World/Expansion11/Doodads/Generic/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 7431133;World/Expansion11/Doodads/Generic/grey50percentsquare16x16_a.blp
 7431143;World/Expansion11/Doodads/Generic/7FX_Wavey_Mask.blp
 7431147;World/Expansion11/Doodads/Generic/WispyMagic_Vert_HolyPriestBlurDesatBlue.blp
@@ -313584,6 +313589,7 @@
 8278226;World/Expansion12/Doodads/Titan/13TI_Titan_Special_WeaponForge01.m2
 8280001;World/Expansion11/Doodads/Dungeon/7FX_AlphaMask_Glow_Blue.blp
 8280971;World/Expansion09/Doodads/titan/Smoke_Soft_01.blp
+8280972;World/Expansion09/Doodads/titan/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 8280973;World/Expansion09/Doodads/titan/grey50percentsquare16x16_a.blp
 8280974;World/Expansion09/Doodads/titan/10FX_Void_Stars.blp
 8280975;World/Expansion09/Doodads/titan/Gray8x8_Lighter.blp

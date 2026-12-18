@@ -11987,7 +11987,6 @@
 3479792;world/expansion08/doodads/fx/9fx_generic_soul_brazier_doodad_3479792.blp
 3479812;world/expansion08/doodads/fx/9fx_generic_soul_brazier_doodad_3479812.blp
 3479815;world/expansion08/doodads/fx/9fx_generic_soul_portal_doodad_3479815.blp
-3479819;world/expansion08/doodads/fx/Smoke_Loose_01_3479819.blp
 3479827;world/expansion08/doodads/fx/9fx_generic_soul_portal_doodad_3479827.blp
 3479831;world/expansion08/doodads/fx/9fx_generic_soul_brazier_doodad_3479831.blp
 3479847;World/WMO/Dungeon/Torghast/9DU_Torghast_Modular_Stairwell01_3479847.blp
@@ -51263,7 +51262,6 @@
 4559353;creature/stormelemental/stormelemental_4559353.blp
 4559361;creature/stormelemental/stormelemental_4559361.blp
 4559362;creature/stormelemental/stormelemental_4559362.blp
-4559366;creature/stormelemental/stormelemental_4559366.blp
 4559380;spells/10FX_VOTI_Raszageth_Surge_Aura_4559380.blp
 4559381;Spells/11FX_CosmeticFog_Aura_4559381.blp
 4559399;spells/FX_KhanamMatrasOffering_Aura_4559399.blp
@@ -74275,7 +74273,7 @@
 4826834;spells/10FX_Aberrus_Zaqali_BarrierBackfire_Cast_4826834.blp
 4826835;spells/8fx_mask_shockwave_water_01_4826835.blp
 4826836;sound/creature/centaur2_brute/centaur2_brute_wound_4826836.ogg
-4826837;spells/10FX_Aberrus_Zaqali_BarrierBackfire_Cast_4826837.blp
+4826837;spells/8FX_Painted_CloudScroll_ThickAlpha_512_4826837.blp
 4826840;sound/creature/centaur2_brute/centaur2_brute_wound_4826840.ogg
 4826842;sound/creature/centaur2_brute/centaur2_brute_wound_4826842.ogg
 4826844;sound/creature/centaur2_brute/centaur2_brute_wound_4826844.ogg
@@ -139033,7 +139031,6 @@
 6330413;Item/ObjectComponents/head/helm_mail_raidevokergoblin_d_01_Be_m_6330413.blp
 6330414;Item/ObjectComponents/head/helm_mail_raidevokergoblin_d_01_Be_m_6330414.blp
 6330415;Item/ObjectComponents/head/helm_mail_raidevokergoblin_d_01_Be_m_6330415.blp
-6330462;World/Expansion11/Doodads/Void/12VD_Void_Structure_Pylon02_6330462.blp
 6330466;World/Expansion11/Doodads/Void/12VD_Void_Structure_Pylon02_6330466.blp
 6330468;World/Expansion11/Doodads/Void/12VD_Void_Structure_Pylon02_6330468.blp
 6330470;World/Expansion11/Doodads/Void/12VD_Void_Structure_Pylon02_6330470.blp
@@ -141367,7 +141364,6 @@
 6374167;models/world/nodxt/detail/6374167.m2
 6374168;models/world/nodxt/detail/6374168.m2
 6374169;models/world/nodxt/detail/6374169.m2
-6374188;Item/ObjectComponents/weapon/mace_2h_etherealking_d_01_6374188.blp
 6374190;item/objectcomponents/weapon/Mace_2H_EtherealKing_D_01_6374190.blp
 6374194;Item/ObjectComponents/weapon/mace_2h_etherealking_d_01_6374194.blp
 6374196;Item/ObjectComponents/weapon/mace_2h_etherealking_d_01_6374196.blp
@@ -146312,18 +146308,15 @@
 6700424;World/WMO/Expansion11/Troll/12TR_Amani_Temple01_6700424.blp
 6700425;World/WMO/Expansion11/Troll/12TR_Amani_Garrison01_6700425.blp
 6700426;World/WMO/Expansion11/Troll/12TR_Amani_Garrison01_6700426.blp
-6700566;Creature/VoidWraithBoss/VoidWraithBoss_6700566.blp
 6700571;Creature/VoidWraithBoss/VoidWraithBoss_6700571.blp
 6700574;Creature/VoidWraithBoss/VoidWraithBoss_6700574.blp
 6700575;Creature/VoidWraithBoss/VoidWraithBoss_6700575.blp
 6700577;Creature/VoidWraithBoss/VoidWraithBoss_6700577.blp
 6700579;Creature/VoidWraithBoss/VoidWraithBoss_6700579.blp
-6700583;Creature/IGC_Xalatath/IGC_Xalatath_6700583.blp
 6700591;Creature/IGC_Xalatath/IGC_Xalatath_6700591.blp
 6700596;Creature/IGC_Xalatath/IGC_Xalatath_6700596.blp
 6700600;Creature/IGC_Xalatath/IGC_Xalatath_6700600.blp
 6700603;Creature/IGC_Xalatath/IGC_Xalatath_6700603.blp
-6700688;Creature/IGC_Xalatath2/IGC_Xalatath2_6700688.blp
 6700692;Creature/IGC_Xalatath2/IGC_Xalatath2_6700692.blp
 6700695;Creature/IGC_Xalatath2/IGC_Xalatath2_6700695.blp
 6700697;Creature/IGC_Xalatath2/IGC_Xalatath2_6700697.blp
@@ -147243,6 +147236,7 @@
 6717656;models/world/unk_exp11_6717262/6717262_lod01.skin
 6717660;models/world/unk_exp11_6717262/6717262_lod02.skin
 6717664;models/world/unk_exp11_6717262/6717262_lod03.skin
+6717668;models/unktextures/8FX_Painted_CloudScroll_ThickAlpha_512_6717668.blp
 6717678;models/unktextures/8FX_ExplosionSmoke_A_6717678.blp
 6717679;models/unktextures/8fx_alphamask_steam_circle_6717679.blp
 6717681;models/unktextures/7fx_flash_shard_green_6717681.blp
@@ -147762,7 +147756,6 @@
 6726974;Creature/ForgeweaverAraz/ForgeweaverAraz_6726974.blp
 6727035;Creature/Alleria3Void/Alleria3Void_6727035.blp
 6727037;Creature/Alleria3Void/Alleria3Void_6727037.blp
-6727039;Creature/Alleria3Void/Alleria3Void_6727039.blp
 6727043;Creature/Alleria3Void/Alleria3Void_6727043.blp
 6727044;Creature/Alleria3Void/Alleria3Void_6727044.blp
 6727045;Creature/Alleria3Void/Alleria3Void_6727045.blp
@@ -148037,7 +148030,6 @@
 6730018;Item/ObjectComponents/head/helm_armor_dragonhawkrider_d_01_Za_f_6730018.blp
 6730122;Spells/11FX_Portal01_6730122.blp
 6730337;Spells/11FX_Portal02_6730337.blp
-6730383;Item/ObjectComponents/shoulder/shoulder_armor_dragonhawkrider_d_02_l_6730383.blp
 6730384;Item/ObjectComponents/shoulder/shoulder_armor_dragonhawkrider_d_02_l_6730384.blp
 6730385;Item/ObjectComponents/shoulder/shoulder_armor_dragonhawkrider_d_02_l_6730385.blp
 6730386;Item/ObjectComponents/shoulder/shoulder_armor_dragonhawkrider_d_02_l_6730386.blp
@@ -159053,7 +159045,6 @@
 6917776;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_WallRack01_6917776.blp
 6917777;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_WallRack01_6917777.blp
 6917778;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_WallRack01_6917778.blp
-6917793;Creature/DragonHawk2VoidMount/DragonHawk2VoidMount_6917793.blp
 6917795;Creature/DragonHawk2VoidMount/DragonHawk2VoidMount_6917795.blp
 6917798;Creature/DragonHawk2VoidMount/DragonHawk2VoidMount_6917798.blp
 6917803;Creature/DragonHawk2VoidMount/DragonHawk2VoidMount_6917803.blp
@@ -159572,19 +159563,16 @@
 6927305;item/objectcomponents/cape/cape_special_dwarf_d_01_6927305.blp
 6927306;item/objectcomponents/cape/cape_special_dwarf_d_01_6927306.blp
 6927307;item/objectcomponents/cape/cape_special_dwarf_d_01_6927307.blp
-6927356;Creature/VoidWraithCaster/VoidWraithCaster_6927356.blp
 6927358;Creature/VoidWraithCaster/VoidWraithCaster_6927358.blp
 6927359;Creature/VoidWraithCaster/VoidWraithCaster_6927359.blp
 6927363;Creature/VoidWraithCaster/VoidWraithCaster_6927363.blp
 6927364;Creature/VoidWraithCaster/VoidWraithCaster_6927364.blp
 6927365;Creature/VoidWraithCaster/VoidWraithCaster_6927365.blp
-6927368;Creature/VoidWraithSoldier/VoidWraithSoldier_6927368.blp
 6927370;Creature/VoidWraithSoldier/VoidWraithSoldier_6927370.blp
 6927371;Creature/VoidWraithSoldier/VoidWraithSoldier_6927371.blp
 6927375;Creature/VoidWraithSoldier/VoidWraithSoldier_6927375.blp
 6927376;Creature/VoidWraithSoldier/VoidWraithSoldier_6927376.blp
 6927377;Creature/VoidWraithSoldier/VoidWraithSoldier_6927377.blp
-6927381;Creature/VoidWraithMelee/VoidWraithMelee_6927381.blp
 6927385;Creature/VoidWraithMelee/VoidWraithMelee_6927385.blp
 6927387;Creature/VoidWraithMelee/VoidWraithMelee_6927387.blp
 6927395;Creature/VoidWraithMelee/VoidWraithMelee_6927395.blp
@@ -160078,7 +160066,6 @@
 6935844;Sound/Spell/TestSoundAnimaBastionChannelBeam_channelstart_loop_6935844.ogg
 6935846;Sound/Spell/TestSoundAnimaBastionChannelBeam_channelstart_loop_6935846.ogg
 6936026;models/unktextures/8fx_alphamask_steam_circle_6936026.blp
-6936027;Creature/Phoenix2LightDark/Phoenix2Light_6936027.blp
 6936085;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_Sofa_Large01_6936085.blp
 6936086;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_Sofa_Large01_DyeColorMap_6936086.blp
 6936087;World/Expansion11/Doodads/PlayerHousing/12PH_Folk_Sofa_Large01_DyeInfluenceMap_6936087.blp
@@ -162764,7 +162751,6 @@
 7009211;Sound/Creature/6163242/6163242_wound_7009211.ogg
 7009213;Sound/Creature/6163242/6163242_wound_7009213.ogg
 7009215;Sound/Creature/6163242/6163242_wound_7009215.ogg
-7009258;Creature/Xalatath/Xalatath_7009258.blp
 7009267;Creature/Xalatath/Xalatath_7009267.blp
 7009270;Creature/Xalatath/Xalatath_7009270.blp
 7009285;Creature/Xalatath/Xalatath_7009285.blp
@@ -168512,7 +168498,6 @@
 7114252;spells/textures/textureblendset_2193_7114252.blp
 7114253;spells/textures/decal_704_7114253.blp
 7114388;Creature/ShadeVoid/ShadeVoid_7114388.blp
-7114389;Creature/ShadeVoid/ShadeVoid_7114389.blp
 7114390;Creature/ShadeVoid/ShadeVoid_7114390.blp
 7114392;Creature/ShadeVoid/ShadeVoid_7114392.blp
 7114396;Creature/ShadeVoid/ShadeVoid_7114396.blp
@@ -170911,7 +170896,6 @@
 7152601;models/world/unk_exp11_6315989/6315989_7152601.blp
 7152682;World/SkillActivated/TradeskillNodes/12XP_HerbalismNode_TranquilityBloom_Voidbound01_7152682.blp
 7152707;Creature/DragonHawk2LightMount/DragonHawk2LightMount_7152707.blp
-7152708;Creature/DragonHawk2LightMount/DragonHawk2LightMount_7152708.blp
 7152710;Creature/DragonHawk2LightMount/DragonHawk2LightMount_7152710.blp
 7152711;Creature/DragonHawk2LightMount/DragonHawk2LightMount_7152711.blp
 7152713;Creature/DragonHawk2LightMount/DragonHawk2LightMount_7152713.blp
@@ -178709,7 +178693,6 @@
 7338392;Creature/DreadlordHoly2/DreadlordHoly2_7338392.blp
 7338396;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Bomb01_7338396.blp
 7338398;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Bomb01_7338398.blp
-7338399;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Bomb01_7338399.blp
 7338403;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Bomb01_7338403.blp
 7338405;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Bomb01_7338405.blp
 7338412;World/Expansion11/Doodads/VoidElf/12VE_VoidElf_Special_SingularityAnchor01_Base01_7338412.blp
@@ -179892,7 +179875,6 @@
 7363105;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void_7363105.blp
 7363116;Environments/Stars/12RTL_DreamRiftRaid_7363116.blp
 7363118;Environments/Stars/12RTL_RootSky_7363118.blp
-7363150;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void_7363150.blp
 7363152;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_LanternHanging03_Void_7363152.blp
 7363173;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_Brazier01_Void_7363173.blp
 7363175;World/Expansion11/Doodads/BloodElf/12BE_BloodElf_Lighting_Brazier01_Void_7363175.blp
@@ -180808,7 +180790,6 @@
 7376491;Spells/FX_Flicker_Precast_7376491.blp
 7376492;models/unknown/unk_exp11_7370902/737090200.skin
 7376494;models/unknown/unk_exp11_7370903/737090300.skin
-7377595;Creature/VoidWraithRaidBoss/VoidWraithRaidBoss_7377595.blp
 7377605;Creature/VoidWraithRaidBoss/VoidWraithRaidBoss_7377605.blp
 7377612;Creature/VoidWraithRaidBoss/VoidWraithRaidBoss_7377612.blp
 7377620;Creature/VoidWraithRaidBoss/VoidWraithRaidBoss_7377620.blp
@@ -183865,7 +183846,6 @@
 7431073;item/texturecomponents/armuppertexture/chest_02_armor_mageweave_b_02_au_u_7431073.blp
 7431074;item/texturecomponents/armuppertexture/chest_02_armor_mageweave_b_02_au_u_7431074.blp
 7431075;item/texturecomponents/armuppertexture/chest_02_armor_mageweave_b_02_au_u_7431075.blp
-7431132;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_TerrorOfTheIsle02_7431132.blp
 7431134;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_MagisterSunbreaker02_7431134.blp
 7431135;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_LamyneoftheUndercroft02_7431135.blp
 7431136;World/Expansion11/Doodads/Generic/12XP_Prey_Special_Trophy_MagisterSunbreaker02_7431136.blp
@@ -189798,7 +189778,6 @@
 7502507;models/unknown/unk_exp11_7502507/7502507.m2
 7502508;models/unknown/unk_exp11_7502508/7502508.m2
 7502515;models/unktextures/7fx_explosionsmoke_7502515.blp
-7502530;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502530.blp
 7502531;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502531.blp
 7502538;models/unktextures/7FX_Crystal_Geometric_Sharp_7502538.blp
 7502540;models/unktextures/8FX_Painted_CloudScroll_02_7502540.blp
@@ -189806,7 +189785,6 @@
 7502544;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502544.blp
 7502545;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502545.blp
 7502546;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502546.blp
-7502551;Creature/ManaWyrm2Mount/ManaWyrm2Mount_7502551.blp
 7502553;models/unktextures/11GFX_Holy_Scrolling_LightStreams_7502553.blp
 7502555;models/unktextures/7FX_AlphaMask_Glow_512_02_7502555.blp
 7502558;Spells/12FX_TheVoidspire_VaelgorEzzorak_Gloomfield_AreaTrigger01_7502558.blp
@@ -195478,7 +195456,6 @@
 7649069;models/unktextures/8wsg_woodbeams01_edge_7649069.blp
 7649079;models/unktextures/7NE_DRUID_SHADOWBLEND_7649079.blp
 7649086;models/unktextures/65M_NIGHTELF_MOONWELL_SOLID_COLOR_7649086.blp
-7649151;Creature/VoidSurfboardMount/VoidSurfboardMount_7649151.blp
 7649153;Creature/VoidSurfboardMount/VoidSurfboardMount_7649153.blp
 7649155;Creature/VoidSurfboardMount/VoidSurfboardMount_7649155.blp
 7649158;Creature/VoidSurfboardMount/VoidSurfboardMount_7649158.blp
@@ -211866,7 +211843,6 @@
 7902300;Shaders/Compute/dx_5_0/unknown_7902300_VolumeFogT-zz.bls
 7902301;Shaders/Compute/dx_6_0/unknown_7902301_VolumeFogT-zz.bls
 7902304;Shaders/Compute/mtl_1_1/unknown_7902304_VolumeFogT-zz.bls
-7902317;Creature/RabbitMountVoid/RabbitMountVoid_7902317.blp
 7902326;Creature/RabbitMountVoid/RabbitMountVoid_7902326.blp
 7902329;item/objectcomponents/collections/Plate_RaidPaladinWorldsoul_D_01_Be_m_7902329.blp
 7902330;item/objectcomponents/collections/Plate_RaidPaladinWorldsoul_D_01_Be_m_7902330.blp
@@ -213041,7 +213017,7 @@
 7940443;models/world/unk_exp11_7851713/8FX_Painted_CloudScroll_02.blp
 7940445;models/world/unk_exp11_7851713/7851713_7940445.blp
 7940447;models/world/unk_exp11_7851713/8fx_alphamask_steam_circle.blp
-7940449;models/world/unk_exp11_7851713/7851713_7940449.blp
+7940449;models/world/unk_exp11_7851713/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 7940451;models/world/unk_exp11_7851713/7851713_7940451.blp
 7940453;models/world/unk_exp11_7851713/10FX_Fire_Line_01.blp
 7940455;models/world/unk_exp11_7851713/7851713_7940455.blp
@@ -217522,7 +217498,6 @@
 8019682;World/Generic/gnome/Passive Doodads/Lights/GnomeMaintenanceLight01_8019682.blp
 8019683;World/Generic/gnome/Passive Doodads/Lights/GnomeStructuralSpotLight02_8019683.blp
 8019708;World/Generic/Dwarf/Passive Doodads/LANTERNS/mininglamp02_8019708.blp
-8019713;Creature/MothFluffyMount/MothFluffyMount_8019713.blp
 8023127;World/KhazModan/BLACKROCK/ACTIVEDOODADS/DARKIRONBRAZIER/DarkIronBrazier_8023127.blp
 8023131;World/KhazModan/BLACKROCK/PASSIVEDOODADS/Doors/BlackRockHugeDoors_8023131.blp
 8023133;World/KhazModan/BLACKROCK/PASSIVEDOODADS/Doors/BlackRockHugeDoors_8023133.blp
@@ -222696,6 +222671,7 @@
 8125489;Item/ObjectComponents/collections/armor_gloomcap_c_01_Be_m_8125489.blp
 8125518;models/unktextures/ArmorReflect4_8125518.blp
 8125520;models/unktextures/7fx_alphamask_glow_blue2_test_8125520.blp
+8125521;models/unktextures/CFX_Druid_Blue_EnergyScroll_A_8125521.blp
 8125542;Interface/Icons/FrostDrake_8125542.blp
 8125620;models/creature/unk_exp11_6794582/6794582_8125620.blp
 8125621;models/creature/unk_exp11_6794582/6794582_8125621.blp
@@ -226930,7 +226906,6 @@
 8204970;item/objectcomponents/weapon/Bow_1H_RaidWorldsoul_D_01_8204970.blp
 8204986;World/Expansion11/Doodads/PlayerHousing/12PH_Founders_CobblestonePath_Straight_Short_01_DyeColorMap_8204986.blp
 8204988;World/Expansion11/Doodads/PlayerHousing/12PH_Founders_CobblestonePath_Straight_Short_01_DyeInfluenceMap_8204988.blp
-8205258;Creature/VoidJellyfishBoss/VoidJellyfishBoss_8205258.blp
 8205292;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8205292.blp
 8205293;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8205293.blp
 8205294;World/WMO/Dungeon/WorldCoreRaid/12DU_WorldCoreRaid_Chamber01_8205294.blp
@@ -228561,7 +228536,6 @@
 8280471;creature/fishbunch/fishbunch_8280471.blp
 8280472;creature/fishbunch/fishbunch_8280472.blp
 8280473;creature/fishbunch/fishbunch_8280473.blp
-8280972;World/Expansion09/Doodads/titan/10TI_Titan_Orb01_Void_8280972.blp
 8280976;World/Expansion09/Doodads/titan/10TI_Titan_Orb01_Void_8280976.blp
 8281416;models/unktextures/10FX_Generic_Water_Drops_02_8281416.blp
 8281421;models/unktextures/10FX_Generic_Water_Tide_01_SoftHL_8281421.blp
@@ -231035,7 +231009,6 @@
 8447218;World/Expansion11/Doodads/Dungeon/12DU_WorldCore_Debris10_8447218.blp
 8447864;Creature/MythicVoidDiscMount/MythicVoidDiscMount_8447864.blp
 8447868;Creature/MythicVoidDiscMount/MythicVoidDiscMount_8447868.blp
-8447878;Creature/MythicVoidDiscMount/MythicVoidDiscMount_8447878.blp
 8447880;Creature/MythicVoidDiscMount/MythicVoidDiscMount_8447880.blp
 8447890;Creature/MythicVoidDiscMount/MythicVoidDiscMount_8447890.blp
 8447892;models/unktextures/7FX_EnergyScroll_Desat4_8447892.blp
@@ -235415,7 +235388,6 @@
 8577654;models/creature/unk_exp00_8506616/8506616_8577654.bone
 8577655;models/creature/unk_exp00_8506616/8506616_8577655.bone
 8577763;Spells/12FX_Raid2_VoidCosmic_Barrier_8577763.blp
-8578446;item/objectcomponents/cape/Cape_Cape_Special_Domanaar_D_01_8578446.blp
 8578450;item/objectcomponents/cape/Cape_Cape_Special_Domanaar_D_01_8578450.blp
 8578454;item/objectcomponents/cape/Cape_Cape_Special_Domanaar_D_01_8578454.blp
 8578552;item/texturecomponents/leguppertexture/8573642_lu_u_8578552.blp

@@ -281672,6 +281672,7 @@
 6373997;Item/ObjectComponents/collections/armor_harronircivilian_d_01_helm_Hr_m_lod03.skin
 6374103;item/objectcomponents/weapon/Mace_2H_EtherealKing_D_01.m2
 6374105;Item/ObjectComponents/weapon/mace_2h_etherealking_d_02.m2
+6374188;Item/ObjectComponents/weapon/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 6374191;Item/ObjectComponents/weapon/starfield04_mgp_a_blue.blp
 6374199;item/objectcomponents/weapon/Mace_2H_EtherealKing_D_0100.skin
 6374202;item/objectcomponents/weapon/Mace_2H_EtherealKing_D_01_lod01.skin
@@ -287415,6 +287416,7 @@
 6730380;Item/ObjectComponents/shoulder/10FX_Shards_03.blp
 6730381;Item/ObjectComponents/shoulder/10FX_StarField_Tile_04.blp
 6730382;item/objectcomponents/collections/Smoke_Soft_01.blp
+6730383;Item/ObjectComponents/shoulder/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 6730388;Item/ObjectComponents/shoulder/AlphaMask_CornerGradient.blp
 6730391;Item/ObjectComponents/shoulder/white_64.blp
 6730394;Item/ObjectComponents/shoulder/7FX_AlphaMask_GlowBright.blp
@@ -348274,6 +348276,7 @@
 8578318;Item/ObjectComponents/shoulder/shoulder_armor_domanaar_c_06_l_lod02.skin
 8578319;Item/ObjectComponents/shoulder/shoulder_armor_domanaar_c_06_l_lod03.skin
 8578444;item/objectcomponents/cape/Smoke_Soft_01.blp
+8578446;item/objectcomponents/cape/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 8578448;item/objectcomponents/cape/grey50percentsquare16x16_a.blp
 8578452;item/objectcomponents/cape/7FX_AlphaMask_GlowBright.blp
 8578456;item/objectcomponents/cape/Cape_Cape_Special_Domanaar_D_0100.skin
