@@ -10446,7 +10446,6 @@
 3446308;item/objectcomponents/weapon/polearm_2h_bastionarchon_d_01_3446308.blp
 3446513;creature/mawjailer/mawjailer_3446513.blp
 3447139;world/expansion08/doodads/oribos/9ob_oribos_sconce01_3447139.blp
-3447159;world/expansion08/doodads/oribos/9ob_oribos_sconce01_3447159.blp
 3447162;world/expansion08/doodads/oribos/9ob_oribos_sconce01_3447162.blp
 3447176;world/wmo/dungeon/maldraxxuscovenantfinalescenario/9du_13415_lightcookie_3447176.blp
 3447180;World/WMO/Expansion08/Maldraxxus/9MAL_Maldraxxus_CitadelRuined01_3447180.blp
@@ -11975,8 +11974,6 @@
 3476012;World/WMO/Dungeon/Torghast/9DU_Torghast_Modular_OldTower01_3476012.blp
 3476014;world/expansion08/doodads/oribos/9ob_oribos_greatvault01_3476014.blp
 3476016;world/expansion08/doodads/oribos/9ob_oribos_greatvault01_3476016.blp
-3476711;creature/kaelthasshadowlandscorrupted/kaelthasshadowlandscorrupted_3476711.blp
-3476719;creature/kaelthasshadowlands/kaelthasshadowlands_3476719.blp
 3476828;world/expansion08/doodads/oribos/9ob_oribos_greatvault01_3476828.blp
 3476840;World/WMO/Expansion08/Ardenweald/9ARD_Ardenweald_CovenantSanctum_3476840.blp
 3477380;world/expansion08/doodads/dungeon/9du_necroticwake_valkyrstatue02_3477380.blp
@@ -24626,7 +24623,6 @@
 3744552;item/objectcomponents/waist/buckle_leather_raidmonkprogenitor_d_01_3744552.blp
 3744553;item/objectcomponents/waist/buckle_leather_raidmonkprogenitor_d_01_3744553.blp
 3744566;sound/creature/encrypted08/encrypted08_cast_oneshot_3744566.ogg
-3744705;world/expansion08/doodads/necro/9nc_necro_abom_meatgrinder01_3744705.blp
 3744708;world/expansion08/doodads/necro/9nc_necro_abom_meatgrinder01_3744708.blp
 3744739;sound/creature/spirit_of_vol'jin/mon_spirit_of_vol'jin_aggro_05_166755.ogg
 3744741;sound/creature/spirit_of_vol'jin/mon_spirit_of_vol'jin_aggro_04_166755.ogg
@@ -36416,7 +36412,6 @@
 4196272;tileset/unused/4196270_512_s.blp
 4196279;World/WMO/Expansion08/Progenitor/9PRG_Progenitor_Chambers11_4196279.blp
 4196280;World/WMO/Expansion08/Progenitor/9PRG_Progenitor_Chambers11_4196280.blp
-4196395;world/expansion08/doodads/broker/9bo_broker_roadsign_post01_4196395.blp
 4196406;world/expansion08/doodads/broker/9bo_broker_roadsign_post01_4196406.blp
 4196425;world/expansion08/doodads/fx/9fx_progenitor_orb_c01_4196425.blp
 4196426;Sound/Spell/FatedConjunction_precaststart_oneshot_4196426.ogg
@@ -75571,8 +75566,7 @@
 4864220;World/WMO/Expansion11/WildElves/12WE_WildElves_House01_4864220.blp
 4864221;World/WMO/Expansion11/WildElves/12WE_WildElves_House02_4864221.blp
 4865288;spells/FX_DrainWater_Precast_4865288.blp
-4865909;item/objectcomponents/weapon/bow_1h_dragonraid_d_01_4865909.blp
-4865916;Spells/10FX_Spell03_4865916.blp
+4865916;Spells/Smoke_WispyEnergy_Contrast_BA_4865916.blp
 4866061;World/Expansion09/Doodads/Dragon/10DG_Dragon_CurbYellow12_4866061.blp
 4866612;world/expansion09/doodads/tradingpost/tendies_chest_horde_4866612.blp
 4866613;world/expansion09/doodads/tradingpost/tendies_chest_horde_4866613.blp
@@ -85609,7 +85603,6 @@
 5014169;World/Expansion09/Doodads/Dragon/10DG_Dragon_ArcaneCell01_5014169.blp
 5014173;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_SlimePurple01_5014173.blp
 5014192;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar25_5014192.blp
-5014204;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014204.blp
 5014206;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014206.blp
 5014210;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014210.blp
 5014213;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014213.blp
@@ -145576,7 +145569,6 @@
 6684320;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Silvermoon_PreyHub01_6684320.blp
 6684321;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Silvermoon_PreyHub01_6684321.blp
 6684581;World/Expansion11/Doodads/12XP_DeleteMe166_6684581.blp
-6684627;Creature/ElectricEelViciousMount/ElectricEelViciousMount_6684627.blp
 6684630;Creature/ElectricEelViciousMount/ElectricEelViciousMount_6684630.blp
 6684631;Creature/ElectricEelViciousMount/ElectricEelViciousMount_6684631.blp
 6684669;models/unknown/unk_exp11_6326878/6326878_6684669.blp
@@ -231320,6 +231312,7 @@
 8453017;World/Expansion11/Doodads/PlayerHousing/12PH_Plain_Stone_Modular_SquareWallHalfWall_8453017.blp
 8453166;models/unktextures/Smoke_Generic_PaintyMask01_Blend_8453166.blp
 8453167;models/unktextures/8FX_ExplosionSmoke_A_8453167.blp
+8453169;models/unktextures/10FX_SnowChunks02_White_8453169.blp
 8453171;models/unktextures/7FX_Snow_ThickWhite_8453171.blp
 8453173;models/unktextures/White8x8_8453173.blp
 8453175;models/unktextures/10FX_Precast_Smoke_White_8453175.blp

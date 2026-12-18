@@ -54214,11 +54214,13 @@
 3475622;creature/slimegiant2/slimegiant01.skin
 3476709;creature/sylvanas/sylvanas.skel
 3476710;creature/kaelthasshadowlandscorrupted/ArmorReflect4.blp
+3476711;creature/kaelthasshadowlandscorrupted/8FX_BloodLight_AlphaHigh.blp
 3476712;creature/kaelthasshadowlandscorrupted/8fx_visions_void_teleport_camera.blp
 3476713;creature/kaelthasshadowlandscorrupted/kaelthasshadowlandscorrupted00.skin
 3476714;creature/kaelthasshadowlandscorrupted/kaelthasshadowlandscorrupted.blp
 3476715;creature/kaelthasshadowlands/kaelthasshadowlands.blp
 3476716;creature/kaelthasshadowlands/ArmorReflect4.blp
+3476719;creature/kaelthasshadowlands/8FX_BloodLight_AlphaHigh.blp
 3476720;creature/kaelthasshadowlands/8fx_visions_void_teleport_camera.blp
 3476721;creature/kaelthasshadowlands/kaelthasshadowlands00.skin
 3477863;creature/sylvanasshadowlands/sylvanasshadowlands.skel
@@ -76683,6 +76685,7 @@
 6684624;Creature/ElectricEelViciousMount/10FX_Lightning_Circle_1024.blp
 6684625;Creature/ElectricEelViciousMount/10FX_Lightning_Circle_Yellow_1024.blp
 6684626;Creature/ElectricEelViciousMount/7FX_AlphaMask_Glow_01.blp
+6684627;Creature/ElectricEelViciousMount/8FX_RingThick_Partial_Blurred.blp
 6684628;Creature/ElectricEelViciousMount/8FX_RingThick_A.blp
 6684629;Creature/ElectricEelViciousMount/7FX_AlphaMask_Glow.blp
 6684677;Creature/GiantEagle2/GiantEagle2_Undead_Black.blp
