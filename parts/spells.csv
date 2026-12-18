@@ -20305,6 +20305,7 @@
 2145035;spells/8fx_azerite_generic_buffzone_statearea00.skin
 2145048;spells/alliance_arenaflagr5.phys
 2145476;Spells/Smoke_Loose_02_256_Blend.blp
+2145482;Spells/8FX_BloodLight_AlphaHigh.blp
 2145568;spells/horde_arenaflagr5.phys
 2145591;Spells/WispyMagic_Vert_AzeriteMist_YellowMixed.blp
 2145604;spells/8fx_warfronts_eitrigg_bloodravager_state.m2
@@ -20358,6 +20359,7 @@
 2159813;spells/fireenergychuncksscroll.blp
 2159814;spells/8fx_mother_fire_wall00.skin
 2159818;spells/8fx_decal_bloodcorruption_center02_alphalifthigh.blp
+2159819;Spells/8FX_Caustic_Corruption_AlphaLiftHigh.blp
 2159868;spells/8fx_mother_laser00.skin
 2160062;spells/8fx_warfronts_stormempowered_statechest.m2
 2160064;spells/8fx_warfronts_stormempowered_statechest00.skin
@@ -20452,6 +20454,7 @@
 2174220;spells/cfx_warlock_summonedimp_firebolt_impactchest00.skin
 2174222;spells/cfx_warlock_summonedimp_firebolt_casthand.m2
 2174224;spells/cfx_warlock_summonedimp_firebolt_casthand00.skin
+2174818;Spells/Smoke_WispyEnergy_Contrast_BA.blp
 2174820;spells/vfx_feldrip_01.blp
 2174821;spells/vfx_feldrip_alpha02.blp
 2174822;spells/cfx_warlock_altarofsouls01_noalpha.blp
@@ -21565,6 +21568,7 @@
 2203911;spells/cfx_warlock_summoningstone01_nocollision00.skin
 2203949;spells/7fx_alphamask_firemask_01_gray.blp
 2203952;Spells/8FX_MaskNoise_Sparse.blp
+2203957;Spells/8FX_BloodDark_Alphahigh.blp
 2203958;spells/wispymagic_vert_grey50.blp
 2203959;spells/alpha_doubleedge_redfade.blp
 2203960;Spells/8FX_BloodDark_A.blp
@@ -21733,6 +21737,7 @@
 2388152;spells/8fx_generic_necromancy_missilegeo.m2
 2388154;spells/8fx_generic_necromancy_missilegeo00.skin
 2388156;Spells/8FX_Ribbon_Swirly_A.blp
+2388157;Spells/8FX_RibbonMask_Necro_A.blp
 2388158;spells/8fx_generic_necromancy_novahigh_base.m2
 2388160;spells/8fx_generic_necromancy_novahigh_base00.skin
 2388162;Spells/7FX_AlphaMask_firemask_alphahigh.blp
@@ -22198,6 +22203,7 @@
 2491085;spells/wispymagic_necro_thin_a.blp
 2491086;spells/8fx_alphamask_portaldoor_a.blp
 2491087;spells/wispymagic_necro_thin_noa.blp
+2491090;Spells/8FX_Halfglow_Bright_A.blp
 2491554;spells/8fx_jaina_glacialray_precast.m2
 2491555;spells/8fx_jaina_glacialray_cast.m2
 2491556;spells/8fx_jaina_cannonmissile.m2
@@ -22928,6 +22934,7 @@
 3061974;SPELLS/8FX_ShadowClouds_A.blp
 3061976;SPELLS/8FX_ShadowClouds_ThickA.blp
 3061977;SPELLS/8FX_ShadowEmbers_A.blp
+3062148;Spells/8FX_ShadowRibbons_Blura.blp
 3062155;SPELLS/7FX_Snow_ThickWhite.blp
 3062157;SPELLS/8fx_generic_shadow_impacthigh00.skin
 3063683;SPELLS/7FX_EnergyScroll_Fire_Rotate.blp
@@ -24928,6 +24935,7 @@
 4466534;spells/FX_GenericFocusingTotemDeactivated_Precast.m2
 4466545;spells/FX_DNDAreaTriggerMedDisplay_Aura.m2
 4466563;spells/FX_CarryingEarthHeart_Aura.m2
+4478705;Spells/10FX_SnowChunkS02_White.blp
 4478707;spells/FX_GenericFocusingTotemDeactivated_Precast00.skin
 4478714;spells/10FX_Algethar_Crawth_GaleForce_Cast.m2
 4478737;spells/10FX_RubyLifePools_Melidrussa_Hailbombs_Cast.m2
@@ -34376,6 +34384,7 @@
 7480219;Spells/FX_VoidPortalVisual_Aura_lod03.skin
 7480763;spells/10FX_Lightning_Circle_1024_Yellow_2.blp
 7480765;Spells/8FX_General_WindTile_B_Gold_Thin_Desat.blp
+7480766;Spells/8FX_RingThick_Partial_Blurred.blp
 7480767;Spells/8FX_RingThick_Yellow.blp
 7480768;Spells/11FX_Mask_Dragon_Yellow.blp
 7480769;Spells/11FX_Mask_Dragon_Glow_Yellow.blp

@@ -157,12 +157,6 @@
 2037631;spells/textures/spellchaineffect_6018_2037631.blp
 2062368;spells/textures/textureblendset_1989_2062368.blp
 2067104;spells/textures/textureblendset_602_2067104.blp
-2068315;Sound/Spell/SubjugatingDemon_aurastart_loop_2068315.ogg
-2068316;Sound/Spell/SubjugatingDemon_aurastart_loop_2068316.ogg
-2068317;Sound/Spell/SubjugatingDemon_aurastart_loop_2068317.ogg
-2068321;Sound/Spell/SubjugatingDemon_aurastart_loop_2068321.ogg
-2068322;Sound/Spell/SubjugatingDemon_aurastart_loop_2068322.ogg
-2068323;Sound/Spell/SubjugatingDemon_aurastart_loop_2068323.ogg
 2113595;spells/textures/textureblendset_767_2113595.blp
 2118639;world/minimaps/wmo/autogen-names/unknown/12479_000_00_00.blp
 2118640;world/minimaps/wmo/autogen-names/unknown/12479_001_00_00.blp
@@ -237,7 +231,6 @@
 2144349;world/wmo/kultiras/human/8hu_pvp_arathibasinbg_townhall01_2144349.blp
 2144885;spells/CFX_Evoker_EternitySurge_Cast_2144885.blp
 2144889;spells/cfx_warlock_summoningstone01_3_2144889.blp
-2145482;spells/CFX_DeathKnight_DeathandDecay_AreaTrigger_2145482.blp
 2145687;Sound/Music/battleforazeroth/ZONE_80_Voldun_GeneralWalk_2145687.mp3
 2145691;Sound/Music/battleforazeroth/ZONE_80_Voldun_GeneralWalk_2145691.mp3
 2145692;Sound/Music/battleforazeroth/ZONE_80_Voldun_GeneralWalk_2145692.mp3
@@ -251,7 +244,6 @@
 2159762;world/expansion07/doodads/fx/8fx_generic_spark_ambient_grinder_nocollision_4_2159762.blp
 2159809;item/objectcomponents/weapon/offhand_1h_heartofazeroth_d_01_2159809.blp
 2159811;item/objectcomponents/weapon/offhand_1h_heartofazeroth_d_01_2159811.blp
-2159819;world/expansion08/doodads/fx/9fx_raid2_progenitorguardian_fusionblade_burnzone_2159819.blp
 2160080;world/expansion07/doodads/8xp_encrypted04_4_2160080.blp
 2160757;spells/textures/textureblendset_1265_2160757.blp
 2160759;spells/11FX_OperationFloodgate_GeezleGigazap_DamWater_Travel_2160759.blp
@@ -268,7 +260,6 @@
 2168591;unkmaps/maptextures/2168591.blp
 2168592;unkmaps/maptextures/2168592_n.blp
 2173859;spells/8fx_bloodgod_explosivecorruption_state_3_2173859.blp
-2174818;spells/cfx_warlock_summonedimp_firebolt_missile_11_2174818.blp
 2174826;spells/cfx_warlock_altarofsouls01_11_2174826.blp
 2175439;spells/cfx_warlock_summoningstone01_0_2175439.blp
 2175441;spells/cfx_warlock_summoningstone01_1_2175441.blp
@@ -302,7 +293,6 @@
 2202541;spells/11FX_OperationFloodgate_BigM.O.M.M.A._SonicBoom_Precast_2202541.blp
 2202649;spells/textures/fullscreeneffect_blend_2202649.blp
 2202655;spells/cfx_hunter_chakrams_impactchest_12_2202655.blp
-2203957;spells/8fx_pvp_ctf_horde_1_2203957.blp
 2204212;world/expansion07/doodads/nazjatar/8nzj_wallplant_b01_0_2204212.blp
 2204773;world/nodxt/detail/8DRKGrass01_2204773.blp
 2212329;spells/thanksgiving_cranberry_0_2212329.blp
@@ -525,7 +515,6 @@
 2386683;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2386683.blp
 2387276;world/expansion07/doodads/stormwind/8sw_stormwind_mageportal_0_2387276.blp
 2388007;spells/8fx_world_sunwell_necromancy_0_2388007.blp
-2388157;spells/8fx_generic_necromancy_missile_4_2388157.blp
 2388168;spells/8fx_generic_necromancy_novahigh_base_8_2388168.blp
 2388183;tileset/unused/2388183_512.blp
 2388184;tileset/unused/2388183_512_h.blp
@@ -816,7 +805,6 @@
 2491031;world/expansion07/doodads/nazjatar/8ne_nazjatar_statue03_broken_0_2491031.blp
 2491058;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Ruins03_2491058.blp
 2491088;world/expansion08/doodads/fx/9fx_generic_anima_maldraxxus_precast_base_2491088.blp
-2491090;models/unknown/unk_exp11_7678319/7678319_2491090.blp
 2491091;world/expansion07/doodads/nazjatar/8ng_nazjatar_cart01_0_2491091.blp
 2492190;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_LargeBuilding01_2492190.blp
 2492191;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Palace01_2492191.blp
@@ -7444,7 +7432,6 @@
 3061972;Spells/10FX_LavaBlob01_3061972.blp
 3061982;World/WMO/Expansion08/Maldraxxus/9MAL_Maldraxxus_Bone01_3061982.blp
 3062147;World/WMO/Expansion08/Ardenweald/9ARD_Ardenweald_RootPlatform01_3062147.blp
-3062148;spells/FX_Fear_Aura_3062148.blp
 3062150;World/Expansion10/Doodads/11XP_VoidMaterialize01_3062150.blp
 3062151;Spells/11FX_VoidImpact01_3062151.blp
 3062153;Spells/11FX_DarkJet02_3062153.blp
@@ -16489,9 +16476,6 @@
 3547045;item/texturecomponents/leglowertexture/leather_oribosdungeon_c_01_pant_ll_u_3547045.blp
 3547046;item/texturecomponents/leguppertexture/leather_oribosdungeon_c_01_pant_lu_u_3547046.blp
 3547048;item/texturecomponents/armuppertexture/leather_oribosdungeon_c_01_chest_au_u_3547048.blp
-3548335;Sound/Spell/ActivateSoulguardBrazier_aurastart_loop_3548335.ogg
-3548337;Sound/Spell/ActivateSoulguardBrazier_aurastart_loop_3548337.ogg
-3548339;Sound/Spell/ActivateSoulguardBrazier_aurastart_loop_3548339.ogg
 3548347;sound/doodad/go_SC_SPIRITS_02_loop_3548347.ogg
 3548349;sound/doodad/go_SC_SPIRITS_02_loop_3548349.ogg
 3548351;sound/doodad/go_SC_SPIRITS_02_loop_3548351.ogg
@@ -46350,7 +46334,6 @@
 4465331;spells/textures/spellchaineffect_7088_4465331.blp
 4465631;World/Expansion09/Doodads/Djaradin/10DJ_Djaradin_Banner06_4465631.blp
 4466535;Environments/ColorGrading/ColorGrading_10dks_forbiddenscar_sky_4466535.blp
-4478705;spells/FX_AbsoluteZero_Aura_4478705.blp
 4478706;spells/FX_GenericFocusingTotemDeactivated_Precast_4478706.blp
 4478709;World/Expansion09/Doodads/Djaradin/10DJ_Djaradin_Vase01_Destroyed01_4478709.blp
 4478715;World/Expansion09/Doodads/Djaradin/10DJ_Djaradin_Vase02_Destroyed01_4478715.blp
@@ -49297,7 +49280,6 @@
 4531301;sound/doodad/go_10DU_Aberrus_Jar01_loop_4531301.ogg
 4531303;sound/doodad/go_10DU_Aberrus_Jar01_loop_4531303.ogg
 4531305;sound/doodad/go_10DU_Aberrus_Jar01_loop_4531305.ogg
-4531345;sound/creature/deepseaturtle/deepseaturtle_fidget_4531345.ogg
 4532026;creature/PrimalTsunami/PrimalTsunami_4532026.blp
 4532027;creature/PrimalTsunami/PrimalTsunami_4532027.blp
 4532028;creature/PrimalTsunami/PrimalTsunami_4532028.blp
@@ -61114,10 +61096,6 @@
 4613037;sound/doodad/go_10DG_Dragon_Pylon03_loop_4613037.ogg
 4613039;Sound/Spell/Disintegrate_channelstart_loop_4613039.ogg
 4613041;Sound/Spell/Disintegrate_channelstart_loop_4613041.ogg
-4613043;Sound/Spell/IceShield_aurastart_loop_4613043.ogg
-4613045;sound/doodad/go_6783773_loop_4613045.ogg
-4613047;sound/doodad/go_6783773_loop_4613047.ogg
-4613049;sound/doodad/go_6783773_loop_4613049.ogg
 4613131;sound/creature/sharkrayprimal/sharkrayprimal_aggro_4613131.ogg
 4613133;sound/creature/sharkrayprimal/sharkrayprimal_aggro_4613133.ogg
 4613135;sound/creature/sharkrayprimal/sharkrayprimal_aggro_4613135.ogg
@@ -64433,10 +64411,6 @@
 4674587;sound/creature/revenant2_earth/revenant2_earth_loop_4674587.ogg
 4674589;sound/creature/revenant2_earth/revenant2_earth_loop_4674589.ogg
 4674591;sound/creature/revenant2_earth/revenant2_earth_loop_4674591.ogg
-4674593;sound/doodad/go_ui_mainmenu_dragonisles_oneshot_4674593.ogg
-4674595;sound/doodad/go_ui_mainmenu_dragonisles_oneshot_4674595.ogg
-4674597;sound/doodad/go_ui_mainmenu_dragonisles_oneshot_4674597.ogg
-4674599;sound/doodad/go_ui_mainmenu_dragonisles_oneshot_4674599.ogg
 4674706;creature/igc_yseravisage2/igc_yseravisage2_4674706.blp
 4674707;creature/igc_yseravisage2/igc_yseravisage2_4674707.blp
 4674708;creature/igc_yseravisage2/igc_yseravisage2_4674708.blp
@@ -97538,12 +97512,6 @@
 5346554;spells/GlowBall02_5346554.blp
 5346555;spells/glow_256_5346555.blp
 5346556;spells/FX_SeedofFormation_Aura_5346556.blp
-5346732;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346732.ogg
-5346734;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346734.ogg
-5346736;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346736.ogg
-5346738;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346738.ogg
-5346740;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346740.ogg
-5346742;sound/creature/FleshBeastDark/FleshBeastDark_fidget17_5346742.ogg
 5346788;World/Expansion10/Doodads/Kobyss/11KB_Kobyss_Junk01_5346788.blp
 5346789;World/Expansion10/Doodads/Kobyss/11KB_Kobyss_Junk01_5346789.blp
 5346790;World/WMO/Expansion10/Earthen/11EA_Earthen_MainHall01_5346790.blp
@@ -187075,7 +187043,6 @@
 7480733;sound/ambience/zoneambience/amb_riverglades_night_7480733.ogg
 7480735;sound/ambience/zoneambience/amb_riverglades_night_7480735.ogg
 7480764;models/unknown/unk_exp11_7454245/7454245_7480764.blp
-7480766;models/unknown/unk_exp11_7454245/7454245_7480766.blp
 7481113;World/Expansion11/Doodads/Primitive/12PM_Primitive_Decor_Rug01_7481113.blp
 7481121;World/Expansion11/Doodads/Primitive/12PM_Primitive_Lighting_CampFire_Unlit01_7481121.blp
 7481124;World/Expansion11/Doodads/Primitive/12PM_Primitive_Lighting_CampFire01_7481124.blp

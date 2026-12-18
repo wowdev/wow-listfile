@@ -183641,6 +183641,7 @@
 5014040;Shaders/Compute/dx_6_0/FPS_ScanAdd.bls
 5014041;Shaders/Compute/dx_6_0/FPS_ScanPrefix.bls
 5014042;Shaders/Compute/dx_6_0/FPS_Scatter_uint.bls
+5014897;DBFilesClient/UIArrowCallOut.scn
 5015219;DBFilesClient/ItemGroupIlvlScalingEntry.db2
 5041791;tileset/expansion10/11nr_pebbles01_1024.blp
 5041792;tileset/expansion10/11nr_pebbles01_1024_h.blp
