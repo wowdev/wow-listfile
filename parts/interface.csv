@@ -133189,9 +133189,11 @@
 4558929;Interface/AddOns/Blizzard_ClassTalentUI/Blizzard_ClassTalentSpecTab.lua
 4558933;Interface/SharedXML/TabSystem/TabSystemOwner.xml
 4558934;Interface/AddOns/Blizzard_ClassTalentUI/Blizzard_ClassTalentTalentsTab.xml
+4558936;Interface/Addons/Blizzard_ClassTalentUI/Blizzard_ClassTalentSpecTabTemplates.xml
 4558937;Interface/SharedXML/TabSystem/TabSystemOwner.lua
 4558939;Interface/SharedXML/TabSystem/TabSystemTemplates.xml
 4558941;Interface/AddOns/Blizzard_ClassTalentUI/Blizzard_ClassTalentTalentsTab.lua
+4558942;Interface/Addons/Blizzard_ClassTalentUI/Blizzard_ClassTalentSpecTabTemplates.lua
 4558943;Interface/AddOns/Blizzard_ClassTalentUI/Blizzard_ClassTalentSpecTab.xml
 4559031;interface_wrath/framexml/castingbarframe.lua
 4559033;Interface_Wrath/FrameXML/CastingBarFrame.xml
@@ -162360,6 +162362,8 @@
 7116030;Interface/ICONS/INV_BabySnapLizard_Black.blp
 7116031;Interface/ICONS/INV_BabySnapLizard_Blue.blp
 7116032;Interface/ICONS/INV_BabySnapLizard_Red.blp
+7116253;Interface/Addons/Blizzard_SharedTalentUI/Blizzard_TalentArmorSetButton.lua
+7116254;Interface/Addons/Blizzard_SharedTalentUI/Blizzard_TalentArmorSetButton.xml
 7116255;Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_TalentRedButton.lua
 7116257;Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_TalentRedButton.xml
 7116350;Interface/Shop/ModelSceneEditorTool.BLP
@@ -178463,3 +178467,4 @@
 8676267;Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseItemPickerFrame.xml
 8682702;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.toc
 8682703;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.lua
+8716407;Interface/AddOns/Blizzard_SharedXML/Camelot/InterfaceUtilOverrides.lua

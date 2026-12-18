@@ -19433,6 +19433,7 @@
 1983550;spells/8fx_azerite_generic_novahigh_base00.skin
 1983552;spells/8fx_azerite_generic_breath_head.m2
 1983554;spells/8fx_azerite_generic_breath_head00.skin
+1983642;Spells/Tornado_CloudsT_128_Blend.blp
 1983666;spells/8fx_darkiron_fireblood_state.m2
 1983668;spells/8fx_darkiron_fireblood_state00.skin
 1983719;spells/fb_azeriteshimmer_colored_ba_512x256.blp
@@ -20117,6 +20118,7 @@
 2126806;spells/urn_mist_flipped_warlock_void.blp
 2126808;spells/urn_mist_flipped_warlock_shadow.blp
 2126809;SPELLS/7FX_EnergyBeam_Desat_256.blp
+2126811;Spells/7FX_EnergyBeam_Desat_SharpBlend_256.blp
 2126817;spells/7fx_shadow_core.blp
 2126818;spells/urn_mist_flipped_warlock_fel.blp
 2126819;spells/flare1_tc_fel.blp
@@ -23181,6 +23183,7 @@
 3448635;spells/cfx_venthyr_shaman_beamemitter00.skin
 3459226;Spells/9FX_FlareArd_A.blp
 3459232;Spells/9FX_NebulaClouds_A.blp
+3461748;Spells/Smoke_Loose_01_Ghostly.blp
 3486084;SPELLS/TEXTURES/SCROLLINGTEXTURES/7FX_ENERGYSCROLL_LIGHTBLUE_HARDA.BLP
 3486621;spells/9fx_generic_anima_bastion_precast_base.m2
 3486734;spells/9fx_generic_anima_bastion_precast_base00.skin
@@ -26857,6 +26860,7 @@
 4696760;Spells/10FX_Void_Stars.blp
 4696762;Spells/10FX_Shards_03.blp
 4696764;Spells/10FX_StarField_Tile_04.blp
+4696770;Spells/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 4696774;spells/CFX_FXTestSpell_Impact00.skin
 4696776;spells/10FX_Aberrus_Sarkareth_InfiniteDuress_Cast00.skin
 4696788;spells/10FX_Aberrus_Sarkareth_InfiniteDuress_Precast00.skin
@@ -27804,6 +27808,7 @@
 5093449;spells/FX_SarkarethsOathbinder_Aura_lod02.skin
 5093450;spells/FX_SarkarethsOathbinder_Aura_lod03.skin
 5093936;spells/FX_GroundSkimming_Aura.m2
+5094150;spells/Smoke_Loose_02_256_Blend_Crushed.blp
 5094153;spells/FX_GroundSkimming_Aura00.skin
 5094591;Spells/10FX_Spell0500.skin
 5094793;Spells/10FX_LavaBlob01.m2
@@ -29517,6 +29522,7 @@
 5409056;SPELLS/11GFX_Holy_Scrolling_Smoke.blp
 5409065;SPELLS/11GFX_Holy_AlphaMask_LightFragments.blp
 5409068;SPELLS/11GFX_Holy_AlphaMask_FlareWide.blp
+5409078;Spells/11GFX_Holy_Alphamask_RainbowFlare.blp
 5409081;Spells/11GFX_Holy_Scrolling_LightStreams3.blp
 5409089;Spells/11FX_Holy_Swipe0200.skin
 5409091;Spells/11FX_Holy_Swipe02_lod01.skin
@@ -33033,6 +33039,7 @@
 6872670;Spells/11FX_TwilightSpikes_AreaTrigger01.m2
 6872672;Spells/FX_StaffofSerpents_Aura.m2
 6872678;Spells/FX_StaffofSerpents_Aura00.skin
+6874947;Spells/CFX_Druid_Blue_EnergyScroll_A.blp
 6874952;Spells/CFX_Druid_Regrowth_Impact00.skin
 6875161;Spells/11FX_DarkPierce0100.skin
 6875188;Spells/11FX_TwilightSpikes_AreaTrigger0100.skin
@@ -34236,6 +34243,7 @@
 7455626;Spells/LightningBurst_QuadYellow_A.blp
 7455632;Spells/Starfield04_MGP_A_Yellow.blp
 7455635;Spells/Starfield09_Yellow.blp
+7455638;Spells/11FX_LightningScroll_Yellow_A.blp
 7455641;Spells/7FX_Lightning_Scroll_Trail2_V8_Yellow.blp
 7455644;Spells/11FX_HorseDragonMount_MountSpecial_Base_Yellow00.skin
 7455647;Spells/11FX_HorseDragonMount_MountSpecial_Base_Yellow_lod01.skin

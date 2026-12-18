@@ -146,7 +146,6 @@
 1936954;spells/textures/spellchaineffect_5888_1936954.blp
 1957650;spells/textures/textureblendset_638_1957650.blp
 1983598;spells/textures/spellchaineffect_6010_1983598.blp
-1983642;spells/textures/spellchaineffect_6010_1983642.blp
 1983790;spells/textures/spellchaineffect_6013_1983790.blp
 1990284;spells/textures/spellchaineffect_6018_1990284.blp
 1990285;spells/textures/spellchaineffect_6066_1990285.blp
@@ -172,7 +171,6 @@
 2126803;spells/cfx_warlock_genericportalvoid_world_10_2126803.blp
 2126804;Spells/11FX_VoidInfusion01_2126804.blp
 2126805;spells/cfx_warlock_genericportalvoid_petsummon_world_9_2126805.blp
-2126811;spells/cfx_warlock_genericportalvoid_world_5_2126811.blp
 2126812;World/Expansion10/Doodads/11XP_VoidMaterialize01_2126812.blp
 2126813;spells/cfx_warlock_genericportalvoid_world_6_2126813.blp
 2126814;spells/cfx_warlock_genericportalshadow_notbillboarded_ground_3_2126814.blp
@@ -65395,7 +65393,6 @@
 4696758;Spells/FX_UmbralFormation_Aura01_4696758.blp
 4696766;Spells/FX_RiftTear_4696766.blp
 4696768;Spells/FX_Behead_Aura_4696768.blp
-4696770;Spells/11FX_VoidOrbExplode01_4696770.blp
 4696772;Spells/FX_UmbralFormation_Aura01_4696772.blp
 4696779;Spells/CFX_DemonHunter_TheHunt_Aura03_4696779.blp
 4696780;Spells/12FX_TheWorldcore_Xalatath_MawofInfinity_AreaTrigger_4696780.blp
@@ -86383,7 +86380,6 @@
 5093815;character/orc/male/orcmale_hd_hair_style_5093815.blp
 5093817;character/orc/male/orcmale_hd_hair_style_5093817.blp
 5094135;item/objectcomponents/shoulder/shoulder_plate_raidwarriordragon_d_01_l_5094135.blp
-5094150;spells/FX_GroundSkimming_Aura_5094150.blp
 5094152;spells/FX_GroundSkimming_Aura_5094152.blp
 5094357;sound/creature/dogprimalmount/dogprimalmount_fidget_5094357.ogg
 5094359;sound/creature/dogprimalmount/dogprimalmount_fidget_5094359.ogg
@@ -101393,7 +101389,6 @@
 5408958;item/objectcomponents/weapon/mace_1h_gryphonrider_d_01_5408958.blp
 5409071;Spells/11FX_Holy_Swipe02_5409071.blp
 5409076;Spells/12FX_MurderRow_KystiaManaheart_Destabilized_Aura_5409076.blp
-5409078;Spells/11FX_Holy_Swipe02_5409078.blp
 5409087;Spells/12FX_MarchonQuelDanas_BelorenChildofAlar_LightFlames_AreaTrigger_5409087.blp
 5409094;Spells/11FX_Midnight_Luashal_RadiantSunder_Cast_5409094.blp
 5409098;Spells/12FX_NexusPointXenas_ChiefCorewrightKasreth_LeylineArray_Missile_5409098.blp
@@ -157194,7 +157189,6 @@
 6874941;Spells/CFX_Druid_Dreamsurge_Impact01_6874941.blp
 6874943;Spells/CFX_Druid_Regrowth_Impact_6874943.blp
 6874945;Spells/CFX_Druid_Regrowth_Impact_6874945.blp
-6874947;Spells/CFX_Druid_Regrowth_Impact_6874947.blp
 6874948;Spells/CFX_Druid_Regrowth_Impact_6874948.blp
 6874950;Spells/CFX_Druid_Regrowth_Impact_6874950.blp
 6875159;Spells/FX_FracturetheCosmos_Cast_6875159.blp
@@ -185626,7 +185620,6 @@
 7455619;Creature/CosmicflyerMount/CosmicflyerMount_7455619.blp
 7455620;Creature/CosmicflyerMount/CosmicflyerMount_7455620.blp
 7455629;Spells/11FX_HorseDragonMount_MountSpecial_Base_Yellow_7455629.blp
-7455638;models/unknown/unk_exp11_7454264/7454264_7455638.blp
 7455665;World/WMO/Expansion11/PlayerHousing/Room/12PH_Room_H02_Ceiling_7455665.blp
 7455666;World/WMO/Expansion11/PlayerHousing/Room/12PH_Room_H02_Ceiling_7455666.blp
 7455667;World/WMO/Expansion11/PlayerHousing/Room/12PH_Room_H02_Ceiling_7455667.blp
