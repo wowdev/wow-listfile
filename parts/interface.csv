@@ -178467,4 +178467,8 @@
 8676267;Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseItemPickerFrame.xml
 8682702;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.toc
 8682703;Interface/AddOns/Blizzard_FuzzySearch/Blizzard_FuzzySearch.lua
+8716403;Interface/AddOns/Blizzard_GlueXML/Camelot/CharacterServicesDatacenterLocalityMigration.xml
+8716404;Interface/AddOns/Blizzard_GlueXML/Camelot/CharacterServicesDatacenterLocalityMigration.lua
+8716405;Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrameCallbacks.lua
+8716406;Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrameOutbound.lua
 8716407;Interface/AddOns/Blizzard_SharedXML/Camelot/InterfaceUtilOverrides.lua
