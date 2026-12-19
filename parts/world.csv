@@ -158488,7 +158488,7 @@
 2627213;World/MapTextures/Nazjatar/Nazjatar_49_33_n.blp
 2627214;World/MapTextures/Nazjatar/Nazjatar_50_33_n.blp
 2628245;world/expansion07/doodads/nazjatar/sword_1h_naga_a_01_green - copy.blp
-2628246;world/expansion07/doodads/nazjatar/ArmorReflect4.blp
+2628246;world/expansion07/doodads/naga/ArmorReflect4.blp
 2628252;world/expansion07/doodads/dungeon/doodads/8du_mechagon_controlconsole01.m2
 2628253;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hologramprojector01.m2
 2628254;world/expansion07/doodads/dungeon/doodads/8du_mechagon_windowglow02_yellow.m2
@@ -174317,6 +174317,8 @@
 2982042;world/expansion08/doodads/vampire/9vm_vampire_rubblerocks03corner.m2
 2982043;world/expansion08/doodads/vampire/9vm_vampire_rubblerocks02corner.m2
 2982044;world/expansion08/doodads/vampire/9vm_vampire_rubblerocks01corner.m2
+2982052;world/expansion07/doodads/7FX_Strings2.blp
+2982053;world/expansion07/doodads/7FX_Crystal_Geometric2_Blurred.blp
 2982058;world/expansion07/doodads/gnome/8fx_cone_mask_light.blp
 2982059;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor0100.skin
 2982068;world/expansion08/doodads/castlezone/9cas_feralroot_b04_ash00.skin
@@ -174653,6 +174655,17 @@
 2989277;world/expansion07/doodads/8xp_wow15year_balloons01.m2
 2989278;world/expansion07/doodads/8xp_wow15year_balloons02.m2
 2989356;world/expansion07/doodads/naga/8ng_nazjatar_pillarshelf0400.skin
+2990579;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze.m2
+2990661;world/expansion07/doodads/fx/8FX_Beam_Red.blp
+2990664;world/expansion07/doodads/fx/FB_ShadowEatAway_Warlock_Small_BA.blp
+2990665;world/expansion07/doodads/fx/8FX_Void_Noise.blp
+2990666;world/expansion07/doodads/fx/8FX_VoidTears_NoAlpha.blp
+2990667;world/expansion07/doodads/fx/7FX_Wavey_Mask.blp
+2990668;world/expansion07/doodads/fx/7FX_HeroAura_Fire_NoEdge.blp
+2990669;world/expansion07/doodads/fx/7FX_Flash_Shard_Blue.blp
+2990670;world/expansion07/doodads/fx/8FX_RL_MaskGlow.blp
+2990671;world/expansion07/doodads/fx/8FX_Void_Holes.blp
+2990672;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze00.skin
 2991253;world/expansion08/doodads/castlezone/9cas_feraltree_a01_ash.m2
 2991254;world/expansion08/doodads/castlezone/9cas_feraltree_a02_ash.m2
 2991255;world/expansion08/doodads/castlezone/9cas_feraltree_a03_ash.m2
@@ -175653,6 +175666,7 @@
 3023989;world/expansion07/doodads/fx/8fx_azshara_piercinggaze_eye00.skin
 3023990;world/expansion07/doodads/fx/8fx_azshara_netherportal_cast00.skin
 3023991;world/expansion07/doodads/fx/8fx_azshara_netherportal_area_trigger00.skin
+3023992;world/expansion07/doodads/fx/7FX_AlphaMask_Glow_RedOverbright.blp
 3023995;world/expansion08/doodads/maw/9maw_domination_testdoodad0100.skin
 3023996;world/expansion07/doodads/8xp_alliance_battleflag02.phys
 3024285;world/expansion07/doodads/fx/8fx_generic_sharkray_missile.m2
@@ -181764,7 +181778,6 @@
 3221821;world/expansion08/doodads/ardenweald/9ard_herotreerunes_0100.skin
 3221831;world/expansion07/doodads/fx/glass_shard_a_desat_2.blp
 3221835;World/Expansion09/Doodads/Volcanic/7FX_AlphaMask_Glow_Red.blp
-3221839;world/expansion07/doodads/fx/8fx_void_noise.blp
 3221841;world/expansion07/doodads/fx/8fx_lava_splash_big_0100.skin
 3221858;world/expansion08/doodads/necro/9nc_necro_crate0300.skin
 3221861;world/expansion08/doodads/necro/9nc_necro_crate0500.skin
@@ -182871,7 +182884,6 @@
 3237579;World/Expansion05/Doodads/Human/Doodads/6HU_PETSTABLE_MURLOCPLUSHIE01_lod01.skin
 3237580;World/Expansion05/Doodads/Human/Doodads/6HU_PETSTABLE_MURLOCPLUSHIE01_lod02.skin
 3237581;world/expansion07/doodads/fx/conemask.blp
-3237584;world/expansion07/doodads/fx/7fx_alphamask_glow_redoverbright.blp
 3237585;world/expansion07/doodads/fx/8fx_nyalotha_solarflair0100.skin
 3237586;world/expansion07/doodads/fx/8fx_nyalotha_solarflair0101.skin
 3237690;World/Expansion06/Doodads/Dalaran/7DL_Dalaran_CoffeeSignBoard01_lod01.skin
@@ -183655,7 +183667,6 @@
 3260579;world/expansion08/doodads/fairy/9fa_fae_mothsilk_hanging0100.skin
 3260580;world/expansion07/doodads/fx/8fx_nzothmental_heartchambereyecover_light.m2
 3260721;world/expansion08/doodads/fairy/9fa_fae_mothsilk_flat0100.skin
-3260769;world/expansion07/doodads/fx/7fx_wavey_mask.blp
 3260799;world/expansion07/doodads/fx/8fx_nzothmental_heartchambereyecover_light00.skin
 3269040;world/expansion06/doodads/argus/7arg_tree_c01_lod01.skin
 3269041;world/expansion06/doodads/argus/7arg_tree_c01_lod02.skin

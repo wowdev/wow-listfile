@@ -22750,6 +22750,7 @@
 2909712;Spells/8fx_nagacentaur_barrage_poison_impact.m2
 2909714;Spells/8fx_nagacentaur_barrage_poison_impact00.skin
 2913785;SPELLS/8FX_Basic_Spark_Sheet_blue.blp
+2918938;spells/8FX_Constellar_Blank_Sparse_Gradient.blp
 2920592;Spells/7FX_AlphaMask_glow_pink.blp
 2921348;SPELLS/8FX_LightningScroll_DeepBlueA.blp
 2924162;SPELLS/8FX_Painted_CloudScroll.blp
@@ -22866,8 +22867,6 @@
 2981561;spells/cfx_azerite_focusingiris_major_cast_fallback00.skin
 2982493;spells/cfx_azerite_purificationblast_major_state_fallback00.skin
 2983926;SPELLS/WispyMagic_Vert_AzeriteMist_Blue_128_LessAlpha_Sphere_Grey.blp
-2990579;spells/8fx_azshara_piercinggaze.m2
-2990672;spells/8fx_azshara_piercinggaze00.skin
 2990673;spells/8fx_generic_arcane_nova_raidlow.m2
 2990676;spells/8fx_generic_arcane_nova_raidlow00.skin
 2991512;spells/cfx_azerite_well_major_rank4_state00.skin
@@ -23428,6 +23427,8 @@
 3614183;Spells/8fx_arcane_wisps_cyan.blp
 3614195;Spells/8fx_arcane_wisps_cyan_bar.blp
 3615492;spells/textures/7fx_energybeam_scroll.blp
+3618495;SPELLS/DOODADS/8fx_generic_fire_basic_bonfirehuge_smoke.m2
+3618500;SPELLS/DOODADS/8fx_generic_fire_basic_bonfirehuge_smoke00.skin
 3621065;spells/cfx_nightfae_demonhunter_precastchest.m2
 3621066;spells/cfx_nightfae_demonhunter_chargestate.m2
 3621067;spells/cfx_nightfae_demonhunter_impact.m2

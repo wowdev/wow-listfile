@@ -3935,7 +3935,6 @@
 2918926;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Statue01_2918926.blp
 2918927;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Statue01_2918927.blp
 2918935;world/expansion07/doodads/fx/8fx_deepsea_shockpulse_precastmodel_0_2918935.blp
-2918938;world/expansion07/doodads/fx/8fx_constellar_blank_sparse_gradient_2918938.blp
 2918940;World/WMO/Dungeon/EternalPalace/8DU_EternalPalace_Main01_2918940.blp
 2919298;World/Expansion09/Doodads/10FX_EvokerCast01_2919298.blp
 2919308;world/generic/passivedoodads/oktoberfest/beerfest_contesttable01_0_2919308.blp
@@ -5919,8 +5918,6 @@
 2982049;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_4_2982049.blp
 2982050;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_5_2982050.blp
 2982051;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_7_2982051.blp
-2982052;world/expansion07/doodads/gnome/7FX_Strings2_2982052.blp
-2982053;world/expansion07/doodads/gnome/7FX_Crystal_Geometric2_Blurred_2982053.blp
 2982054;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_10_2982054.blp
 2982055;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_12_2982055.blp
 2982056;world/expansion07/doodads/gnome/8xp_mechagonarena_pvpdoor01_14_2982056.blp
@@ -5950,18 +5947,9 @@
 2990568;world/maps/2232/2990568.unk
 2990570;world/maps/2232/2990570.unk
 2990572;world/maps/2232/2990572.unk
-2990660;spells/8fx_azshara_piercinggaze_0_2990660.blp
-2990661;spells/8fx_beam_red_2990661.blp
-2990662;spells/8fx_azshara_piercinggaze_2_2990662.blp
-2990663;spells/8fx_azshara_piercinggaze_3_2990663.blp
-2990664;spells/fb_shadoweataway_warlock_small_ba_2990664.blp
-2990665;spells/8fx_void_noise_2990665.blp
-2990666;spells/8fx_voidtears_noalpha_2990666.blp
-2990667;spells/7FX_Wavey_Mask_2990667.blp
-2990668;spells/7fx_heroaura_fire_noedge_2990668.blp
-2990669;spells/7FX_Flash_Shard_Blue_2990669.blp
-2990670;spells/8fx_rl_maskglow_2990670.blp
-2990671;spells/8fx_void_holes_2990671.blp
+2990660;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_0_2990660.blp
+2990662;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_2_2990662.blp
+2990663;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_3_2990663.blp
 2990675;Spells/FX_ArcaneSlash_Cast_2990675.blp
 2990698;world/expansion07/doodads/fx/8fx_nazjatarraid_ashvane_cuttingcoral_2990698.blp
 2990699;world/expansion07/doodads/fx/8fx_nazjatarraid_ashvane_cuttingcoral_2990699.blp
@@ -6353,8 +6341,7 @@
 3023965;models/unktextures/7fx_waveyhalf_mask_3023965.blp
 3023976;world/expansion08/doodads/valkyr/9vl_aspirants_curbs_cap01_3023976.blp
 3023987;world/expansion08/doodads/vampire/9vm_vampire_banner01destroyed_3023987.blp
-3023992;spells/7fx_alphamask_glow_redoverbright_3023992.blp
-3023993;spells/8fx_azshara_piercinggaze_3023993.blp
+3023993;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_3023993.blp
 3023994;world/expansion08/doodads/maw/9maw_domination_testdoodad01_3023994.blp
 3024361;Spells/12FX_TheVoidspire_LightblindedVanguard_AuraofWrath_Aura_3024361.blp
 3024363;world/expansion07/doodads/fx/8fx_generic_sharkray_missile_3024363.blp
@@ -9117,6 +9104,7 @@
 3221832;world/expansion07/doodads/fx/8fx_lava_splash_big_01_3221832.blp
 3221833;world/expansion07/doodads/fx/7fx_explosionsmoke_3221833.blp
 3221837;world/expansion07/doodads/fx/7fx_lightraysup_3221837.blp
+3221839;world/expansion07/doodads/fx/8fx_void_noise_3221839.blp
 3221853;world/expansion08/doodads/necro/9nc_necro_3221853.blp
 3221854;world/expansion08/doodads/necro/9nc_necro_3221854.blp
 3221856;world/expansion08/doodads/necro/9nc_necro_3221856.blp
@@ -9339,6 +9327,7 @@
 3236865;sound/creature/dottie/mon_dottie_fidget01_01_148695.ogg
 3237582;world/expansion07/doodads/fx/8fx_nyalotha_solarflair01_3237582.blp
 3237583;world/expansion07/doodads/fx/8fx_nyalotha_solarflair01_3237583.blp
+3237584;world/expansion07/doodads/fx/7fx_alphamask_glow_redoverbright_3237584.blp
 3239855;World/Expansion03/Doodads/Worgen/Items/Worgen_Bottle_02_3239855.blp
 3239879;World/Expansion03/Doodads/Worgen/Items/Worgen_Bottle_01_3239879.blp
 3239912;World/Expansion03/Doodads/Worgen/Items/Worgen_OutHouse_3239912.blp
@@ -9634,6 +9623,7 @@
 3260573;Sound/Spell/EmergencyFailsafe_cast_oneshot_3260573.ogg
 3260577;world/expansion08/doodads/fairy/9fa_fae_mothsilk_hanging01_3260577.blp
 3260720;world/expansion08/doodads/fae/9fa_fae_basket07_3260720.blp
+3260769;world/expansion07/doodads/fx/7fx_wavey_mask_3260769.blp
 3260790;spells/textures/textureblendset_1089_3260790.blp
 3260793;models/unktextures/8FX_VoidTile_01_NoAlpha_3260793.blp
 3260796;models/unktextures/8FX_Void_EatAwayCircle_256_3260796.blp
