@@ -168845,6 +168845,7 @@
 2821931;world/expansion07/doodads/nazjatar/8nzj_kelptreehanging_b02.m2
 2821932;world/expansion07/doodads/nazjatar/8nzj_kelptreehanging_a02.m2
 2821933;world/expansion07/doodads/bloodtroll/Fire_FlameLicks_DissolveFBs_Blend.blp
+2821934;world/expansion07/doodads/bloodtroll/Smoke_Puffy_Mask_BlendAdd.blp
 2821935;world/expansion07/doodads/bloodtroll/7FX_EnergyScroll_Fire_A.blp
 2821936;world/expansion07/doodads/bloodtroll/7FX_AlphaMask_Glow.blp
 2821937;world/expansion07/doodads/bloodtroll/ember_chunky_blankmorerotation_A.blp
@@ -275804,6 +275805,7 @@
 5828430;World/Expansion10/Doodads/Nerubian/11NB_Nerubian_Container01_lod03.skin
 5828539;World/Expansion10/Doodads/Nerubian/11NB_Nerubian_Container02.m2
 5828593;World/Expansion10/Doodads/Earthen/Arcane_Wisps_Ghostly.blp
+5828594;World/Expansion10/Doodads/Earthen/7FX_EnergyScroll_Gray_03.blp
 5828595;World/Expansion10/Doodads/Earthen/11EA_Earthen_Machinery0900.skin
 5828596;World/Expansion10/Doodads/Earthen/11EA_Earthen_Machinery09_lod01.skin
 5828597;World/Expansion10/Doodads/Earthen/11EA_Earthen_Machinery09_lod02.skin
@@ -281037,6 +281039,7 @@
 6029152;world/expansion09/doodads/Festival/Cloud_PuffySofter_Mod4x.blp
 6029153;world/expansion09/doodads/Festival/7FX_AlphaMask_Glow.blp
 6029154;world/expansion09/doodads/Festival/GenericGlow_Alpha_128.blp
+6029161;World/Expansion10/Doodads/Ethereal/7FX_EnergyScroll_Gray_Bright_02.blp
 6029163;World/Expansion10/Doodads/Ethereal/7fx_wavey_mask_horizontal.blp
 6029186;World/Expansion10/Doodads/Ethereal/7FX_Alphamask_Glow_03.blp
 6029192;world/expansion09/doodads/Festival/Caustic_Blue3.blp
@@ -296187,6 +296190,7 @@
 6871988;World/MapTextures/2923/2923_32_22_n.blp
 6871990;World/MapTextures/2923/2923_32_23_n.blp
 6871992;World/MapTextures/2923/2923_33_23_n.blp
+6872213;World/Expansion10/Doodads/WildElves/7FX_EnergyScroll_Gray_03.blp
 6872223;World/Expansion10/Doodads/Ethereal/7FX_HeroAura_Shadowflame_NoEdge.blp
 6872287;World/Expansion06/Doodads/Tauren/7TR_Tauren_WallHanging01_lod01.skin
 6872290;World/Expansion06/Doodads/Tauren/7TR_Tauren_WallHanging01_lod02.skin
@@ -296876,6 +296880,7 @@
 6893131;World/Expansion10/Doodads/Dungeon/AzureVault/grey50percentsquare16x16_a.blp
 6893132;World/Expansion10/Doodads/Dungeon/AzureVault/Smoke_Generic_PaintyMask01_Blend.blp
 6893133;World/Expansion10/Doodads/Dungeon/AzureVault/Smoke_Wispy_Desat.blp
+6893135;World/Expansion10/Doodads/Dungeon/AzureVault/7FX_EnergyScroll_Gray_Bright_02.blp
 6893137;World/Expansion10/Doodads/Dungeon/AzureVault/fx_flipbook_lightning02.blp
 6893138;World/Expansion10/Doodads/Dungeon/AzureVault/fx_star02.blp
 6893139;World/Expansion10/Doodads/Dungeon/AzureVault/7FX_AlphaMask_Glow_01.blp
@@ -306442,6 +306447,7 @@
 7445332;World/Expansion11/Doodads/PlayerHousing/12PH_Portal_RazorwindShores0100.skin
 7445347;World/Expansion11/Doodads/PlayerHousing/12PH_Portal_FoundersPoint0100.skin
 7445403;World/Expansion11/Doodads/Durotar/12DUR_Durotar_Azshara_Rock_Medium_B04.m2
+7445448;World/Expansion11/Doodads/PlayerHousing/7FX_EnergyScroll_Gray_Bright_02.blp
 7445456;World/Expansion11/Doodads/PlayerHousing/7fx_wavey_mask_horizontal.blp
 7445463;World/Expansion11/Doodads/PlayerHousing/7FX_Alphamask_Glow_03.blp
 7445464;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_11ET_Ethereal_Structure_Pipe9000.skin
@@ -312474,6 +312480,7 @@
 8014726;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_BirdRoost01_lod03.skin
 8014732;World/Generic/PassiveDoodads/Lights/Candleblack01_lod01.skin
 8014771;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Dungeon_Door05.m2
+8014786;World/Expansion11/Doodads/Dungeon/7FX_EnergyScroll_Gray_03.blp
 8014791;World/Expansion11/Doodads/Dungeon/WispyMagic_White_A.blp
 8014796;World/Expansion11/Doodads/Dungeon/11FX_Bubble_Lighter_Dissolve.blp
 8014798;World/Expansion11/Doodads/Dungeon/8fx_alphamask_donutthick.blp

@@ -129136,6 +129136,7 @@
 1501259;textures/bakednpctextures/creaturedisplayextra-138744.blp
 1501260;textures/bakednpctextures/creaturedisplayextra-138744_hd.blp
 1501499;Dungeons/TEXTURES/ULDUM/SC_ULDUM_RUBBLE01.BLP
+1501502;Tileset/Demo/DemoA/DemoA_Tileset8X_01.BLP
 1501503;Tileset/Demo/DemoA/DemoA_Tileset8X_01_h.BLP
 1501504;Tileset/Demo/DemoA/DemoA_Tileset8X_01_s.BLP
 1501685;Environments/ColorGrading/ColorGrading_7IGC_IllidansFall1.blp
@@ -164340,6 +164341,10 @@
 2322703;textures/bakednpctextures/creaturedisplayextra-147950_hd.blp
 2322708;textures/bakednpctextures/creaturedisplayextra-147951_hd.blp
 2322712;textures/bakednpctextures/creaturedisplayextra-147952.blp
+2322769;Environments/Stars/8DRK_EluneMoon01.blp
+2322770;Environments/Stars/8DRK_EluneMoon_Glow01.blp
+2322771;Environments/Stars/8DRK_EluneMoon_SwirlCloud.blp
+2322772;Environments/Stars/8DRK_EluneMoonMagic01.blp
 2322773;environments/stars/7fx_strings2.blp
 2322774;environments/stars/8drk_darkshoreelune_sky0100.skin
 2323081;environments/stars/8zul_sky05.m2
@@ -164354,6 +164359,9 @@
 2324068;tileset/expansion07/WarsongBG/PVP_Barrens_sand01_512_s.blp
 2324164;textures/bakednpctextures/creaturedisplayextra-147954_hd.blp
 2324174;environments/stars/8drk_burnedoutteldrassil01.m2
+2324231;Environments/Stars/8DRK_MagicGlow01.blp
+2324232;Environments/Stars/8DRK_EluneSkyClouds01.blp
+2324234;Environments/Stars/8DRK_EluneSkyGradient01.blp
 2324237;environments/stars/8drk_burnedoutteldrassil03.blp
 2324239;environments/stars/8drk_burnedoutteldrassil_smokemask01.blp
 2324240;environments/stars/8drk_burnedoutteldrassil_smoke01.blp
@@ -164407,6 +164415,7 @@
 2331931;textures/bakednpctextures/creaturedisplayextra-147997.blp
 2339678;textures/bakednpctextures/creaturedisplayextra-147998.blp
 2339680;environments/stars/dirt_scroll_wispy_arcane.blp
+2339681;Environments/Stars/8DRK_EluneSkyClouds02.blp
 2339691;textures/bakednpctextures/creaturedisplayextra-147999_hd.blp
 2339694;textures/bakednpctextures/creaturedisplayextra-148000_hd.blp
 2339699;textures/bakednpctextures/creaturedisplayextra-148001_hd.blp
@@ -171347,6 +171356,7 @@
 2351480;environments/stars/8wsg_sky03.m2
 2351602;Environments/Stars/8WSG_Sky01_NightCloud01.blp
 2351606;Environments/Stars/8WSG_Sky01_NightCloud02.blp
+2351610;Environments/Stars/8WSG_Sky01_NightWispyCloud1.blp
 2351614;environments/stars/8wsg_sky0300.skin
 2351817;character/kultiran/male/kultiranmale0081-00.anim
 2351818;character/kultiran/male/kultiranmale0195-00.anim
@@ -171357,6 +171367,7 @@
 2351823;character/kultiran/male/kultiranmale0068-00.anim
 2351824;character/kultiran/male/kultiranmale0076-00.anim
 2351825;character/kultiran/male/kultiranmale0074-00.anim
+2352353;Environments/Stars/8DRK_EluneMoonCrescent01.blp
 2352354;environments/stars/8drk_darkshoreelunecrescent_sky0100.skin
 2352610;dungeons/textures/8du_seapriest/8du_seapriestraid/8du_seapriestraid_bossfloor1-blend.blp
 2352612;dungeons/textures/8du_seapriest/8du_seapriestraid/8du_seapriestraid_mainroom-stairplatform.blp
@@ -172214,6 +172225,7 @@
 2466562;textures/bakednpctextures/creaturedisplayextra-148697_hd.blp
 2466643;textures/bakednpctextures/creaturedisplayextra-148698_hd.blp
 2466938;Environments/Stars/8WSG_Sky01_Base_Night.blp
+2466939;Environments/Stars/8WSG_Sky01_NightWispyMainCloud01.blp
 2467030;textures/bakednpctextures/creaturedisplayextra-148700_hd.blp
 2467032;textures/bakednpctextures/creaturedisplayextra-148701_hd.blp
 2467034;textures/bakednpctextures/creaturedisplayextra-148702_hd.blp
@@ -172248,6 +172260,10 @@
 2470354;environments/stars/8xp_zuldazarraid_horizon01.blp
 2470355;environments/stars/8xp_zuldazarraid_clouds02.blp
 2470356;environments/stars/8xp_zuldazarraid_clouds02_mod2x.blp
+2470357;Environments/Stars/8XP_ZuldazarRaid_IceRibbon01.blp
+2470358;Environments/Stars/8XP_ZuldazarRaid_IceRibbon02.blp
+2470359;Environments/Stars/8XP_ZuldazarRaid_IceRibbon03.blp
+2470360;Environments/Stars/8XP_ZuldazarRaid_IceRibbon04.blp
 2470361;environments/stars/8xp_zuldazarraid_frozensky0100.skin
 2470691;textures/bakednpctextures/creaturedisplayextra-148720_hd.blp
 2470693;textures/bakednpctextures/creaturedisplayextra-148721_hd.blp
@@ -178297,6 +178313,7 @@
 3549559;DBFilesClient/TextureFileData.scn
 3549614;DBFilesClient/AreaTrigger.scn
 3550062;DBFilesClient/UICovenantPreview.scn
+3550101;DBFilesClient/UIPartyPose.scn
 3550905;Environments/ColorGrading/ColorGrading_9ard_fallentree.blp
 3550906;Environments/ColorGrading/ColorGrading_9ard_fallentree_alt.blp
 3551552;DBFilesClient/CampaignXCondition.scn
@@ -184582,6 +184599,7 @@
 5340790;character/RostrumStormGryphon/Leaf_Foreling_NPE.blp
 5340791;character/RostrumStormGryphon/7FX_AlphaMask_Glow_Blue7.blp
 5340792;character/RostrumStormGryphon/soft_flare_.blp
+5340794;character/RostrumStormGryphon/9FX_HeroAura_RibbonMask_14_Gradual_Blend.blp
 5341510;textures/bakednpctextures/creaturedisplayextra-154554_hd.blp
 5341589;character/RostrumStormGryphon/7FX_EnergyScroll_Gray_Bright.blp
 5341591;character/RostrumStormGryphon/RostrumStormGryphon_Glow2_Yellow.blp

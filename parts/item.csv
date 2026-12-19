@@ -282729,6 +282729,15 @@
 6405946;Item/ObjectComponents/collections/pant_armor_chen_c_01_armor_icons_Za_f.m2
 6420119;Item/ObjectComponents/Head/helm_chen_c_01.blp
 6420121;Item/ObjectComponents/Waist/buckle_armor_chen_c_01.blp
+6420212;Item/TEXTURECOMPONENTS/LegLowerTexture/Armor_Chen_C_01_Green_Pant_LL_U.blp
+6420213;Item/TEXTURECOMPONENTS/LegLowerTexture/Armor_Chen_C_01_Green_Boot_LL_U.blp
+6420214;Item/TEXTURECOMPONENTS/LegUpperTexture/Armor_Chen_C_01_Green_Pant_LU_U.blp
+6420215;Item/TEXTURECOMPONENTS/LegUpperTexture/Armor_Chen_C_01_Green_Belt_LU_U.blp
+6420216;Item/TEXTURECOMPONENTS/ArmLowerTexture/Armor_Chen_C_01_Green_Sleeve_AL_U.blp
+6420217;Item/TEXTURECOMPONENTS/ArmUpperTexture/Armor_Chen_C_01_Green_Sleeve_AU_U.blp
+6420219;Item/TEXTURECOMPONENTS/TorsoLowerTexture/Armor_Chen_C_01_Green_Chest_TL_U.blp
+6420220;Item/TEXTURECOMPONENTS/FootTexture/Armor_Chen_C_01_Green_Boot_FO_U.blp
+6420319;Item/TEXTURECOMPONENTS/TorsoUpperTexture/Armor_Chen_C_01_Green_Chest_TU_U.blp
 6420609;Item/ObjectComponents/Weapon/Sword_1H_Drustvar_D_01_Purple.blp
 6420610;Item/ObjectComponents/Weapon/Sword_1H_Drustvar_D_01_Red.blp
 6420613;Item/ObjectComponents/Weapon/Sword_1H_Drustvar_D_01_Blue.blp
@@ -318631,6 +318640,7 @@
 7474289;Item/Objectcomponents/Weapon/Sword_2H_ICE_D_01_lod01.skin
 7474293;Item/Objectcomponents/Weapon/Sword_2H_ICE_D_01_lod02.skin
 7474298;Item/Objectcomponents/Weapon/Sword_2H_ICE_D_01_lod03.skin
+7474303;Item/ObjectComponents/weapon/7FX_EnergyScroll_Gray_03.blp
 7474579;Item/ObjectComponents/weapon/axe_1h_amanicrafting_b_0100.skin
 7474584;Item/ObjectComponents/weapon/axe_1h_amanicrafting_b_01_lod01.skin
 7474589;Item/ObjectComponents/weapon/axe_1h_amanicrafting_b_01_lod02.skin
@@ -321377,6 +321387,7 @@
 7552532;Item/ObjectComponents/collections/chest_mail_raidshamannerubian_d_01_Hr_m_lod01.skin
 7552534;Item/ObjectComponents/collections/chest_mail_raidshamannerubian_d_01_Hr_m_lod02.skin
 7552535;Item/ObjectComponents/collections/chest_mail_raidshamannerubian_d_01_Hr_m_lod03.skin
+7553231;item/objectcomponents/shield/7FX_EnergyScroll_Gray_03.blp
 7553233;item/objectcomponents/shield/Shield_1H_Ulatek_D_0100.skin
 7553235;item/objectcomponents/shield/Shield_1H_Ulatek_D_01_lod01.skin
 7553237;item/objectcomponents/shield/Shield_1H_Ulatek_D_01_lod02.skin
@@ -321838,6 +321849,7 @@
 7571070;item/objectcomponents/weapon/Mace_1H_Ulatek_D_01_lod01.skin
 7571071;item/objectcomponents/weapon/Mace_1H_Ulatek_D_01_lod02.skin
 7571073;item/objectcomponents/weapon/Mace_1H_Ulatek_D_01_lod03.skin
+7576884;Item/ObjectComponents/cape/7FX_EnergyScroll_Gray_03.blp
 7576892;Item/ObjectComponents/cape/cape_special_ulatek_d_01_red00.skin
 7576899;Item/ObjectComponents/cape/cape_special_ulatek_d_01_red_lod01.skin
 7576902;Item/ObjectComponents/cape/cape_special_ulatek_d_01_red_lod02.skin
@@ -340631,6 +340643,7 @@
 8068970;Item/ObjectComponents/Cape/GenericGlow64.blp
 8068976;Item/ObjectComponents/Cape/Arcane_Wisps_Water.blp
 8068978;Item/ObjectComponents/Cape/Water_alpha.blp
+8068980;Item/ObjectComponents/Cape/7FX_EnergyScroll_Gray_Bright_02.blp
 8068982;Item/ObjectComponents/Cape/Cape_Special_HallowsEnd_D_0100.skin
 8068984;Item/ObjectComponents/Cape/Cape_Special_HallowsEnd_D_01_lod01.skin
 8068986;Item/ObjectComponents/Cape/Cape_Special_HallowsEnd_D_01_lod02.skin
@@ -345664,6 +345677,7 @@
 8476005;Item/ObjectComponents/head/helm_plate_raidwarriorworldsoul_d_01_Be_f_lod01.skin
 8476007;Item/ObjectComponents/head/helm_plate_raidwarriorworldsoul_d_01_Be_f_lod02.skin
 8476010;Item/ObjectComponents/head/helm_plate_raidwarriorworldsoul_d_01_Be_f_lod03.skin
+8476016;item/objectcomponents/collections/7FX_EnergyScroll_Gray_03.blp
 8476020;item/objectcomponents/collections/Plate_RaidWarriorWorldsoul_D_01_r00.skin
 8476022;item/objectcomponents/collections/Plate_RaidWarriorWorldsoul_D_01_r_lod01.skin
 8476024;item/objectcomponents/collections/Plate_RaidWarriorWorldsoul_D_01_r_lod02.skin

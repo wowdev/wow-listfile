@@ -26235,6 +26235,7 @@
 4618811;spells/FX_SippingWine_Aura_lod02.skin
 4618815;spells/FX_SippingWine_Aura_lod03.skin
 4619091;spells/10FX_UldamanLegacyofTyr_Bromach_Bloodlust_Cast.m2
+4619136;Spells/7FX_EnergyScroll_Gray_03.blp
 4619137;spells/10FX_UldamanLegacyofTyr_Bromach_Bloodlust_Cast00.skin
 4619138;spells/10FX_UldamanLegacyofTyr_Bromach_Bloodlust_Cast_lod01.skin
 4619140;spells/10FX_UldamanLegacyofTyr_Bromach_Bloodlust_Cast_lod02.skin
@@ -28111,6 +28112,7 @@
 5157159;spells/FX_StoneoftheHearth_Cast00.skin
 5157164;spells/FX_HealBarrier_Impact00.skin
 5157165;spells/FX_Hearthstone_Precast00.skin
+5157171;Spells/Ring_Distortion_01.blp
 5157174;spells/FX_StoneoftheHearth_Precast00.skin
 5157175;spells/FX_StoneoftheHearth_Precast_lod01.skin
 5157176;spells/FX_StoneoftheHearth_Precast_lod02.skin
@@ -29060,6 +29062,7 @@
 5361673;spells/FX_HelpfulWisp_Aura_lod01.skin
 5361674;spells/FX_HelpfulWisp_Aura_lod02.skin
 5361676;spells/FX_HelpfulWisp_Aura_lod03.skin
+5361680;Spells/7FX_LightRaysUp_A_90.blp
 5362036;Spells/alpha_edge_fade_test.blp
 5362088;Spells/11FX_Arathor_AreaTrigger0500.skin
 5362091;Spells/11FX_Arathor_AreaTrigger05_lod01.skin
@@ -30704,6 +30707,7 @@
 5735667;Spells/11FX_LootSparkles0100.skin
 5735966;spells/11FX_NerubarPalace_TheBloodboundHorror_Goresplatter_Precast.m2
 5735979;spells/FX_Regicide_Aura00.skin
+5737272;Spells/9FX_HeroAura_RibbonMask_14_Gradual_Blend.blp
 5737276;Spells/11FX_ArrowMissile0100.skin
 5737277;Spells/11FX_ArrowMissile01_lod01.skin
 5737278;Spells/11FX_ArrowMissile01_lod02.skin
@@ -31303,6 +31307,7 @@
 5873866;Spells/11FX_ElectricExplosion01_lod02.skin
 5873868;Spells/11FX_ElectricExplosion01_lod03.skin
 5874242;Spells/11FX_Unbound_Strategists_Pennant01.m2
+5874710;Spells/7FX_HeroAura_ShadowFlame52_Vertical_256.blp
 5874713;SPELLS/CFX_Priest_HolyPrecast_PrecastBase_lod01.skin
 5874714;SPELLS/CFX_Priest_HolyPrecast_PrecastBase_lod02.skin
 5874715;SPELLS/CFX_Priest_HolyPrecast_PrecastBase_lod03.skin
@@ -31746,6 +31751,7 @@
 6118342;Spells/12FX_TheVoidspire_ImperatorAverzian_ShadowsAdvance_Cast_lod01.skin
 6118343;Spells/12FX_TheVoidspire_ImperatorAverzian_ShadowsAdvance_Cast_lod02.skin
 6118344;Spells/12FX_TheVoidspire_ImperatorAverzian_ShadowsAdvance_Cast_lod03.skin
+6119762;Spells/7FX_EnergyScroll_Gray_Bright_02.blp
 6127286;Spells/T_VFX_Blood07.blp
 6127294;Spells/AshenvaleLeaf.blp
 6127296;Spells/leavesdruidbed.blp
@@ -32839,6 +32845,7 @@
 6735710;Spells/11FX_ArcaneRepulsor01_lod01.skin
 6735713;Spells/11FX_ArcaneRepulsor01_lod02.skin
 6735715;Spells/11FX_ArcaneRepulsor01_lod03.skin
+6735886;Spells/10FX_StarField_Tile_08.blp
 6735901;Spells/11FX_ScreenShatterTransition0100.skin
 6735902;Spells/11FX_ScreenShatterTransition01_lod01.skin
 6735903;Spells/11FX_ScreenShatterTransition01_lod02.skin
@@ -33247,6 +33254,7 @@
 6993215;Spells/11FX_WallVisualStalker6Beam_Aura01.m2
 6993287;Spells/11FX_Blue_AreaTrigger0100.skin
 6996666;Spells/FX_VoidScrying_Aura.m2
+6996936;spells/textures/10FX_StarField_FullScreen_Bright.blp
 6996939;Spells/FX_VoidScrying_Aura00.skin
 7009716;Spells/CFX_DemonHunter_VoidMetamorphosis_Aura.m2
 7009723;Spells/CFX_DemonHunter_VoidMetamorphosis_Aura00.skin
@@ -33483,6 +33491,7 @@
 7117334;Spells/11FX_VoidWall03.m2
 7117335;Spells/11FX_VoidCrack01.m2
 7117336;Spells/11FX_WrithingWave_Precast.m2
+7117621;Spells/10FX_StarField_FullScreen_Bright.blp
 7117622;Spells/11FX_Extinction_AreaTrigger00.skin
 7117623;Spells/11FX_Extinction_AreaTrigger_lod01.skin
 7117625;Spells/11FX_Extinction_AreaTrigger_lod02.skin
@@ -34086,6 +34095,7 @@
 7390352;Spells/FX_GroundCrack_AreaTrigger.m2
 7390353;Spells/FX_GroundCrack_AreaTrigger01.m2
 7390354;Spells/FX_GroundCrack_AreaTrigger02.m2
+7393472;Spells/8FX_EnergyScroll_Nature_Alpha_Blue02.blp
 7393475;spells/10FX_Lightning_Circle_512.blp
 7393478;Spells/11FX_HorseDragonMount_Footprint_Blue00.skin
 7406286;Spells/FX_GroundCrack_AreaTrigger0200.skin
