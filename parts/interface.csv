@@ -160529,6 +160529,8 @@
 6735024;Interface/AddOns/Blizzard_HouseList/Blizzard_HouseList.toc
 6735025;Interface/AddOns/Blizzard_HouseList/Blizzard_HouseList.lua
 6735026;Interface/AddOns/Blizzard_HouseList/Blizzard_HouseList.xml
+6735032;Interface/Addons/Blizzard_UnitFrame/TBC/TargetFrame.lua
+6735033;Interface/Addons/Blizzard_UnitFrame/TBC/TargetFrame.xml
 6735718;Interface/ICONS/INV_112_Rogue_BetweenTheEyes.blp
 6735908;Interface/ICONS/INV_Belt_Leather_RaidDemonHunterEthereal_D_01.blp
 6735911;Interface/ICONS/INV_Boot_Leather_RaidDemonHunterEthereal_D_01.blp
@@ -178326,6 +178328,7 @@
 8597081;Interface/ICONS/INV_DruidTravelSkyBorneSD_C60_Gray.blp
 8597082;Interface/ICONS/INV_DruidTravelSkyBorneSD_C60_Green.blp
 8597083;Interface/ICONS/INV_DruidTravelSkyBorneSD_C60_White.blp
+8601061;Interface/Icons/INV_Sandbox_RamFire.blp
 8601080;Interface/ICONS/INV_MurlocChenBrewmaster_C60.blp
 8613697;Interface/AddOns/Blizzard_GamepadInfoHUD/Blizzard_GamepadInfoHUD.toc
 8613698;Interface/AddOns/Blizzard_GamepadInfoHUD/InfoHUD.xml
