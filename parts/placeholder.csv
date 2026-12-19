@@ -8298,7 +8298,6 @@
 3165381;world/expansion08/doodads/vampire/9vm_vampire_altar_renathal01_3165381.blp
 3165389;world/expansion07/doodads/fx/8fx_ilgynothreborn_touchcorrputor_state_3165389.blp
 3165409;World/WMO/Expansion08/Maldraxxus/9MAL_Maldraxxus_PillarLarge01_3165409.blp
-3165412;world/expansion07/doodads/fx/8fx_ilgynothreborn_touchcorrputor_state_3165412.blp
 3165443;sound/creature/captain_garrick/mon_captain_garrick_greetings_01_146070.ogg
 3165444;sound/creature/captain_garrick/mon_captain_garrick_greetings_02_146070.ogg
 3165445;sound/creature/captain_garrick/mon_captain_garrick_greetings_03_146070.ogg
@@ -106684,7 +106683,7 @@
 5656373;spells/textures/textureblendset_1383_5656373.blp
 5656374;spells/textures/textureblendset_1383_5656374.blp
 5656493;models/unktextures/7fx_shockwave_holy_01_5656493.blp
-5656494;models/unktextures/8des_sethraliss_fire01_5656494.blp
+5656494;models/unktextures/Fire_Sparse_Pieces_5656494.blp
 5656495;models/unktextures/Dirt_Scroll_Wispy_firecloudtest_5656495.blp
 5656496;models/unktextures/draenei_wire_spark_5656496.blp
 5656497;models/unktextures/Ember_Offset_5656497.blp
