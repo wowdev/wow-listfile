@@ -22682,6 +22682,9 @@
 2835924;spells/8fx_pvp_ctf_haste_pickup.m2
 2835925;spells/8fx_pvp_ctf_defense_statechest.m2
 2835926;spells/8fx_pvp_ctf_defense_pickup.m2
+2838948;spells/8fx_deepsea_bioelectricpulse_precast.m2
+2838950;spells/8fx_deepsea_bioelectricpulse_precast00.skin
+2838951;spells/Ribbon_Magic_02_Sand_Trail3.blp
 2842178;Spells/Fire_FlameLicks_DissolveFBs_Blend.blp
 2842179;spells/ember_chunky_blankmorerotation_A.blp
 2842573;spells/8xp_azeritechest_map01b.blp
@@ -31920,7 +31923,6 @@
 6217140;spells/11FX_UndermineRaid_TheOneArmedBandit_BurningBlast_Precast00.skin
 6217142;spells/11FX_UndermineRaid_Sprocketmonger_NegaPolarization_Aura00.skin
 6217398;spells/FX_ZeppelinTargetingTrigger_AreaTrigger00.skin
-6217457;Spells/11FX_Projector01.m2
 6217458;Spells/11FX_ProjectorEffect01.m2
 6217459;Spells/11FX_HologramEffect01.m2
 6217473;Spells/11FX_ProjectorEffect0100.skin
@@ -31928,10 +31930,6 @@
 6217475;Spells/11FX_ProjectorEffect01_lod02.skin
 6217476;Spells/11FX_ProjectorEffect01_lod03.skin
 6217480;Spells/11FX_HologramEffect0100.skin
-6217482;Spells/11FX_Projector0100.skin
-6217483;Spells/11FX_Projector01_lod01.skin
-6217484;Spells/11FX_Projector01_lod02.skin
-6217485;Spells/11FX_Projector01_lod03.skin
 6218319;spells/11FX_UndermineRaid_RikReverb_Haywire_Aura_lod01.skin
 6218322;spells/11FX_UndermineRaid_RikReverb_Haywire_Aura_lod02.skin
 6218325;spells/11FX_UndermineRaid_RikReverb_Haywire_Aura_lod03.skin
