@@ -23257,6 +23257,7 @@
 3015757;Spells/Doodads/8fx_generic_fire_red_braziersmall.m2
 3015758;Spells/Doodads/8fx_generic_fire_red_torchlarge.m2
 3015759;Spells/Doodads/8fx_generic_fire_red_torchsmall.m2
+3015767;Spells/Doodads/7FX_AlphaMask_GlowBright.blp
 3015768;Spells/Doodads/dirt_scroll_wispy_red.blp
 3015769;Spells/Doodads/8fx_generic_fire_basic_bonfirehuge00.skin
 3015770;Spells/Doodads/8fx_generic_fire_basic_torchlarge00.skin
@@ -23370,16 +23371,21 @@
 3045308;Spells/Doodads/8fx_visions_void_door01.m2
 3045309;Spells/Doodads/8fx_visions_void_door02.m2
 3045623;Spells/Doodads/clouds01_discpriest_blue256_alphalift2.blp
+3045627;Spells/Doodads/FB_ShadowEatAway_Void1_BA.blp
+3045629;Spells/Doodads/Clouds01_DiscPriest_BluePurple_AlphaLift.blp
+3045634;Spells/Doodads/8fx_cloud_gradient.blp
 3045638;Spells/Doodads/8fx_visions_void_door0100.skin
 3045640;Spells/Doodads/8fx_visions_void_door0200.skin
 3045647;Spells/Doodads/gloweffect2.blp
 3045653;Spells/Doodads/8FX_Fire_Toon_BW.blp
 3045657;Spells/Doodads/7fx_smoketile_contrast_a.blp
 3045661;Spells/Doodads/8FX_MaskNoise_Sparse.blp
+3045663;Spells/Doodads/7FX_Crystal_Geometric_Sharp.blp
 3045665;Spells/Doodads/8FX_Generic_Stars.blp
 3045667;Spells/Doodads/8fx_alphamask_fresnel.blp
 3045669;Spells/Doodads/7fx_smoketile_bright_a3_horizontal.blp
 3045671;Spells/Doodads/8FX_Dirt_Bits.blp
+3045673;Spells/Doodads/8fx_precast_smoke.blp
 3045675;Spells/Doodads/7fx_energyscroll_desat.blp
 3045677;Spells/Doodads/8fx_visions_titan_cleansinglight00.skin
 3045679;Spells/Doodads/8fx_visions_titan_cleansinglight01.skin
@@ -23432,6 +23438,7 @@
 3052327;SPELLS/8fx_rl_annihilation_state_void00.skin
 3053879;spells/8fx_visions_oldgod_marker03.m2
 3054135;spells/8fx_visions_oldgod_marker0300.skin
+3054142;Spells/Doodads/white_64.blp
 3054284;Spells/Doodads/8fx_lavafall_large01.blp
 3054286;Spells/Doodads/Smoke_Loose_01.blp
 3054293;Spells/Doodads/8fx_lavafall_pool_small01.blp
@@ -23766,6 +23773,7 @@
 3165051;Spells/Doodads/ArmorReflect4.blp
 3165052;Spells/Doodads/8fx_azshara_pressuresurge_impact.blp
 3165054;Spells/Doodads/Gray_64.blp
+3165056;Spells/Doodads/ring_distortion.blp
 3165063;Spells/Doodads/Smoke_Soft_01.blp
 3165068;Spells/Doodads/9fx_valkyr_bell_large00.skin
 3165116;SPELLS/8fx_ilgynothreborn_eyenzoth_beamcast.blp
@@ -23816,6 +23824,7 @@
 3184450;Spells/8fx_nzothraid_wormboss_spineeruption_short_precast00.skin
 3184514;Spells/Doodads/9fx_generic_sparkle_motes.m2
 3184527;Spells/Doodads/8fx_nyalotha_lavatracks.m2
+3185155;Spells/Doodads/8FX_Glow_Dot_Irregular_Round.blp
 3185156;Spells/Doodads/Gray8x8.blp
 3185157;Spells/Doodads/9fx_generic_sparkle_motes00.skin
 3185295;Spells/Doodads/8fx_nyalotha_lavatracks00.skin
@@ -23830,6 +23839,8 @@
 3187766;spells/cfx_kyrian_shaman_stateworld00.skin
 3188653;spells/cfx_kyrian_demonhunter_casthand.m2
 3188948;spells/cfx_kyrian_demonhunter_casthand00.skin
+3191781;Spells/Doodads/7fx_alphamask_glow_red512.blp
+3191783;Spells/Doodads/7FX_Desat_Ghostly_Fire_Wrap_A_Blurred.blp
 3191983;spells/8fx_ctr_azeritechamberfx_01.m2
 3191984;Spells/8fx_ctr_azeritechamberfx_02.m2
 3191985;spells/8fx_ctr_azeritechamberfx_03.m2
@@ -23927,6 +23938,7 @@
 3221731;SPELLS/8fx_nzothmental_shatteredpsyche_impact00.skin
 3221813;spells/8fx_nzothmental_synapticshock_debuff.m2
 3221815;spells/8fx_nzothmental_synapticshock_debuff00.skin
+3221829;Spells/Doodads/8FX_Painted_CloudScroll.blp
 3221831;Spells/Doodads/glass_shard_a_desat_2.blp
 3221835;Spells/Doodads/7FX_AlphaMask_Glow_Red.blp
 3225613;SPELLS/8fx_nzothmental_reflectedself_cast.m2
@@ -23993,10 +24005,12 @@
 3260375;SPELLS/9fx_animacables_maldraxxus_particles00.skin
 3260378;Spells/9fx_animacables_ardenweald_particles.m2
 3260380;Spells/9fx_animacables_ardenweald_particles00.skin
+3260394;SPELLS/slime03_s2_blood_noa.blp
 3260397;spells/8fx_nzothraid_wormboss_wormskirt00.skin
 3260421;SPELLS/8fx_visions_sanity_rimonly.m2
 3260423;SPELLS/8fx_visions_sanity_rimonly00.skin
 3260465;Spells/_Spirit1.blp
+3260769;Spells/Doodads/7FX_Wavey_Mask.blp
 3269147;Spells/8fx_mechagon_oilfall_01_lod01.skin
 3269148;Spells/8fx_mechagon_oilfall_01_lod02.skin
 3269149;Spells/8fx_mechagon_oilfall_01_lod03.skin
@@ -24098,6 +24112,7 @@
 3389524;spells/9fx_generic_devourer_portal00.skin
 3389525;Spells/Doodads/water_caustic_blendadd3.blp
 3389527;Spells/Doodads/8fx_water_scroll_alphadissolve.blp
+3389529;Spells/Doodads/smoke_loose_02_256_blend_contrast.blp
 3389539;Spells/Doodads/9fx_ship_wake00.skin
 3390953;spells/cfx_venthyr_mage_impactchest_low.m2
 3390954;spells/cfx_venthyr_mage_impactchest_high.m2
@@ -24124,6 +24139,7 @@
 3447685;Spells/Doodads/wispymagic_necroblur_a.blp
 3447686;Spells/Doodads/8FX_FlipBook_NecroAsh.blp
 3447698;Spells/Doodads/7fx_heroaura_shadowflame52_vertical.blp
+3447728;Spells/Doodads/7fx_arcane_wisps_blank.blp
 3447741;SPELLS/8fx_generic_necromancy_marker00.skin
 3448510;spells/cfx_venthyr_shaman_precasthands00.skin
 3448513;spells/cfx_venthyr_shaman_impactchest_heal00.skin
@@ -24182,6 +24198,7 @@
 3479839;Spells/Doodads/9fx_generic_soul_brazier_doodad00.skin
 3481844;Spells/Doodads/8fx_wavey_maskfade_horizontal.blp
 3481856;Spells/Doodads/bubble_noise_distortion.blp
+3481859;SPELLS/DOODADS/glow_256_stars_twirl_02.blp
 3481865;Spells/Doodads/9fx_generic_soul_portal_doodad00.skin
 3482517;Spells/9fx_enchant_kyrian_generic.m2
 3482518;Spells/9fx_enchant_kyrian_regular_up.m2
@@ -24329,6 +24346,7 @@
 3511286;spells/cfx_nightfae_deathknight_stateworld00.skin
 3511288;spells/cfx_nightfae_deathknight_stateworld01.skin
 3511289;spells/cfx_nightfae_deathknight_casthand00.skin
+3511901;Spells/Doodads/7FX_AlphaMask_Glow_YellowOrange.blp
 3515058;spells/cfx_necrolord_rogue_casthand.m2
 3515059;spells/cfx_necrolord_rogue_missile01.m2
 3515060;spells/cfx_necrolord_rogue_impacthigh.m2
@@ -24375,6 +24393,9 @@
 3525454;spells/cfx_nightfae_mage_channelhand00.skin
 3525481;spells/cfx_nightfae_mage_novahigh00.skin
 3525788;SPELLS/9FX_AmimaArd_FlareOut_BlurA.blp
+3525973;Spells/Doodads/ArmorReflect_Hard_Orange.blp
+3525977;Spells/Doodads/oldglass.blp
+3525981;Spells/Doodads/7FX_AlphaMask_Glow_RedArgus.blp
 3525993;Spells/Doodads/9du_vampire_raid_animachambercontainer0200.skin
 3526014;spells/8fx_generic_shadow_verticalimpact00.skin
 3526019;spells/8fx_generic_shadow_breath00.skin
@@ -24462,8 +24483,16 @@
 3565384;Spells/Doodads/7fx_alphamask_glow_fel.blp
 3565388;Spells/Doodads/black64.blp
 3565389;Spells/Doodads/fire_projectionarc_holypriest_circle4.blp
+3565391;Spells/Doodads/energy1b_witchspiritcontrasthori_noalphav2.blp
+3565395;Spells/Doodads/7fx_lightning_scroll_deathmagicspirit_black.blp
 3565400;Spells/Doodads/flowerstar_blendadd.blp
+3565403;Spells/Doodads/7fx_lightning_scroll_deathmagicspirit_v2.blp
+3565406;Spells/Doodads/8fx_radial_cloud_cuts.blp
+3565409;Spells/Doodads/7FX_Wavey_Mask_B.blp
+3565413;Spells/Doodads/energy1b_witchspiritcontrasthori_noalpha_stripe.blp
 3565417;Spells/Doodads/flare1_tc_witchmagicspirit.blp
+3565421;Spells/Doodads/testttttme.blp
+3565425;Spells/Doodads/7fx_alphamask_glow_blue2.blp
 3565428;Spells/Doodads/8fx_drustvar_witch_portal_nonbillboarded_doodad00.skin
 3566445;spells/cfx_nightfae_warlock_precastbase.m2
 3566446;spells/cfx_nightfae_warlock_precasthands.m2
@@ -24722,10 +24751,14 @@
 3613783;SPELLS/DOODADS/9fx_stormwind_portal.m2
 3613784;SPELLS/DOODADS/9fx_orgrimmar_portal.m2
 3613785;SPELLS/DOODADS/9fx_oribos_portal.m2
+3614167;SPELLS/DOODADS/caustic_medfreq.blp
+3614171;SPELLS/DOODADS/8fx_energygeo_gray_a.blp
 3614175;SPELLS/DOODADS/8FX_EnergyGeo_A.blp
 3614179;SPELLS/DOODADS/8fx_dirty_ring.blp
 3614183;SPELLS/DOODADS/8fx_arcane_wisps_cyan.blp
+3614187;SPELLS/DOODADS/Flares_Varied_CyanHues_BA.blp
 3614195;SPELLS/DOODADS/8fx_arcane_wisps_cyan_bar.blp
+3614199;SPELLS/DOODADS/7fx_arcane_starfield_noa_grey2.blp
 3614203;SPELLS/DOODADS/9fx_stormwind_portal00.skin
 3614238;SPELLS/DOODADS/9fx_orgrimmar_portal00.skin
 3614241;SPELLS/DOODADS/9fx_oribos_portal00.skin
@@ -25070,10 +25103,13 @@
 3671908;Spells/8fx_rl_personalresponsibility_arrow_gold.m2
 3671911;Spells/8fx_rl_personalresponsibility_targeted_gold00.skin
 3671913;Spells/8fx_rl_personalresponsibility_arrow_gold00.skin
+3671923;Spells/Doodads/7FX_AlphaMask_Glow_Blue3.blp
+3671924;Spells/Doodads/7FX_AlphaMask_Glow_Blue.blp
 3671925;Spells/Doodads/lightning_large_02.blp
 3671926;Spells/Doodads/8fx_lightningbolt_mask.blp
 3671928;Spells/Doodads/Smoke_Streaks_BlendAdd.blp
 3671929;Spells/Doodads/7fx_lightning_scroll_trail2_v3.blp
+3671930;Spells/Doodads/wispymagic_vert_azeritemist_blue_128_greyrotate.blp
 3671931;Spells/Doodads/9fx_runecarver_lightning_impactvertical00.skin
 3671932;Spells/Doodads/9fx_runecarver_lightning_impactvertical_lod01.skin
 3671933;Spells/Doodads/9fx_runecarver_lightning_impactvertical_lod02.skin
@@ -25671,6 +25707,7 @@
 3859443;SPELLS/7FX_Flash_Shard_Flat_Pink.blp
 3864443;Spells/Doodads/8FX_Painted_CloudScroll_02.blp
 3864533;Spells/Doodads/8FX_Painted_CloudScroll_03_512.blp
+3864801;Spells/Doodads/7FX_AlphaMask_Glow_01.blp
 3870744;spells/9fx_generic_anima_maw_beam.m2
 3870749;SPELLS/9fx_generic_anima_maw_buff_overhead.m2
 3870750;SPELLS/9fx_generic_anima_maw_channel.m2
@@ -25915,9 +25952,11 @@
 3920792;Spells/Doodads/10CAN_Volcanic_lavapool02.m2
 3921706;Spells/Doodads/10FX_WaterFall_StaticAlpha_02.blp
 3921708;Spells/Doodads/10FX_Lava_Scroll_09.blp
+3921718;Spells/Doodads/Smoke_Loose_02_256_Blend.blp
 3921721;Spells/Doodads/7FX_AlphaMask_GlowBrightDonut_02.blp
 3921724;Spells/Doodads/10FX_Goo_Sphere_01.blp
 3921727;Spells/Doodads/10FX_Lava_Scroll_06.blp
+3921730;Spells/Doodads/7FX_Chunky_Soft_A_01.blp
 3921736;Spells/Doodads/10FX_Lava_Scroll_08.blp
 3921742;Spells/Doodads/10CAN_Volcanic_lavapool0200.skin
 3921744;Spells/Doodads/10CAN_Volcanic_lavapool02_lod01.skin
@@ -26819,8 +26858,10 @@
 4079146;SPELLS/9fx_raid2_sylvanas_channelbase_lod02.skin
 4079147;SPELLS/9fx_raid2_sylvanas_channelbase_lod03.skin
 4079148;Spells/Doodads/9fx_torghast_brokercube.m2
+4079149;Spells/Doodads/9FX_AmimaArd_FlareOut_BlurA.blp
 4079152;Spells/Doodads/9FX_EnergyFill_A.blp
 4079153;Spells/Doodads/7FX_Flash_Shard.blp
+4079154;Spells/Doodads/white32.blp
 4079157;Spells/Doodads/flare_grey.blp
 4079158;Spells/Doodads/8fx_mask_glowgeneric_a_128_dissipate.blp
 4079165;Spells/Doodads/9fx_torghast_brokercube00.skin
@@ -27473,6 +27514,7 @@
 4281030;Spells/8fx_bubbles_pop_nomip_01.blp
 4281046;Spells/10FX_Generic_Water_Tide_01_SoftHL.blp
 4282534;spells/FX_PickHooves_Aura.m2
+4284702;Spells/Doodads/wispymagic_vert_azeritemist_bluerotate_128.blp
 4287160;SPELLS/9fx_raid3_jailer_pillar_conduit01.m2
 4287161;Spells/9fx_raid3_jailer_pillar_conduit02.m2
 4287264;SPELLS/9fx_raid3_jailer_pillar_conduit0100.skin
@@ -28525,6 +28567,8 @@
 4493308;Spells/Doodads/Snowflake_Flipping_01.blp
 4493309;Spells/Doodads/wispymagic_vert_azeritemist_blue_128_greyrotate_solid.blp
 4493314;Spells/Doodads/10FX_AuraBarrier01.blp
+4493317;Spells/Doodads/10FX_Blue_Fresnel_Scarf.blp
+4493321;Spells/Doodads/AlphaMask_CornerGradient.blp
 4493336;spells/FX_AuraBarrier_Aura00.skin
 4493337;spells/FX_AuraBarrier_Aura_lod01.skin
 4493338;spells/FX_AuraBarrier_Aura_lod02.skin
@@ -28533,6 +28577,7 @@
 4493344;spells/FX_AzureRegeneration_Aura_lod01.skin
 4493345;spells/FX_AzureRegeneration_Aura_lod02.skin
 4493346;spells/FX_AzureRegeneration_Aura_lod03.skin
+4493361;Spells/Doodads/Gray8x8_Lighter.blp
 4493365;spells/10FX_AzureVault_Azureblade_OverwhelmingEnergy_Aura00.skin
 4493368;spells/10FX_AzureVault_Azureblade_OverwhelmingEnergy_Aura_lod01.skin
 4493371;spells/10FX_AzureVault_Azureblade_OverwhelmingEnergy_Aura_lod02.skin
@@ -28600,6 +28645,8 @@
 4496135;spells/FX_Eating_Cast_lod02.skin
 4496138;spells/FX_Eating_Cast_lod03.skin
 4496188;Spells/Doodads/FX_RagingStorm_Aura.m2
+4496270;Spells/Doodads/7fx_lightning_scroll_crystal_v3.blp
+4496274;Spells/Doodads/8fx_lightning_bolt.blp
 4496282;Spells/Doodads/FX_RagingStorm_Aura00.skin
 4496286;Spells/Doodads/FX_RagingStorm_Aura_lod01.skin
 4496290;Spells/Doodads/FX_RagingStorm_Aura_lod02.skin
@@ -29149,6 +29196,7 @@
 4530966;spells/8fx_generic_water_tornado_state_lod03.skin
 4531158;spells/FX_WarpReinforcements_Precast.m2
 4531167;Spells/Doodads/8FX_General_windtile_i.blp
+4531169;Spells/Doodads/8FX_General_windtile_e.blp
 4531171;Spells/Doodads/10HGL_Highlands_ArcaneCrystals02.blp
 4531184;spells/FX_WarpReinforcements_Precast00.skin
 4531185;spells/FX_WarpReinforcements_Precast_lod01.skin
@@ -29282,8 +29330,12 @@
 4547591;spells/CFX_Evoker_Firestorm_Cast01.m2
 4547608;spells/CFX_Evoker_Firestorm_Cast0100.skin
 4547609;spells/CFX_Evoker_Hover_Aura00.skin
+4547773;Spells/Doodads/8FX_BloodBlur_YellowA.blp
+4547774;Spells/Doodads/8FX_General_windtileblur_a.blp
 4547775;Spells/Doodads/7FX_Smoke_WispyMask_Yellow.blp
 4547776;Spells/Doodads/9FX_Sand.blp
+4547778;Spells/Doodads/Smoke_Generic_PaintyMask02_Blend.blp
+4547779;Spells/Doodads/9FX_SandScroll_A.blp
 4547785;SPELLS/DOODADS/9FX_WaveScrollBroken_Gold_512.blp
 4547793;SPELLS/DOODADS/10FX_BronzeDungeon_Iridikron_TimelineTranscendence_Aura00.skin
 4547795;SPELLS/DOODADS/10FX_BronzeDungeon_Iridikron_TimelineTranscendence_Aura_lod01.skin
@@ -29359,6 +29411,8 @@
 4551451;spells/FX_Chronostabilization_Precast.m2
 4551529;Spells/Doodads/10FX_Nokhud_TheRagingTempest_ElectricalStorm.m2
 4551530;Spells/Doodads/FX_StaticCling.m2
+4551787;Spells/Doodads/7FX_Alphamask_Glow_02.blp
+4551789;Spells/Doodads/7FX_AlphaMask_GlowBright_Blend.blp
 4551791;Spells/Doodads/10FX_Nokhud_TheRagingTempest_ElectricalStorm00.skin
 4551793;Spells/Doodads/10FX_Nokhud_TheRagingTempest_ElectricalStorm_lod01.skin
 4551795;Spells/Doodads/10FX_Nokhud_TheRagingTempest_ElectricalStorm_lod02.skin
@@ -29508,12 +29562,15 @@
 4572186;spells/FX_ElementalSubmission_Aura_lod01.skin
 4572187;spells/FX_ElementalSubmission_Aura_lod02.skin
 4572188;spells/FX_ElementalSubmission_Aura_lod03.skin
+4572192;Spells/Doodads/10FX_GreenMote.blp
+4572195;Spells/Doodads/7FX_EnergyScroll_Desat4.blp
 4572199;Spells/Doodads/10FX_Fresnel_Gray.blp
 4572219;Spells/Doodads/FX_Barrier00.skin
 4572220;Spells/Doodads/FX_Barrier_lod01.skin
 4572224;Spells/Doodads/FX_Barrier_lod02.skin
 4572225;Spells/Doodads/FX_Barrier_lod03.skin
 4572228;SPELLS/10FX_Blue_Fresnel_Scarf.blp
+4572229;Spells/10FX_Fresnel_Gray.blp
 4572232;SPELLS/8FX_General_WindTile_C.blp
 4572235;spells/FX_GreenFireflight_Cast00.skin
 4572236;spells/FX_GreenFireflight_Cast_lod01.skin
@@ -29740,6 +29797,8 @@
 4622619;spells/10FX_Nokhud_TheRagingTempest_LightningStrike_Cast_lod01.skin
 4622620;spells/10FX_Nokhud_TheRagingTempest_LightningStrike_Cast_lod02.skin
 4622621;spells/10FX_Nokhud_TheRagingTempest_LightningStrike_Cast_lod03.skin
+4623240;Spells/Doodads/9FX_AlphaMask_SandParticle.blp
+4623241;Spells/Doodads/7FX_StreaksTiling_A.blp
 4623246;Spells/Doodads/7FX_EnergyBeam_Desat_256.blp
 4623250;Spells/Doodads/10dg_timeportal0100.skin
 4623251;Spells/Doodads/10dg_timeportal01_lod01.skin
@@ -30315,6 +30374,7 @@
 4691332;spells/FX_TerrifyingHowls_Precast00.skin
 4691335;spells/10FX_Aberrus_Amalgamation_CoalescingVoid_Precast.m2
 4693243;spells/10FX_Generic_Dragon_Bronze_Precast_Clickable.m2
+4693256;Spells/Doodads/9FX_WaveScroll_A.blp
 4693261;spells/10FX_Generic_Dragon_Bronze_Precast_Clickable00.skin
 4693262;spells/10FX_Generic_Dragon_Bronze_Precast_Clickable_lod01.skin
 4693263;spells/10FX_Generic_Dragon_Bronze_Precast_Clickable_lod02.skin
@@ -30734,6 +30794,7 @@
 4824712;spells/FX_Impaled_Aura_lod02.skin
 4824713;spells/FX_Impaled_Aura_lod03.skin
 4826585;spells/10FX_Aberrus_Zaqali_BarrierBackfire_Cast.m2
+4826837;Spells/Doodads/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 4826838;spells/10FX_Aberrus_Zaqali_BarrierBackfire_Cast00.skin
 4828106;spells/CFX_Mage_MaxABuffTestSpellnohold_Aura.m2
 4850650;spells/CFX_Mage_MaxABuffTestSpellnohold_Aura00.skin
@@ -31178,6 +31239,7 @@
 5054974;spells/FX_BlackHoleSun_Aura03.m2
 5054975;Spells/Doodads/10XP_BlackholeSun01.m2
 5054976;Spells/Doodads/FX_BlackHoleSun_Aura04.m2
+5055039;Spells/Doodads/10FX_Void_Stars.blp
 5055044;Spells/Doodads/FX_BlackHoleSun_Aura0100.skin
 5055045;Spells/Doodads/FX_BlackHoleSun_Aura01_lod01.skin
 5055046;Spells/Doodads/FX_BlackHoleSun_Aura01_lod02.skin
@@ -31198,6 +31260,8 @@
 5055256;spells/FX_BlackHoleSun_Aura03_lod01.skin
 5055257;spells/FX_BlackHoleSun_Aura03_lod02.skin
 5055258;spells/FX_BlackHoleSun_Aura03_lod03.skin
+5055259;Spells/Doodads/10FX_Shards_03.blp
+5055260;Spells/Doodads/10FX_StarField_Tile_04.blp
 5055276;Spells/Doodads/FX_BlackHoleSun_Aura00.skin
 5055277;Spells/Doodads/FX_BlackHoleSun_Aura_lod01.skin
 5055278;Spells/Doodads/FX_BlackHoleSun_Aura_lod02.skin
@@ -31336,6 +31400,7 @@
 5097511;spells/FX_FireShield_Aura_lod01.skin
 5097512;spells/FX_FireShield_Aura_lod02.skin
 5097513;spells/FX_FireShield_Aura_lod03.skin
+5097514;Spells/Doodads/8fx_fire_toon_a.blp
 5097515;Spells/Doodads/FX_FlameNourish00.skin
 5097516;Spells/Doodads/FX_FlameNourish_lod01.skin
 5097517;Spells/Doodads/FX_FlameNourish_lod02.skin
@@ -33429,6 +33494,10 @@
 5501519;spells/CFX_Warlock_CurseofRot_Aura00.skin
 5501521;spells/CFX_Warlock_CurseofRot_Precast0200.skin
 5501523;spells/CFX_Warlock_CurseofRot_Precast0100.skin
+5501524;Spells/Doodads/7FX_EnergyScroll_PinkPurple.blp
+5501525;Spells/Doodads/FB_ShadowEatAway_Warlock_Small_BA.blp
+5501526;Spells/Doodads/WispyMagic_Vert_Shadow_A_Gray.blp
+5501527;Spells/Doodads/wispymagic_hori_warlockshadow_purple_128.blp
 5501531;Spells/Doodads/11AT_Arathor_BrazierPurple0100.skin
 5501532;Spells/Doodads/11AT_Arathor_BrazierPurple01_lod01.skin
 5501533;Spells/Doodads/11AT_Arathor_BrazierPurple01_lod02.skin
@@ -33581,7 +33650,11 @@
 5535931;Spells/11FX_SmokeJet01.m2
 5535932;Spells/11FX_Cloud01.m2
 5535951;Spells/Doodads/FX_MassTeleportation_Impact.m2
+5535954;Spells/Doodads/Flares_Varied_ArcaneVariety_BA.blp
+5535955;Spells/Doodads/8FX_Painted_CloudScroll_03_Solid.blp
+5535958;Spells/Doodads/8FX_General_WindTile_B_Arcane.blp
 5535961;Spells/Doodads/magemount_arcane.blp
+5535962;Spells/Doodads/8fx_lightrays_doublesided_a.blp
 5535966;Spells/Doodads/FX_MassTeleportation_Impact00.skin
 5535967;Spells/Doodads/FX_MassTeleportation_Impact_lod01.skin
 5535968;Spells/Doodads/FX_MassTeleportation_Impact_lod02.skin
@@ -34239,6 +34312,11 @@
 5727956;spells/11FX_TheDawnbreaker_Rashanan_ExpelWebs_Precast_lod02.skin
 5727959;spells/11FX_TheDawnbreaker_Rashanan_ExpelWebs_Precast_lod03.skin
 5730541;SPELLS/DOODADS/11FX_Holy_Fire02.m2
+5730556;Spells/Doodads/ember_chunky_blank_a.blp
+5730558;Spells/Doodads/7FX_HeroAura_Shadowflame_NoEdge.blp
+5730561;Spells/Doodads/10FX_FlameMask_b.blp
+5730563;Spells/Doodads/11FX_AlphaMask_Holyfire_Flare_02.blp
+5730564;Spells/Doodads/11FX_AlphaMask_Holyfire_Flare_01.blp
 5730565;SPELLS/DOODADS/11FX_Holy_Fire0200.skin
 5730566;SPELLS/DOODADS/11FX_Holy_Fire02_lod01.skin
 5730567;SPELLS/DOODADS/11FX_Holy_Fire02_lod02.skin
@@ -34254,6 +34332,7 @@
 5732989;Spells/11FX_AcidSplash01.m2
 5735481;SPELLS/DOODADS/11FX_Holy_Fire01.m2
 5735505;spells/FX_Regicide_Aura.m2
+5735507;Spells/Doodads/7FX_Wavey_Mask_03_Vert.blp
 5735508;SPELLS/DOODADS/11FX_Holy_Fire0100.skin
 5735509;Spells/11FX_SpiderCrawler01.m2
 5735510;Spells/11FX_LootSparkles01.m2
@@ -35032,6 +35111,7 @@
 5918554;Spells/11FX_DirtDust0500.skin
 5918580;Spells/11FX_DirtDust0400.skin
 5919467;Spells/11FX_DirtDust0100.skin
+5919472;Spells/Doodads/Smoke_Loose_02_256_Blend_Blur.blp
 5925303;spells/FX_ArcaneBombardment_Cast.m2
 5925304;spells/FX_PhantomStrikes_Impact.m2
 5925305;Spells/1FX_ManaforgeOmega_ForgeweaverAraz_ArcaneSiphon_Missile.m2
@@ -35296,6 +35376,7 @@
 6104970;Spells/11FX_Karesh_GroundDecal0200.skin
 6104978;Spells/11FX_Karesh_GroundDecal0100.skin
 6105003;Spells/11FX_Karesh_GroundDecal0300.skin
+6105009;Spells/Doodads/8fx_alphamask_steam_circle.blp
 6105014;Spells/Doodads/11FX_BlackDust0200.skin
 6105016;Spells/Doodads/11FX_BlackDust02_lod01.skin
 6105018;Spells/Doodads/11FX_BlackDust02_lod02.skin
@@ -35332,6 +35413,8 @@
 6118343;Spells/12FX_TheVoidspire_ImperatorAverzian_ShadowsAdvance_Cast_lod02.skin
 6118344;Spells/12FX_TheVoidspire_ImperatorAverzian_ShadowsAdvance_Cast_lod03.skin
 6119713;Spells/Doodads/11ET_Ethereal_Pylon03.m2
+6119732;Spells/Doodads/FairyDust2OffsetTwinkle_2x2_BlendAdd.blp
+6119752;Spells/Doodads/7FX_Alphamask_Glow_03.blp
 6119762;Spells/Doodads/7FX_EnergyScroll_Gray_Bright_02.blp
 6119770;Spells/Doodads/11ET_Ethereal_Pylon0300.skin
 6119771;Spells/Doodads/11ET_Ethereal_Pylon03_lod01.skin
@@ -35786,7 +35869,9 @@
 6351972;spells/11FX_UndermineRaid_StixBunkjunker_TheRecycler_Missile_lod01.skin
 6351973;spells/11FX_UndermineRaid_StixBunkjunker_TheRecycler_Missile_lod02.skin
 6351974;spells/11FX_UndermineRaid_StixBunkjunker_TheRecycler_Missile_lod03.skin
+6355581;Spells/Doodads/7fx_fire_puff_white_v2.blp
 6355582;Spells/Doodads/7FX_EnergyRing_TileOrangeRed_256.blp
+6355586;Spells/Doodads/7FX_EnergyScroll_Holy.blp
 6355594;Spells/Doodads/11FX_FlameBarrier0100.skin
 6355595;Spells/Doodads/11FX_FlameBarrier01_lod01.skin
 6355598;Spells/Doodads/11FX_FlameBarrier01_lod02.skin
@@ -35826,6 +35911,7 @@
 6367112;SPELLS/SpottingEagle_lod02.skin
 6367113;SPELLS/SpottingEagle_lod03.skin
 6367619;spells/11FX_Bubble_Lighter_Dissolve.blp
+6367623;spells/Metal_Reflect.blp
 6367634;spells/FX_ScrapShot_Missile00.skin
 6367635;spells/FX_ScrapShot_Missile_lod01.skin
 6367636;spells/FX_ScrapShot_Missile_lod02.skin
@@ -35974,6 +36060,11 @@
 6382828;spells/FX_ThunderdrumSalvo_Missile_lod01.skin
 6382829;spells/FX_ThunderdrumSalvo_Missile_lod02.skin
 6382830;spells/FX_ThunderdrumSalvo_Missile_lod03.skin
+6382880;Spells/Doodads/11FX_Arcane_Star_Core_A_Blue.blp
+6382882;Spells/Doodads/11FX_Arcane_Star_Core_A.blp
+6382883;Spells/Doodads/11FX_Arcane_Smoke_Energy_Blue.blp
+6382885;Spells/Doodads/Fire_2x2_Sharp_Mod4x.blp
+6382901;Spells/Doodads/7FX_AlphaMask_Glow_Blend.blp
 6382905;Spells/Doodads/11FX_PhaseDivingAura0100.skin
 6382907;Spells/Doodads/11FX_PhaseDivingAura01_lod01.skin
 6382909;Spells/Doodads/11FX_PhaseDivingAura01_lod02.skin
@@ -36458,6 +36549,7 @@
 6758306;Spells/11FX_CosmeticFog_Aura.m2
 6759465;Spells/Doodads/11FX_VoidSeed01.m2
 6778257;Spells/11FX_ArcanomatrixSieve_Aura00.skin
+6783036;Spells/Doodads/8FX_AlphaMask_Grow_B.blp
 6783039;Spells/Doodads/11FX_VoidSeed0100.skin
 6783042;Spells/Doodads/11FX_VoidSeed01_lod01.skin
 6783045;Spells/Doodads/11FX_VoidSeed01_lod02.skin
@@ -36479,6 +36571,7 @@
 6794724;Spells/11FX_ExpulsionZone_AreaTrigger_lod01.skin
 6794725;Spells/11FX_ExpulsionZone_AreaTrigger_lod02.skin
 6794726;Spells/11FX_ExpulsionZone_AreaTrigger_lod03.skin
+6794833;Spells/7FX_EnergyScroll_Gray_Bright_02.blp
 6795009;Spells/11FX_ManaforgeOmega_NexusKingSalhadaar_Conquer_Precast00.skin
 6795011;Spells/11FX_ManaforgeOmega_NexusKingSalhadaar_Conquer_Precast_lod01.skin
 6795013;Spells/11FX_ManaforgeOmega_NexusKingSalhadaar_Conquer_Precast_lod02.skin
@@ -36488,6 +36581,7 @@
 6795635;Spells/11FX_CosmeticFog_Aura01_lod02.skin
 6795638;Spells/11FX_CosmeticFog_Aura01_lod03.skin
 6796015;Spells/Doodads/7FX_LightraysUp_Bright_NoBits.blp
+6796023;Spells/Doodads/7FX_Wavey_Mask_03_Vert_Blend.blp
 6797227;spells/8fx_rl_falloff_player_state_void_lod01.skin
 6797228;spells/8fx_rl_falloff_player_state_void_lod02.skin
 6797229;spells/8fx_rl_falloff_player_state_void_lod03.skin
@@ -36507,6 +36601,9 @@
 6842125;Spells/11FX_DarkHeart_Aura01_lod01.skin
 6842126;Spells/11FX_DarkHeart_Aura01_lod02.skin
 6842127;Spells/11FX_DarkHeart_Aura01_lod03.skin
+6843214;Spells/Doodads/11FX_Arcane_Flare_Blues.blp
+6843216;Spells/Doodads/8FX_General_WindTile_D_Blue.blp
+6843224;Spells/Doodads/8FX_General_WindTile_B_Alpha.blp
 6843226;Spells/Doodads/7FX_Crystal_Geometric_Small_03.blp
 6843236;Spells/Doodads/smoke_puffy_mask_blurr.blp
 6843237;Spells/Doodads/Arcane_Wisps_Pink_Purple.blp
@@ -36767,10 +36864,13 @@
 6922250;Spells/11FX_ManaforgeOmega_DimensiustheAllDevouring_GammaBurst_Precast01_lod03.skin
 6922706;Spells/12FX_Custom_VoidCosmic_BlackHole_Small.m2
 6922707;Spells/Doodads/12FX_Custom_VoidCosmic_BlackHole_Active.m2
+6922865;Spells/Doodads/7FX_Crystal_Geometric_Small.blp
+6922870;Spells/Doodads/10FX_River_Mask_01.blp
 6922872;Spells/12FX_Custom_VoidCosmic_BlackHole_Small00.skin
 6922874;Spells/12FX_Custom_VoidCosmic_BlackHole_Small_lod01.skin
 6922876;Spells/12FX_Custom_VoidCosmic_BlackHole_Small_lod02.skin
 6922878;Spells/12FX_Custom_VoidCosmic_BlackHole_Small_lod03.skin
+6922882;Spells/Doodads/10FX_Lightning_Circle.blp
 6922884;Spells/Doodads/12FX_Custom_VoidCosmic_BlackHole_Active00.skin
 6922885;Spells/Doodads/12FX_Custom_VoidCosmic_BlackHole_Active_lod01.skin
 6922886;Spells/Doodads/12FX_Custom_VoidCosmic_BlackHole_Active_lod02.skin
@@ -36817,6 +36917,9 @@
 6983734;Spells/FX_Awaken_Aura.m2
 6983735;Spells/FX_NecroticStormCosmetic01_Aura.m2
 6983738;Spells/Doodads/FX_ExplosiveCombustion_Precast.m2
+6983756;Spells/Doodads/8FX_Fire_Toon_B_01.blp
+6983760;Spells/Doodads/8FX_HeroAura_Shadowflame_Blur.blp
+6983762;Spells/Doodads/7fx_arcane_wisps_desat_fire_ba.blp
 6983763;Spells/Doodads/FX_ExplosiveCombustion_Precast00.skin
 6983764;Spells/Doodads/FX_ExplosiveCombustion_Precast_lod01.skin
 6983765;Spells/Doodads/FX_ExplosiveCombustion_Precast_lod02.skin
@@ -37294,6 +37397,8 @@
 7239917;Spells/FX_BallistaBolt_Aura_lod03.skin
 7241286;Spells/Doodads/FX_FXHelpersDawnwell01PoolAuraEZ_Aura.m2
 7241288;Spells/Doodads/FX_120DarkwellFXChickenPoolAuraEZ_Aura.m2
+7241555;Spells/Doodads/7FX_Alphamask_Glow_YellowOrange_Yellow.blp
+7241557;Spells/Doodads/7FX_Flash_Shard_Flat_Gold.blp
 7241568;Spells/Doodads/7FX_Ring_Halo_01.blp
 7241574;Spells/Doodads/12FX_Wispy_Gold.blp
 7241575;Spells/Doodads/7FX_EnergyFlow_Vertical_Yellow.blp
@@ -37305,6 +37410,7 @@
 7241589;Spells/Doodads/10FX_Void_Smoke_Scroll_A_05_faded_nostars_noalpha.blp
 7241591;Spells/Doodads/10FX_River_Cloud_04.blp
 7241593;Spells/Doodads/10FX_River_Mask_04.blp
+7241604;Spells/Doodads/8fx_alphamask_donutthick.blp
 7241638;Spells/Doodads/FX_120DarkwellFXChickenPoolAuraEZ_Aura00.skin
 7241640;Spells/Doodads/FX_120DarkwellFXChickenPoolAuraEZ_Aura_lod01.skin
 7241642;Spells/Doodads/FX_120DarkwellFXChickenPoolAuraEZ_Aura_lod02.skin
@@ -37707,6 +37813,7 @@
 7382813;Spells/FX_DevouringCosmos_AreaTrigger02_lod01.skin
 7382814;Spells/FX_DevouringCosmos_AreaTrigger02_lod02.skin
 7382815;Spells/FX_DevouringCosmos_AreaTrigger02_lod03.skin
+7386599;Spells/Doodads/8FX_General_WindTile_B_Gold_Thin_Desat.blp
 7386631;Spells/7FX_SeatoftheTriumvirate_Saprish_RendingVoid_Aura.m2
 7386695;Spells/7FX_SeatoftheTriumvirate_Saprish_RendingVoid_Aura00.skin
 7386698;Spells/7FX_SeatoftheTriumvirate_Saprish_RendingVoid_Aura_lod01.skin
@@ -37935,6 +38042,7 @@
 7467250;Spells/Doodads/FX_FXHelpersVoidSpire01TopperAuraEZ_Aura_lod01.skin
 7467252;Spells/Doodads/FX_FXHelpersVoidSpire01TopperAuraEZ_Aura_lod02.skin
 7467253;Spells/Doodads/FX_FXHelpersVoidSpire01TopperAuraEZ_Aura_lod03.skin
+7467302;Spells/Doodads/7FX_Crystal_Geometric_Blue.blp
 7467306;Spells/Doodads/FX_FXHelpersVoidSpire01PoolAuraEZ_Aura00.skin
 7467307;Spells/Doodads/FX_FXHelpersVoidSpire01PoolAuraEZ_Aura_lod01.skin
 7467308;Spells/Doodads/FX_FXHelpersVoidSpire01PoolAuraEZ_Aura_lod02.skin
@@ -38673,6 +38781,7 @@
 7897569;Spells/12FX_UlatekRaid_Sszorak_Ravage_Precast_lod01.skin
 7897571;Spells/12FX_UlatekRaid_Sszorak_Ravage_Precast_lod02.skin
 7897573;Spells/12FX_UlatekRaid_Sszorak_Ravage_Precast_lod03.skin
+7897645;Spells/Doodads/7FX_EnergyScroll_Desat01Bright_NoAlpha.blp
 7897655;Spells/Doodads/FX_Evolve_Precast00.skin
 7897657;Spells/Doodads/FX_RitualoftheFang_Aura00.skin
 7897661;Spells/Doodads/FX_121Delves_HexTrolls01_FireballPuddleImpactSmall_Cast00.skin
@@ -38880,10 +38989,13 @@
 7976743;SPELLS/DOODADS/10FX_Custom_Shadow_Ring0210-00.anim
 8024252;Spells/GlowBalls.blp
 8025912;Spells/Doodads/FX_MinibossDoorLockedFX_Aura.m2
+8025929;Spells/Doodads/waterdrops_256x256_2.blp
+8025930;Spells/Doodads/11FX_Poison_Bubble_05.blp
 8025979;Spells/Doodads/FX_MinibossDoorLockedFX_Aura00.skin
 8025980;Spells/Doodads/FX_MinibossDoorLockedFX_Aura_lod01.skin
 8025981;Spells/Doodads/FX_MinibossDoorLockedFX_Aura_lod02.skin
 8025982;Spells/Doodads/FX_MinibossDoorLockedFX_Aura_lod03.skin
+8026755;Spells/Doodads/Smoke_Loose_02_256_Blend_Blur_BA.blp
 8026852;SPELLS/DefensiveStance_Impact_Head_lod02.skin
 8026853;SPELLS/DefensiveStance_Impact_Head_lod03.skin
 8026890;Spells/CFX_Hunter_ExplosiveShot_Hostile_TravelE.m2
@@ -39114,6 +39226,8 @@
 8213149;SPELLS/LevelUpSpell/YELLOW_GLOW_DIM2.blp
 8213150;SPELLS/LevelUpSpell/Yellow_Star_Dim.blp
 8213151;SPELLS/LevelUpSpell/FIRERING4.blp
+8215447;Spells/Doodads/7fx_energyscroll_holy_dull.blp
+8215449;Spells/Doodads/fb_azeriteshimmer_colored_ba_512x256.blp
 8215457;Spells/Doodads/12FX_WorldSoul0100.skin
 8215458;Spells/Doodads/12FX_WorldSoul01_lod01.skin
 8215459;Spells/Doodads/12FX_WorldSoul01_lod02.skin
@@ -39172,6 +39286,7 @@
 8270435;Spells/FX_LivingHeartsbaneCauldron_Precast_lod01.skin
 8270437;Spells/FX_LivingHeartsbaneCauldron_Precast_lod02.skin
 8270439;Spells/FX_LivingHeartsbaneCauldron_Precast_lod03.skin
+8279734;Spells/Doodads/7fx_alphamask_glow_purple2.blp
 8279737;Spells/Doodads/12FX_WorldSoul_Eclipsed0100.skin
 8279738;Spells/Doodads/12FX_WorldSoul_Eclipsed01_lod01.skin
 8279740;Spells/Doodads/12FX_WorldSoul_Eclipsed01_lod02.skin
