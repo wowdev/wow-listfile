@@ -1619,7 +1619,6 @@
 2842846;unkmaps/unk_exp08_2842652-2842860/maptextures/2842846_n.blp
 2842858;unkmaps/unk_exp08_2842652-2842860/maptextures/2842858_n.blp
 2842860;unkmaps/unk_exp08_2842652-2842860/maptextures/2842860_n.blp
-2843030;spells/8fx_pvp_ctf_power_pickup_2843030.blp
 2843042;world/expansion07/doodads/jinyu/8jn_deepjinyu_fishingspear01_0_2843042.blp
 2843112;world/expansion07/doodads/gnome/8gn_gnome_junkerentryway01_12_2843112.blp
 2843113;world/expansion07/doodads/gnome/8gn_gnome_junkerentryway01_17_2843113.blp
@@ -9085,7 +9084,6 @@
 3221828;world/expansion07/doodads/fx/8fx_lava_splash_big_01_3221828.blp
 3221832;world/expansion07/doodads/fx/8fx_lava_splash_big_01_3221832.blp
 3221833;world/expansion07/doodads/fx/7fx_explosionsmoke_3221833.blp
-3221837;Spells/Doodads/7fx_lightraysup_3221837.blp
 3221839;world/expansion07/doodads/fx/8fx_void_noise_3221839.blp
 3221853;world/expansion08/doodads/necro/9nc_necro_3221853.blp
 3221854;world/expansion08/doodads/necro/9nc_necro_3221854.blp
@@ -12828,7 +12826,6 @@
 3490433;Spells/Doodads/9fx_world_bastion_barrier_radial_3490433.blp
 3490435;Spells/Doodads/9fx_world_bastion_barrier_radial_3490435.blp
 3490437;Spells/Doodads/9fx_world_bastion_barrier_radial_3490437.blp
-3490439;Spells/Doodads/wispymagic_vert_azeritemist_bluerotate_128_3490439.blp
 3490454;Spells/Doodads/9fx_world_bastion_barrier_radial_3490454.blp
 3490462;Spells/Doodads/9fx_world_bastion_barrier_radial_3490462.blp
 3490564;item/objectcomponents/weapon/bow_1h_oribosdungeon_c_01_3490564.blp
@@ -42285,6 +42282,7 @@
 4284694;world/expansion08/doodads/fx/9fx_raid3_jailer_azeritepillar_4284694.blp
 4284695;world/expansion08/doodads/fx/9fx_raid3_jailer_azeritepillar_4284695.blp
 4284700;models/unktextures/WispyMagic_White_A_4284700.blp
+4284702;Spells/Doodads/wispymagic_vert_azeritemist_bluerotate_128_4284702.blp
 4284707;world/expansion08/doodads/dungeon/9du_progenitorraid_xymoxfight_magicorb01_4284707.blp
 4284708;world/expansion08/doodads/dungeon/9du_progenitorraid_xymoxfight_magicorb01_4284708.blp
 4284709;world/expansion08/doodads/dungeon/9du_progenitorraid_xymoxfight_magicorb01_4284709.blp
@@ -64590,7 +64588,7 @@
 4684100;World/Expansion09/Doodads/Primalist/10PM_Primalist_ElementalCrack02_4684100.blp
 4684103;World/Expansion09/Doodads/Primalist/10PM_Primalist_ElementalCrack01_4684103.blp
 4684247;world/wmo/expansion09/NightElf/10NE_NightElf_WatchTower01_4684247.blp
-4684263;world/wmo/expansion09/NightElf/10NE_NightElf_WatchTower01_4684263.blp
+4684263;world/wmo/expansion09/NightElf/8swg_wall01_4684263.blp
 4684281;sound/creature/crabmount/crabmount_cast_oneshot_4684281.ogg
 4684283;sound/creature/crabmount/crabmount_cast_oneshot_4684283.ogg
 4684285;sound/creature/crabmount/crabmount_cast_oneshot_4684285.ogg
@@ -101559,7 +101557,6 @@
 5423291;spells/soft_flare__5423291.blp
 5423292;spells/7FX_AlphaMask_Glow_Blue3_5423292.blp
 5423293;spells/FX_11.0Z1MaxLevel03ATotemBackpackRPS_Aura_5423293.blp
-5423344;Creature/Spells/verticalgradient_caustic_03_5423344.blp
 5423345;Creature/Spells/11FX_Earthen_Totem_Water01_5423345.blp
 5423346;Creature/Spells/11FX_Earthen_Totem_Water01_5423346.blp
 5423347;Creature/Spells/11FX_Earthen_Totem_Water01_5423347.blp
@@ -106484,7 +106481,7 @@
 5656373;spells/textures/textureblendset_1383_5656373.blp
 5656374;spells/textures/textureblendset_1383_5656374.blp
 5656493;models/unktextures/7fx_shockwave_holy_01_5656493.blp
-5656494;models/unktextures/Fire_Sparse_Pieces_5656494.blp
+5656494;models/unktextures/8des_sethraliss_fire01_5656494.blp
 5656495;models/unktextures/Dirt_Scroll_Wispy_firecloudtest_5656495.blp
 5656496;models/unktextures/draenei_wire_spark_5656496.blp
 5656497;models/unktextures/Ember_Offset_5656497.blp
@@ -143014,8 +143011,8 @@
 6433285;models/creature/unk_exp10_6433189/T_VFX_FLAR_BLUR_64.blp
 6433288;models/creature/unk_exp10_6433189/T_VFX_FLARE05_A.blp
 6433292;models/creature/unk_exp10_6433189/ShaHauntFlakes01_white.blp
-6433296;models/creature/unk_exp10_6433189/6433189_6433296.blp
-6433300;models/creature/unk_exp10_6433189/6433189_6433300.blp
+6433296;models/creature/unk_exp10_6433189/T_VFX_Smoke_C64.blp
+6433300;models/creature/unk_exp10_6433189/T_VFX_EXPLOSION01_ALPHA.blp
 6433304;models/creature/unk_exp10_6433189/T_VFX_HERO_AURA_01.blp
 6433308;models/creature/unk_exp10_6433189/T_VFX_FLARE05_DARK.blp
 6433313;models/creature/unk_exp10_6433189/T_VFX_SmokeAnim02_Blured.blp

@@ -22799,6 +22799,7 @@
 2843027;spells/7fx_energyscroll_desat4.blp
 2843028;spells/8fx_pvp_ctf_speed_statechest00.skin
 2843029;Spells/7FX_Argus_Void_Tendrils01_Red.blp
+2843030;Spells/7Fx_Argus_void_Mod03.blp
 2843031;spells/8fx_rage_mask.blp
 2843032;spells/8fx_wispy_rage.blp
 2843033;spells/8fx_energyscroll_rage.blp
@@ -23942,6 +23943,7 @@
 3221829;Spells/Doodads/8FX_Painted_CloudScroll.blp
 3221831;Spells/Doodads/glass_shard_a_desat_2.blp
 3221835;Spells/Doodads/7FX_AlphaMask_Glow_Red.blp
+3221837;Spells/Doodads/7fx_lightraysup.blp
 3225613;SPELLS/8fx_nzothmental_reflectedself_cast.m2
 3225615;SPELLS/8fx_nzothmental_reflectedself_cast00.skin
 3229843;SPELLS/8fx_nzothmental_reflectedself_state.m2
@@ -24277,6 +24279,7 @@
 3490429;SPELLS/9fx_generic_anima_revendreth_precast_hand_high00.skin
 3490431;Spells/Doodads/7FX_AlphaMask_Glow_Blue_BlendAdd.blp
 3490432;Spells/Doodads/7FX_EnergyScroll_LightBlue.blp
+3490439;Spells/Doodads/wispymagic_vert_azeritemist_bluerotate_128.blp
 3490442;Spells/Doodads/cfx_azerite_unboundforce_major_missile.blp
 3490446;Spells/Doodads/glow.blp
 3490450;Spells/Doodads/smoke_thick_mod.blp
@@ -27516,7 +27519,6 @@
 4281030;Spells/8fx_bubbles_pop_nomip_01.blp
 4281046;Spells/10FX_Generic_Water_Tide_01_SoftHL.blp
 4282534;spells/FX_PickHooves_Aura.m2
-4284702;Spells/Doodads/wispymagic_vert_azeritemist_bluerotate_128.blp
 4287160;SPELLS/9fx_raid3_jailer_pillar_conduit01.m2
 4287161;Spells/9fx_raid3_jailer_pillar_conduit02.m2
 4287264;SPELLS/9fx_raid3_jailer_pillar_conduit0100.skin
