@@ -177251,7 +177251,6 @@
 7307700;Item/ObjectComponents/shoulder/shoulder_mail_raidevokermidnight_d_01_l_7307700.blp
 7307705;Item/ObjectComponents/collections/belt_mail_raidevokermidnight_d_01_7307705.blp
 7307706;Item/ObjectComponents/collections/belt_mail_raidevokermidnight_d_01_7307706.blp
-7310360;models/creature/unk_exp11_7310360/7310360.m2
 7310365;models/unknown/unk_exp11_7310365/7310365.m2
 7310387;Sound/Creature/5927360/5927360_fidget14_7310387.ogg
 7310389;Sound/Creature/5927360/5927360_fidget14_7310389.ogg
@@ -177306,10 +177305,6 @@
 7311884;models/creature/unk_exp11_7310360/7310360_7311884.blp
 7311886;models/creature/unk_exp11_7310360/7310360_7311886.blp
 7311888;models/creature/unk_exp11_7310360/7310360_7311888.blp
-7311890;models/creature/unk_exp11_7310360/731036000.skin
-7311892;models/creature/unk_exp11_7310360/7310360_lod01.skin
-7311894;models/creature/unk_exp11_7310360/7310360_lod02.skin
-7311896;models/creature/unk_exp11_7310360/7310360_lod03.skin
 7311902;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Spring_GardenGnome_Trellis01_7311902.blp
 7311908;World/WMO/Expansion11/Elwynn/12ELW_Elwynn_TreeDark01_7311908.blp
 7311909;World/WMO/Expansion11/Elwynn/12ELW_Elwynn_TreeDark01_7311909.blp
