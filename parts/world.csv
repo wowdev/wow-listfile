@@ -136251,6 +136251,7 @@
 2165408;world/expansion07/doodads/Alpha_Mask_01_128.blp
 2165409;world/expansion07/doodads/8xp_encrypted04_mark.blp
 2165410;world/expansion07/doodads/cloud_pyroclastic_orange_mod4x.blp
+2165411;world/expansion07/doodads/Alpha_Mask_Flame_128.blp
 2165412;world/expansion07/doodads/shockwave_sha.blp
 2165414;world/expansion07/doodads/caustic_medfreq.blp
 2165415;world/expansion07/doodads/Smoke_Puffy_Mask_VerySoft.blp
@@ -217838,6 +217839,7 @@
 4267753;world/expansion08/doodads/progenitor/9pg_progenitor_triangle0200.skin
 4267754;world/expansion08/doodads/progenitor/9pg_progenitor_triangle02_lod01.skin
 4267769;world/expansion08/doodads/dungeon/7fx_alphamask_square_a_2.blp
+4267777;world/expansion08/doodads/dungeon/7FX_Snow_ThickWhite_01.blp
 4267781;world/expansion08/doodads/dungeon/7FX_AlphaMask_GlowBright.blp
 4268197;World/Expansion09/Doodads/Reliquary/10RQ_Reliquary_Tent05.m2
 4268198;World/Expansion09/Doodads/Reliquary/10RQ_Reliquary_Tent06.m2
@@ -224600,6 +224602,7 @@
 4507190;World/Expansion09/Doodads/Exterior/10XP_DirtPile03_lod01.skin
 4507191;World/Expansion09/Doodads/Exterior/10XP_DirtPile03_lod02.skin
 4507192;World/Expansion09/Doodads/Exterior/10XP_DirtPile03_lod03.skin
+4507267;World/Expansion09/Doodads/Dungeon/7FX_Snow_ThickWhite_01.blp
 4507270;World/Expansion09/Doodads/Titan/7FX_AlphaMask_FlairBlur_A4.blp
 4507276;World/Expansion09/Doodads/Titan/7fx_energyscroll_holy_des.blp
 4507279;World/Expansion09/Doodads/Titan/10TI_Titan_Teleporter0100.skin
@@ -230722,6 +230725,7 @@
 4667958;World/Expansion10/Doodads/11XP_DeleteMe75.m2
 4669171;world/expansion09/doodads/gnoll/8fx_precast_smoke.blp
 4669172;world/expansion09/doodads/gnoll/WispyMagic_Vert_AzeriteMist_Blue_128_LessAlpha_Sphere_Grey.blp
+4669173;world/expansion09/doodads/gnoll/7FX_Snow_ThickWhite_01.blp
 4669177;world/expansion09/doodads/gnoll/shockwavewater.blp
 4669642;World/Expansion10/Doodads/11XP_DeleteMe76.m2
 4669643;World/Expansion10/Doodads/11XP_DeleteMe77.m2
@@ -303273,6 +303277,7 @@
 7462389;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/7fx_starfield_green_ahard.blp
 7462391;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/wispymagic_vert_grey50.blp
 7462392;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/8FX_Generic_Stars.blp
+7462393;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/7FX_Snow_ThickWhite_01.blp
 7462394;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/waterSpray9.blp
 7462395;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/water_Rough6.blp
 7462399;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/7FX_Crystalized01.blp
