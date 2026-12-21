@@ -294471,6 +294471,8 @@
 6914188;Item/ObjectComponents/weapon/sword_1h_headless_d_01_lod01.skin
 6914191;Item/ObjectComponents/weapon/sword_1h_headless_d_01_lod02.skin
 6914196;Item/ObjectComponents/weapon/sword_1h_headless_d_01_lod03.skin
+6914201;item/objectcomponents/weapon/blowdart_bloodtroll_02.m2
+6914205;item/objectcomponents/weapon/blowdart_zandalari_02.m2
 6914210;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Be_m.m2
 6914211;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Be_f.m2
 6914212;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Dr_m.m2
@@ -294508,6 +294510,14 @@
 6914245;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Za_m.m2
 6914247;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Hr_m.m2
 6914248;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Hr_f.m2
+6914252;item/objectcomponents/weapon/blowdart_zandalari_0200.skin
+6914254;item/objectcomponents/weapon/blowdart_zandalari_02_lod01.skin
+6914255;item/objectcomponents/weapon/blowdart_zandalari_02_lod02.skin
+6914257;item/objectcomponents/weapon/blowdart_zandalari_02_lod03.skin
+6914264;item/objectcomponents/weapon/blowdart_bloodtroll_0200.skin
+6914268;item/objectcomponents/weapon/blowdart_bloodtroll_02_lod01.skin
+6914272;item/objectcomponents/weapon/blowdart_bloodtroll_02_lod02.skin
+6914277;item/objectcomponents/weapon/blowdart_bloodtroll_02_lod03.skin
 6914282;Item/ObjectComponents/head/Snowflake_Flipping_01.blp
 6914283;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Dr_f00.skin
 6914285;Item/ObjectComponents/head/helm_armor_icecirclet_d_01_Dr_f_lod01.skin
