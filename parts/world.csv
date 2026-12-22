@@ -311274,9 +311274,16 @@
 8576456;World/Expansion06/Doodads/Drogbar/7DB_Drogbar_MarketStall03_lod01.skin
 8576458;World/Expansion06/Doodads/Drogbar/7DB_Drogbar_MarketStall03_lod02.skin
 8576461;World/Expansion06/Doodads/Drogbar/7DB_Drogbar_MarketStall03_lod03.skin
+8576662;World/Expansion11/Doodads/WorldCore/White8x8.blp
+8576667;World/Expansion11/Doodads/WorldCore/starfield07.blp
+8576670;World/Expansion11/Doodads/WorldCore/10FX_Ember_Glow_White.blp
 8592403;World/Expansion04/Doodads/Pandaren/BOOKS/PA_Book_05_lod01.skin
 8592408;World/Expansion04/Doodads/Pandaren/BOOKS/PA_Book_05_lod02.skin
 8592413;World/Expansion04/Doodads/Pandaren/BOOKS/PA_Book_05_lod03.skin
+8594992;World/Expansion11/Doodads/WorldCore/7FX_AlphaMask_Glow_Blend.blp
+8594994;World/Expansion11/Doodads/WorldCore/7FX_AlphaMask_Glow.blp
+8594996;World/Expansion11/Doodads/WorldCore/7FX_AlphaMask_Glow_YellowOrange.blp
+8594998;World/Expansion11/Doodads/WorldCore/Gray8x8_Lighter.blp
 8595430;World/Expansion06/Doodads/Artifact/7AF_Paladin_Banner05_lod01.skin
 8595432;World/Expansion06/Doodads/Artifact/7AF_Paladin_Banner05_lod02.skin
 8595433;World/Expansion06/Doodads/Artifact/7AF_Paladin_Banner05_lod03.skin
@@ -312376,6 +312383,8 @@
 8683204;World/Expansion11/Doodads/PlayerHousing/12TI_Titan_ConduitLargeOpen01.m2
 8683205;World/Expansion11/Doodads/PlayerHousing/12DU_WorldCore_Navigation_TrueTitanDoor01.m2
 8683207;World/Expansion11/Doodads/PlayerHousing/13TI_Titan_Storage_Chest01.m2
+8683553;World/Expansion11/Doodads/PlayerHousing/7FX_AlphaMask_Glow_Blue3.blp
+8683558;World/Expansion11/Doodads/PlayerHousing/blur_alpha.blp
 8683570;World/Expansion11/Doodads/PlayerHousing/13TI_Titan_Storage_Chest0100.skin
 8683573;World/Expansion11/Doodads/PlayerHousing/13TI_Titan_Storage_Chest01_lod01.skin
 8683576;World/Expansion11/Doodads/PlayerHousing/13TI_Titan_Storage_Chest01_lod02.skin
@@ -312391,3 +312400,11 @@
 8683637;World/Expansion11/Doodads/PlayerHousing/12DU_WorldCore_Navigation_TrueTitanDoor01_lod01.skin
 8683638;World/Expansion11/Doodads/PlayerHousing/12DU_WorldCore_Navigation_TrueTitanDoor01_lod02.skin
 8683639;World/Expansion11/Doodads/PlayerHousing/12DU_WorldCore_Navigation_TrueTitanDoor01_lod03.skin
+8716669;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_IronMaiden_Torch02.m2
+8716718;World/Expansion11/Doodads/PlayerHousing/7FX_HeroAura_Fire_NoEdge.blp
+8716723;World/Expansion11/Doodads/PlayerHousing/Fire_SmokeFire_YellowRedDesat_AlphaLift.blp
+8716728;World/Expansion11/Doodads/PlayerHousing/8fx_fire_toon_a.blp
+8716739;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_IronMaiden_Torch0200.skin
+8716743;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_IronMaiden_Torch02_lod01.skin
+8716748;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_IronMaiden_Torch02_lod02.skin
+8716753;World/Expansion11/Doodads/PlayerHousing/12PH_Leg_IronMaiden_Torch02_lod03.skin
