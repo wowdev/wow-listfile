@@ -191493,6 +191493,7 @@
 3685406;item/objectcomponents/weapon/glaive_1h_revendrethquest_b_01baked.m2
 3685464;item/objectcomponents/weapon/8fx_glow_dot.blp
 3685465;item/objectcomponents/weapon/8fx_alphamask_fresnel.blp
+3685467;item/objectcomponents/weapon/7FX_Flash_Shard_Flat.blp
 3685468;item/objectcomponents/weapon/7fx_alphamask_shockwavesoft_256.blp
 3685469;item/objectcomponents/weapon/ring_distortion.blp
 3685470;item/objectcomponents/weapon/7fx_smoketile_a.blp
@@ -228515,11 +228516,13 @@
 4887071;item/objectcomponents/collections/chest_mail_raidevokerdragon_d_01_pa_m_lod01.skin
 4887072;item/objectcomponents/collections/chest_mail_raidevokerdragon_d_01_pa_m_lod02.skin
 4887073;item/objectcomponents/collections/chest_mail_raidevokerdragon_d_01_pa_m_lod03.skin
+4887530;item/objectcomponents/weapon/8XP_BlackSmithing_KhazGorianAnvil_Glow.blp
 4887531;item/objectcomponents/weapon/GradiantBeam_03.blp
 4887533;item/objectcomponents/weapon/hammer_1h_silverhand_b_0200.skin
 4887534;item/objectcomponents/weapon/hammer_1h_silverhand_b_02_lod01.skin
 4887535;item/objectcomponents/weapon/hammer_1h_silverhand_b_02_lod02.skin
 4887536;item/objectcomponents/weapon/hammer_1h_silverhand_b_02_lod03.skin
+4887538;item/objectcomponents/weapon/8XP_Blacksmithing_KhazGorianHammer_Dif.blp
 4888964;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_ta_f00.skin
 4888968;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_be_f00.skin
 4888969;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_vu_m00.skin
