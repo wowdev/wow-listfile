@@ -121982,6 +121982,7 @@
 1675127;world/expansion06/doodads/dungeon/doodads/7du_argusraid_eonar0100.skin
 1675129;World/Expansion06/Doodads/Dungeon/Doodads/TitanFemale2_Head.blp
 1675130;world/expansion06/doodads/dungeon/doodads/titan_glow.blp
+1675131;World/Expansion06/Doodads/Dungeon/Doodads/TitanFemale2_HeadAdd.blp
 1675132;world/expansion06/doodads/dungeon/doodads/7du_argusraid_powerconduit0100.skin
 1675135;world/expansion06/doodads/dungeon/doodads/7du_argusraid_gasemitter0100.skin
 1675137;world/expansion06/doodads/eredar/7er_vindicaar_window0400.skin
@@ -148243,6 +148244,7 @@
 2320004;world/expansion07/doodads/ashenvale/8wsg_bush02.blp
 2320007;world/expansion07/doodads/ashenvale/8ash_bushaccent_b0100.skin
 2320085;world/expansion07/doodads/ashenvale/8ash_tree_b0100.skin
+2320112;World/Expansion07/Doodads/Ashenvale/8WSG_Leaves_01.blp
 2320113;world/expansion07/doodads/ashenvale/8ash_tree_b0200.skin
 2320840;world/expansion07/doodads/dungeon/doodads/8du_zuldazar_mask_face01.blp
 2320843;world/expansion07/doodads/dungeon/doodads/8du_zuldazar_mask_horns01.blp
@@ -152544,6 +152546,7 @@
 2401205;world/expansion07/doodads/ashenvale/8ash_roots_a0200.skin
 2401256;world/expansion07/doodads/dungeon/doodads/8du_seapriest_goo06.m2
 2401257;world/expansion07/doodads/dungeon/doodads/8du_seapriest_goo0600.skin
+2401259;World/Generic/PVP/WarsongGulch/8WSG_WaterWheel_Dif.blp
 2401260;world/generic/pvp/warsonggulch/smoothreflect_round.blp
 2401261;world/generic/pvp/warsonggulch/8wsg_ashenvale_waterwheel0100.skin
 2401265;World/MapTextures/Zandalarraid/Zandalarraid_57_05.blp
@@ -152556,6 +152559,7 @@
 2401884;world/expansion07/doodads/nightelf/8ne_pvp_warsongbg_newindow01.m2
 2402350;world/expansion06/doodads/artifact/7af_hunter_bowrack02.blp
 2402351;world/expansion06/doodads/artifact/7af_hunter_bowrack0200.skin
+2402352;World/Expansion07/Doodads/NightElf/8WSG_Window02_Alpha.blp
 2402354;world/expansion07/doodads/nightelf/8ne_pvp_warsongbg_newindow0100.skin
 2402502;world/expansion07/doodads/8xp_helm_cloth_zandalaritikimask_c_01_doodad.m2
 2402604;world/expansion07/doodads/tikiman_01.blp
@@ -153247,6 +153251,7 @@
 2439533;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable0400.skin
 2439534;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable0500.skin
 2440648;world/expansion07/doodads/ashenvale/8ash_mediumpurpletreetrunk01.blp
+2440649;World/Expansion07/Doodads/Ashenvale/8WSG_Leaves_02.blp
 2440650;world/expansion07/doodads/ashenvale/8ash_tree_b0300.skin
 2443802;world/expansion07/doodads/mechagon/8mec_hedgetree_b0100.skin
 2443835;world/expansion07/doodads/mechagon/8mec_hedgetree_c0100.skin
@@ -154023,8 +154028,15 @@
 2470999;world/expansion07/doodads/forsaken/8fk_forsaken_lantern0200.skin
 2471026;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent_props_exterior.blp
 2471027;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent_props_interior.blp
+2471028;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_ClothENV.blp
 2471029;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent_curtains_interior.blp
 2471030;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent_rugs.blp
+2471031;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_Cloth_Main_Interior01.blp
+2471032;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_Cloth_Main_Interior02.blp
+2471033;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_Cloth_Main_Interior_Top.blp
+2471034;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_ClothAlpha.blp
+2471035;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_Cloth_Main.blp
+2471037;World/Expansion07/Doodads/Forsaken/8FK_Forsaken_NathanosTent_Cloth_Main02.blp
 2471038;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent_skulls.blp
 2471039;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent0100.skin
 2472351;world/expansion07/doodads/ashenvale/8ash_gianttree_shadowonly.blp
@@ -154980,7 +154992,9 @@
 2530645;world/expansion07/doodads/8xp_hordectfflag01_domino.phys
 2530649;world/expansion07/doodads/8xp_alliancectfflag01_domino00.skin
 2530651;world/expansion07/doodads/8xp_alliancectfflag01_domino.phys
+2531289;World/Expansion07/Doodads/8XP_Tailoring_815_FocusingLens_Dif.blp
 2531290;world/expansion07/doodads/nex_envmap01p.blp
+2531291;World/Expansion07/Doodads/8XP_Tailoring_815_FocusingLens_Glow.blp
 2531292;world/expansion07/doodads/arcane_wisps_bright.blp
 2531314;world/expansion07/doodads/naga/8ng_nazjatar_food02.m2
 2531316;world/expansion07/doodads/naga/8ng_nazjatar_food04.m2
@@ -155586,6 +155600,7 @@
 2577354;World/MapTextures/2175/2175_40_34.blp
 2577355;World/MapTextures/2175/2175_40_34_n.blp
 2578706;world/expansion07/doodads/8xp_blacksmithing_khazgorianhammer01.m2
+2578736;World/Expansion07/Doodads/8XP_Blacksmithing_KhazGorianHammer_Dif.blp
 2578737;world/expansion07/doodads/8xp_blacksmithing_khazgorianhammer0100.skin
 2579003;world/expansion07/doodads/human/toonsmoke16_2.blp
 2579004;world/expansion07/doodads/human/dust5a.blp

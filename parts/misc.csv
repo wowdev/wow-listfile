@@ -136056,6 +136056,7 @@
 1715307;dungeons/textures/8du_goldcity/8du_goldcity_stonetrims03.blp
 1715308;dungeons/textures/8du_goldcity/8du_goldcity_ornament02.blp
 1715309;dungeons/textures/8du_goldcity/8du_goldcity_brickwall02.blp
+1715318;Dungeons/Textures/8HU_Kultiras/8HU_Kultiras_Docks_RopeCap01.blp
 1715452;textures/bakednpctextures/creaturedisplayextra-141981.blp
 1715453;textures/bakednpctextures/creaturedisplayextra-141982.blp
 1715454;textures/bakednpctextures/creaturedisplayextra-141983.blp
@@ -170744,6 +170745,7 @@
 2350392;Textures/BakedNpcTextures/CreatureDisplayExtra-10486.blp.meta
 2350394;Textures/BakedNpcTextures/CreatureDisplayExtra-10487.blp.meta
 2350395;Textures/BakedNpcTextures/CreatureDisplayExtra-10488.blp.meta
+2350396;Dungeons/Textures/8OR_Warfronts/8OR_Warfronts_StoneWall02.blp
 2350398;Textures/BakedNpcTextures/CreatureDisplayExtra-10489.blp.meta
 2350400;dungeons/textures/8or_warfronts/8or_bone_01dark.blp
 2350402;dungeons/textures/8or_warfronts/8or_bone_01.blp
@@ -170753,6 +170755,10 @@
 2350408;dungeons/textures/8or_warfronts/8or_stonewall.blp
 2350410;Textures/BakedNpcTextures/CreatureDisplayExtra-10492.blp.meta
 2350411;Textures/BakedNpcTextures/CreatureDisplayExtra-10493.blp.meta
+2350414;Dungeons/Textures/8OR_Warfronts/8OR_Warfront_Logs.blp
+2350419;Dungeons/Textures/8OR_Warfronts/8OR_Warfronts_Floor_Slabs01.blp
+2350421;Dungeons/Textures/8OR_Warfronts/8OR_Warfronts_Floor_Slabs01_Sand.blp
+2350423;Dungeons/Textures/8OR_Warfronts/8OR_Warfronts_RockBase.blp
 2350435;Textures/BakedNpcTextures/CreatureDisplayExtra-10494.blp.meta
 2350438;Textures/BakedNpcTextures/CreatureDisplayExtra-10495.blp.meta
 2350439;Textures/BakedNpcTextures/CreatureDisplayExtra-10496.blp.meta

@@ -423,12 +423,7 @@
 2350370;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Gazebo01_2350370.blp
 2350372;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Gazebo01_2350372.blp
 2350375;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Gazebo01_2350375.blp
-2350396;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350396.blp
-2350414;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350414.blp
 2350417;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350417.blp
-2350419;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350419.blp
-2350421;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350421.blp
-2350423;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_2350423.blp
 2351738;World/WMO/Expansion08/9XP_ZandalarTerrainBlockout01_2351738.blp
 2351881;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_LargeTower01_Ruined01_2351881.blp
 2351884;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_LargeTower01_Ruined01_2351884.blp
@@ -545,10 +540,8 @@
 2400078;item/objectcomponents/shoulder/shoulder_armor_gnome_d_01_2400078.blp
 2400080;item/objectcomponents/head/helm_armor_gnome_d_01_0_2400080.blp
 2400295;item/objectcomponents/head/helm_armor_gnome_d_02_2400295.blp
-2401259;world/generic/pvp/warsonggulch/8wsg_ashenvale_waterwheel01_0_2401259.blp
 2401291;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2401291.blp
 2401292;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2401292.blp
-2402352;world/expansion07/doodads/nightelf/8ne_pvp_warsongbg_newindow01_0_2402352.blp
 2403628;world/expansion07/doodads/stormwind/8sw_stormwind_mageportal_2403628.blp
 2403686;models/unktextures/nightbornefemale_rune_alpha_shadowgreen_2403686.blp
 2405590;spells/8fx_loacouncil_laceratingclaws_impact_1_2405590.blp
@@ -634,7 +627,6 @@
 2439526;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable02_3_2439526.blp
 2439528;world/expansion07/doodads/dungeon/doodads/8du_mechagon_mainvaultdoor01_11_2439528.blp
 2439529;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable02_5_2439529.blp
-2440649;world/expansion07/doodads/ashenvale/8ash_tree_b03_1_2440649.blp
 2440651;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Boulder23_2440651.blp
 2440652;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Boulder23_2440652.blp
 2440653;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Boulder23_2440653.blp
@@ -704,9 +696,6 @@
 2471001;World/Expansion07/Doodads/NightElf/8ne_nazjatar_astronomycenterpiece01_0_2471001.blp
 2471003;World/Expansion07/Doodads/NightElf/8ne_nazjatar_astronomycenterpiece01_2_2471003.blp
 2471005;World/Expansion07/Doodads/NightElf/8ne_nazjatar_rotundarch01_5_2471005.blp
-2471033;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent01_6_2471033.blp
-2471034;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent01_0_2471034.blp
-2471037;world/expansion07/doodads/forsaken/8fk_forsaken_nathanostent01_5_2471037.blp
 2472339;World/WMO/Expansion07/BlackEmpire/8BL_BlackEmpire_StairPlatform01_2472339.blp
 2477672;Spells/11FX_GearHologram01_2477672.blp
 2478310;item/objectcomponents/weapon/sword_1h_zuldazarraid_d_02_2_2478310.blp
@@ -875,8 +864,6 @@
 2530631;World/WMO/Expansion07/BlackEmpire/8BL_BlackEmpire_StairPlatform01_2530631.blp
 2530673;spells/8fx_jaina_frostzone_low_7_2530673.blp
 2530955;world/expansion07/doodads/naga/8ng_nazjatar_barricade01_0_2530955.blp
-2531289;world/expansion07/doodads/8xp_jewelcrafting_focusinglens_0_2531289.blp
-2531291;world/expansion07/doodads/8xp_jewelcrafting_focusinglens_2531291.blp
 2531320;world/expansion07/doodads/naga/8ng_nazjatar_food01_0_2531320.blp
 2531482;world/expansion08/doodads/castlezone/9cas_castlebriarbase_2531482.blp
 2531653;spells/8fx_rastakhan_deathempowered_state_0_2531653.blp
@@ -889,7 +876,6 @@
 2543227;unkmaps/unk_exp08_2543227-2543228/maptextures/2543227.blp
 2543228;unkmaps/unk_exp08_2543227-2543228/maptextures/2543228.blp
 2563766;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Building02_2563766.blp
-2563963;spells/8fx_rastakhan_deathsdoor_debuff_1_2563963.blp
 2563964;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Palace01_2563964.blp
 2563965;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Palace01_2563965.blp
 2564311;World/WMO/Expansion07/BlackEmpire/8BL_BlackEmpire_StairPlatform01_2564311.blp
@@ -964,7 +950,6 @@
 2576971;spells/8fx_generic_necromancy_playershield_statebase_4_2576971.blp
 2576988;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Palace01_2576988.blp
 2576994;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Building02_2576994.blp
-2578736;world/expansion07/doodads/8xp_blacksmithing_khazgorianhammer01_0_2578736.blp
 2579062;spells/cfx_paladin_consecration_stateworld_2_2579062.blp
 2583662;unkmaps/maptextures/2583662.blp
 2583663;unkmaps/maptextures/2583663.blp
