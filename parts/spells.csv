@@ -38543,6 +38543,8 @@
 7736339;Spells/FX_EggSpawnSpell_Aura_lod01.skin
 7736340;Spells/FX_EggSpawnSpell_Aura_lod02.skin
 7736341;Spells/FX_EggSpawnSpell_Aura_lod03.skin
+7736414;Spells/12FX_PalanquinMount_Summon_Impact.m2
+7738307;Spells/12FX_PalanquinMount_Summon_Impact00.skin
 7738588;Spells/FX_MidnightOrbs_AreaTrigger00.skin
 7738592;Spells/12FX_TheGearhold_Noctinaxx_ResonatingScreech_Precast00.skin
 7742173;Spells/12FX_TheWorldcore_EchoofArchaedas_ForgingStrike_Cast.m2
@@ -39015,7 +39017,11 @@
 7976355;SPELLS/footprint_horse_holy02_lod03.skin
 7976742;SPELLS/DOODADS/10FX_Custom_Shadow_Ring0209-00.anim
 7976743;SPELLS/DOODADS/10FX_Custom_Shadow_Ring0210-00.anim
+8023122;Spells/12FX_MothFluffyMount_DismountSmoke.m2
+8023123;Spells/12FX_MothFluffyMount_ButterflyOrb.m2
+8024248;Spells/12FX_MothFluffyMount_ButterflyOrb00.skin
 8024252;Spells/GlowBalls.blp
+8024253;Spells/12FX_MothFluffyMount_DismountSmoke00.skin
 8025912;Spells/Doodads/FX_MinibossDoorLockedFX_Aura.m2
 8025929;Spells/Doodads/waterdrops_256x256_2.blp
 8025930;Spells/Doodads/11FX_Poison_Bubble_05.blp

@@ -166402,7 +166402,9 @@
 7460556;Interface/ICONS/INV_Misc_2H_GardenRake_B_01.blp
 7461352;Interface/Store/ShopBundles1125YearOfAzeroth2025.BLP
 7461488;Interface/Store/ShopBundles551YearofAzeroth2025.BLP
+7462214;INTERFACE/shop/model-scene-actor-shadow-blob.m2
 7462551;INTERFACE/shop/shop-drop-shadow-TGA.blp
+7462552;INTERFACE/shop/model-scene-actor-shadow-blob00.skin
 7463452;Interface/ICONS/INV_Glaive_1H_RaidMidnight_D_01.blp
 7464100;Interface/EncounterJournal/UI-EJ-BOSS-ChiefCorewrightKasreth.blp
 7464101;Interface/EncounterJournal/UI-EJ-BOSS-CorewardenNysarra.blp
@@ -174764,6 +174766,8 @@
 8115846;Interface/WorldMap/TheCoiledIsle/TheCoiledIsle97.blp
 8115847;Interface/WorldMap/TheCoiledIsle/TheCoiledIsle98.blp
 8115848;Interface/WorldMap/TheCoiledIsle/TheCoiledIsle99.blp
+8116297;Interface/Housing/HousingCopyPasteMultiselectFX.blp
+8116299;Interface/Housing/HousingCopyPasteMultiselectFXMask.blp
 8116691;Interface/Spellbook/SpellbookElementsc60.BLP
 8116696;Interface/Spellbook/SpellbookBackgroundPageLeftc60.blp
 8116698;Interface/Spellbook/SpellbookBackgroundPageRightc60.blp
@@ -176572,6 +176576,8 @@
 8282808;Interface/Calendar/Holidays/Calendar_TaleboundEnd.blp
 8282809;Interface/Calendar/Holidays/Calendar_TaleboundOngoing.blp
 8282810;Interface/Calendar/Holidays/Calendar_TaleboundStart.blp
+8283072;Interface/Housing/HousingDashboardLandingPage2x.blp
+8283074;Interface/Housing/HousingDashboardLandingPage.blp
 8283591;Interface/ICONS/INV_Shoulder_Cloth_RaidMageWorldsoul_D_01.blp
 8283592;Interface/ICONS/INV_Belt_Cloth_RaidMageWorldsoul_D_01.blp
 8283593;Interface/ICONS/INV_Boot_Cloth_RaidMageWorldsoul_D_01.blp
@@ -178099,6 +178105,10 @@
 8529190;Interface/AddOns/Blizzard_NewPlayerExperience/Mainline/Blizzard_TutorialData.lua
 8529191;Interface/AddOns/Blizzard_NewPlayerExperience/Mainline/Blizzard_TutorialKeyboardMouseFrame.xml
 8529192;Interface/AddOns/Blizzard_TutorialManager/Camelot/Blizzard_TutorialManagerOverrides.lua
+8530946;Interface/Cursor/UIGrabbingHandMultiselectAddCursor2x.blp
+8530948;Interface/Cursor/UIGrabbingHandMultiselectRemoveCursor2x.blp
+8530958;Interface/Cursor/UIHoldingHandMultiselectAddCursor2x.blp
+8530965;Interface/Cursor/UIHoldingHandMultiselectRemoveCursor2x.blp
 8531288;Interface/ICONS/INV_StegodonPrimalMount_Blue.blp
 8531387;Interface/Glues/LOADINGSCREENS/Expansion11/Main/Loadscreen_CalibrationChamber.blp
 8531508;Interface/Buttons/TalkToMe_Listen.m2
@@ -178629,8 +178639,13 @@
 8716405;Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrameCallbacks.lua
 8716406;Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrameOutbound.lua
 8716407;Interface/AddOns/Blizzard_SharedXML/Camelot/InterfaceUtilOverrides.lua
+8716431;Interface/Minimap/Override_Art/Map_3051/Map30_42.blp
+8716432;interface/Minimap/Override_Art/Map_3051/Map30_43.blp
+8716433;interface/Minimap/Override_Art/Map_3051/Map31_42.blp
+8716434;Interface/Minimap/Override_Art/Map_3051/Map31_43.blp
 8717400;Interface/AddOns/Blizzard_Log/Blizzard_Log.toc
 8717401;Interface/AddOns/Blizzard_Log/Blizzard_Log.lua
+8724937;Interface/Minimap/Override_Art/Map_3051/Map31_43_Custom.blp
 8725433;Interface/AddOns/Blizzard_Settings_Shared/Controls/DropdownWithButtonControl.lua
 8725434;Interface/AddOns/Blizzard_Settings_Shared/Controls/DropdownWithButtonControl.xml
 8726464;Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputBindingNameMarkup.lua

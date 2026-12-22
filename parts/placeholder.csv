@@ -88,8 +88,6 @@
 1578493;World/WMO/autogen-names/unknown/20786_1578493.blp
 1578494;World/WMO/autogen-names/unknown/20786_1578494.blp
 1578957;world/wmo/zuldazar/orc/8or_pvp_warsongbg_main01_1578957.blp
-1663864;tileset/unused/1663864_1024.blp
-1663865;tileset/unused/1663864_1024_s.blp
 1729394;item/texturecomponents/armlowertexture/1729394_al_u.blp
 1730233;sound/character/Nightborne__female/vo_Nightborne__female_FLIRT_1730233.ogg
 1733396;Sound/Spell/CorruptedBlood_travelend_oneshot_1733396.ogg
@@ -177681,8 +177679,6 @@
 7324707;Item/ObjectComponents/collections/belt_mail_raidevokermidnight_d_01_7324707.blp
 7324744;World/Expansion11/Doodads/PlayerHousing/12PH_NightElf_Door01_7324744.blp
 7324745;World/Expansion11/Doodads/PlayerHousing/12PH_NightElf_Door01_7324745.blp
-7326491;Creature/NetherWingPet/NetherWingPet_7326491.blp
-7326494;Creature/NetherWingPet/NetherWingPet_7326494.blp
 7326499;Creature/NetherWingPet/NetherWingPet_7326499.blp
 7326518;World/Expansion11/Doodads/PlayerHousing/12PH_Orc_Throne01_7326518.blp
 7326519;World/Expansion11/Doodads/PlayerHousing/12PH_Orc_Throne01_7326519.blp
@@ -199798,9 +199794,6 @@
 7713102;Sound/Creature/Grand_Magister_Rommath/VO_1207_Grand_Magister_Rommath_7713102.ogg
 7713105;Sound/Creature/Magister_Umbric/VO_1207_Magister_Umbric_7713105.ogg
 7713108;Sound/Creature/Grand_Magister_Rommath/VO_1207_Grand_Magister_Rommath_7713108.ogg
-7713112;item/texturecomponents/leguppertexture/tabard_lordaeronc60_b_01_lu_u_7713112.blp
-7713113;item/texturecomponents/torsolowertexture/idi733810_tl_u_7713113.blp
-7713114;item/texturecomponents/torsouppertexture/idi733810_tu_u_7713114.blp
 7713115;Sound/Creature/Grand_Magister_Rommath/VO_1207_Grand_Magister_Rommath_7713115.ogg
 7713118;Sound/Creature/Fiery_Image_of_Aedh_Firebeard/VO_1207_Fiery_Image_of_Aedh_Firebeard_7713118.ogg
 7713121;Sound/Creature/Fiery_Image_of_Aedh_Firebeard/VO_1207_Fiery_Image_of_Aedh_Firebeard_7713121.ogg
@@ -201494,7 +201487,6 @@
 7736227;World/Expansion11/Doodads/PlayerHousing/12ph_shop_spring_cherryblossom_rockgarden01_7736227.blp
 7736333;World/Expansion11/Doodads/Fungarian/12FN_Fungarian_Structure_Door01_7736333.blp
 7736345;World/WMO/Expansion12/Titan/13TI_Titan_PillarSquareBottom03_7736345.blp
-7736414;models/spells/unk_exp11_7736414/7736414.m2
 7736492;World/Expansion11/Doodads/Titan/12TI_Titan_Conduit4Way01_7736492.blp
 7736495;World/Expansion11/Doodads/Titan/12TI_Titan_Conduit4Way01_7736495.blp
 7736496;World/Expansion11/Doodads/Titan/12TI_Titan_Conduit4Way01_7736496.blp
@@ -201570,7 +201562,6 @@
 7737964;Item/ObjectComponents/weapon/polearm_2h_bloodelfdefense_c_01_7737964.blp
 7737965;Item/Objectcomponents/Weapon/Glaive_1h_QuestBloodelf_b_01_Boss_7737965.blp
 7738300;models/spells/unk_exp11_7736414/7736414_7738300.blp
-7738307;models/spells/unk_exp11_7736414/773641400.skin
 7738308;models/unknown/unk_exp11_7736414/7736414_lod01.skin
 7738310;models/unknown/unk_exp11_7736414/7736414_lod02.skin
 7738312;models/unknown/unk_exp11_7736414/7736414_lod03.skin
@@ -230361,6 +230352,9 @@
 8468609;models/unknown/unk_exp11_8270241/8270241_lod03.skin
 8468719;models/unknown/unk_exp11_7205468/7205468_8468719.blp
 8468721;models/unknown/unk_exp11_7205468/7205468_lod03.skin
+8468765;Shaders/Compute/dx_5_0/unknown_8468765_particulatec-shadowrt.bls
+8468766;Shaders/Compute/dx_6_0/unknown_8468766_particulatec-shadowrt.bls
+8468769;Shaders/Compute/mtl_1_1/unknown_8468769_particulatec-shadowrt.bls
 8468861;Item/ObjectComponents/collections/belt_leather_raidmonkworldsoul_d_01_8468861.blp
 8468867;Item/ObjectComponents/collections/belt_leather_raidmonkworldsoul_d_01_8468867.blp
 8468902;item/objectcomponents/collections/Leather_RaidMonkWorldsoul_D_01_Be_m_8468902.blp
@@ -232043,6 +232037,9 @@
 8519732;models/unktextures/7FX_AlphaMask_Glow_8519732.blp
 8519750;models/world/unk_exp00_8519645/851964500.skin
 8519771;models/unknown/unk_exp00_8519643/851964300.skin
+8519778;Shaders/Compute/dx_5_0/unknown_8519778_cmaa2_p-fogde.bls
+8519779;Shaders/Compute/dx_6_0/unknown_8519779_cmaa2_p-fogde.bls
+8519782;Shaders/Compute/mtl_1_1/unknown_8519782_cmaa2_p-fogde.bls
 8519907;World/Generic/NightElf/Passive Doodads/Lanterns/NightelfLantern01_8519907.blp
 8519924;Housing/Thumbnails/8519362_8519924.blp
 8519926;Housing/Thumbnails/8519363_8519926.blp
@@ -234883,6 +234880,9 @@
 8582823;Housing/Icons/INV_7DB_Drogbar_MarketStall03_8582823.blp
 8582825;Housing/Icons/INV_10mp_spitroast01_8582825.blp
 8582828;Housing/Icons/INV_12FX_ArcantinaPortal01_8582828.blp
+8583384;Shaders/Compute/dx_5_0/unknown_8583384_VolumeFogC-VolumeFogG.bls
+8583385;Shaders/Compute/dx_6_0/unknown_8583385_VolumeFogC-VolumeFogG.bls
+8583388;Shaders/Compute/mtl_1_1/unknown_8583388_VolumeFogC-VolumeFogG.bls
 8583389;World/Minimaps/WMO/autogen-names/winterspring/21137_005_00_00.blp
 8583391;World/Minimaps/WMO/autogen-names/winterspring/21137_006_00_00.blp
 8583553;models/unknown/unk_exp00_8583553/8583553.m2
@@ -235750,6 +235750,9 @@
 8631072;Item/ObjectComponents/shoulder/shoulder_armor_filigreed_d_01_l_8631072.blp
 8631073;Item/ObjectComponents/collections/chest_armor_filigreed_d_01_Be_m_8631073.blp
 8631074;Item/ObjectComponents/head/helm_armor_filigreed_d_01_Be_m_8631074.blp
+8631862;Shaders/Compute/dx_5_0/unknown_8631862_cmaa2_p-fogde.bls
+8631863;Shaders/Compute/dx_6_0/unknown_8631863_cmaa2_p-fogde.bls
+8631866;Shaders/Compute/mtl_1_1/unknown_8631866_cmaa2_p-fogde.bls
 8631994;Interface/Icons/Unknown_8631994.blp
 8631996;Interface/Icons/Unknown_8631996.blp
 8631997;Interface/Icons/Unknown_8631997.blp
@@ -236015,6 +236018,15 @@
 8645404;Housing/Icons/INV_8643895_8645404.blp
 8647362;Interface/Icons/Unknown_8647362.blp
 8647363;Interface/Icons/Unknown_8647363.blp
+8647743;Shaders/Compute/dx_5_0/unknown_8647743_simplec-test.bls
+8647744;Shaders/Compute/dx_6_0/unknown_8647744_simplec-test.bls
+8647747;Shaders/Compute/mtl_1_1/unknown_8647747_simplec-test.bls
+8647748;Shaders/Compute/dx_5_0/unknown_8647748_simplec-test.bls
+8647749;Shaders/Compute/dx_6_0/unknown_8647749_simplec-test.bls
+8647752;Shaders/Compute/mtl_1_1/unknown_8647752_simplec-test.bls
+8647753;Shaders/Compute/dx_5_0/unknown_8647753_simplec-test.bls
+8647754;Shaders/Compute/dx_6_0/unknown_8647754_simplec-test.bls
+8647757;Shaders/Compute/mtl_1_1/unknown_8647757_simplec-test.bls
 8647987;models/creature/unk_exp11_8647987/8647987.m2
 8648083;models/unknown/unk_exp11_8648083/8648083.m2
 8648099;models/unktextures/White8x8_8648099.blp
