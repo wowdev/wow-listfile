@@ -121,15 +121,6 @@
 1804852;sound/doodad/go_7ng_naga_cannon_oneshot_1804852.ogg
 1804853;sound/doodad/go_7ng_naga_cannon_oneshot_1804853.ogg
 1817033;item/texturecomponents/armlowertexture/collections_armor_kultirasnpccivilian_c_01_1817033_al_u.blp
-1838453;Sound/Spell/RingingBell_aurastart_loop_1838453.ogg
-1838454;Sound/Spell/RingingBell_aurastart_loop_1838454.ogg
-1838455;Sound/Spell/RingingBell_aurastart_loop_1838455.ogg
-1838456;Sound/Spell/RingingBell_aurastart_loop_1838456.ogg
-1838457;Sound/Spell/RingingBell_aurastart_loop_1838457.ogg
-1838473;sound/ambience/zoneambience/amb_longshore_day_1838473.ogg
-1838474;sound/ambience/zoneambience/amb_longshore_day_1838474.ogg
-1838475;sound/ambience/zoneambience/amb_longshore_day_1838475.ogg
-1838476;sound/ambience/zoneambience/amb_longshore_day_1838476.ogg
 1855028;models/unktextures/8tr_zandalari_colorpalette_1855028.blp
 1880889;Sound/Spell/HurlKyrianHammer_impact_oneshot_1880889.ogg
 1880890;sound/doodad/go_9du_skycity_bell_grand01_oneshot_1880890.ogg
@@ -590,7 +581,6 @@
 2431861;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Cave06_2431861.blp
 2431862;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Cave01_2431862.blp
 2432017;world/generic/pvp/warsonggulch/8wsg_orc_log01_0_2432017.blp
-2432034;world/generic/pvp/warsonggulch/8wsg_orc_slab01_0_2432034.blp
 2432643;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_HouseSmall01_2432643.blp
 2433196;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_LargeBuilding01_2433196.blp
 2433197;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_LargeBuilding01_2433197.blp
@@ -210714,7 +210704,6 @@
 7902996;models/world/unk_exp11_7902966/7902966_lod01.skin
 7902997;models/world/unk_exp11_7902966/7902966_lod02.skin
 7902998;models/world/unk_exp11_7902966/7902966_lod03.skin
-7903034;models/spells/unk_exp11_7902963/7902963_7903034.blp
 7903039;models/spells/unk_exp11_7902963/7902963_7903039.blp
 7903055;models/spells/unk_exp11_7902965/7902965_7903055.blp
 7903154;World/WMO/Expansion11/Orc/12OR_Orc_Community_Market03_7903154.blp
@@ -226675,6 +226664,9 @@
 8266691;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Couch01_8266691.blp
 8266692;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Couch01_DyeColorMap_8266692.blp
 8266693;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Couch01_DyeInfluenceMap_8266693.blp
+8267049;Sound/Creature/Image_of_Astalor_Bloodsworn/VO_122_Image_of_Astalor_Bloodsworn_8267049.ogg
+8267055;Sound/Creature/Image_of_Astalor_Bloodsworn/VO_122_Image_of_Astalor_Bloodsworn_8267055.ogg
+8267061;Sound/Creature/Image_of_Astalor_Bloodsworn/VO_122_Image_of_Astalor_Bloodsworn_8267061.ogg
 8267074;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Chandelier01_8267074.blp
 8267076;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Chandelier01_DyeColorMap_8267076.blp
 8267079;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Grimtide_Chandelier01_DyeInfluenceMap_8267079.blp
