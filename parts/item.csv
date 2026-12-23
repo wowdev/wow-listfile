@@ -173011,6 +173011,8 @@
 3089601;item/objectcomponents/weapon/hand_1h_ardenweald_d_01.m2
 3089602;item/objectcomponents/weapon/offhand_1h_bastion_d_01.m2
 3089605;item/objectcomponents/weapon/ember_chunky_blankmorerotation_A.blp
+3089606;Item/ObjectComponents/Weapon/7FX_AlphaMask_Glow.blp
+3089607;Item/ObjectComponents/Weapon/Fire_FlameLicks_DissolveFBs_Blend.blp
 3089608;item/objectcomponents/weapon/offhand_1h_bastion_d_0100.skin
 3089609;item/objectcomponents/weapon/hand_1h_ardenweald_d_01_Black.blp
 3089610;item/objectcomponents/weapon/hand_1h_ardenweald_d_01_Blue.blp
@@ -184737,6 +184739,7 @@
 3396281;item/objectcomponents/head/helm_plate_oribosdungeon_c_01_dw_f00.skin
 3396282;item/objectcomponents/head/helm_plate_oribosdungeon_c_01_ta_m00.skin
 3396283;item/objectcomponents/head/helm_plate_oribosdungeon_c_01_ta_f00.skin
+3405460;Item/ObjectComponents/Weapon/7FX_EnergyScroll_Fire_A.blp
 3405476;item/objectcomponents/weapon/t_vfx_border62.blp
 3405479;item/objectcomponents/weapon/smoke_loose_02_256_blend_contrast.blp
 3405482;item/objectcomponents/weapon/wispymagic_vert_azeritemist_blue_128_greyrotate_blend.blp
@@ -208704,7 +208707,7 @@
 4381281;item/objectcomponents/weapon/offhand_1h_ysera_d_01_lod01.skin
 4381283;item/objectcomponents/weapon/offhand_1h_ysera_d_01_lod02.skin
 4381285;item/objectcomponents/weapon/offhand_1h_ysera_d_01_lod03.skin
-4381810;item/misc_1h_jewelerschisel_a_01/misc_1h_jewelerschisel_a_01.m2
+4381810;Item/ObjectComponents/Weapon/misc_1h_jewelerschisel_a_01.m2
 4381811;item/objectcomponents/head/helm_armor_jewelersspecs_b_01_be_m.m2
 4381812;item/objectcomponents/head/helm_armor_jewelersspecs_b_01_be_f.m2
 4381815;item/objectcomponents/head/helm_armor_jewelersspecs_b_01_dr_m.m2
@@ -213519,6 +213522,7 @@
 4523270;item/objectcomponents/collections/mail_raidhunterprimalist_d_01_chest_za_f_lod01.skin
 4523271;item/objectcomponents/collections/mail_raidhunterprimalist_d_01_chest_za_f_lod02.skin
 4523272;item/objectcomponents/collections/mail_raidhunterprimalist_d_01_chest_za_f_lod03.skin
+4524230;Item/ObjectComponents/Weapon/7FX_FB_WhispyExplosion01_Blurred.blp
 4524231;item/objectcomponents/weapon/misc_1h_enchantingrod_b_0100.skin
 4524232;item/objectcomponents/weapon/misc_1h_enchantingrod_b_01_lod01.skin
 4524233;item/objectcomponents/weapon/misc_1h_enchantingrod_b_01_lod02.skin
@@ -214019,6 +214023,7 @@
 4532024;item/objectcomponents/shoulder/shoulder_plate_raiddeathknightprimalist_d_01_r.m2
 4532025;item/objectcomponents/collections/belt_plate_raiddeathknightprimalist_d_01.m2
 4532134;item/objectcomponents/head/dragonarmorspec.blp
+4532135;Item/ObjectComponents/Head/7FX_FB_WhispyExplosion01_Blurred.blp
 4532136;item/objectcomponents/head/helm_plate_raiddeathknightprimalist_d_01_be_f00.skin
 4532137;item/objectcomponents/head/helm_plate_raiddeathknightprimalist_d_01_be_f_lod01.skin
 4532138;item/objectcomponents/head/helm_plate_raiddeathknightprimalist_d_01_be_f_lod02.skin
@@ -214153,6 +214158,7 @@
 4532336;item/objectcomponents/head/helm_plate_raiddeathknightprimalist_d_01_za_m_lod03.skin
 4532339;item/objectcomponents/weapon/staff_2h_titan_c_01.m2
 4532396;item/objectcomponents/shoulder/dragonarmorspec.blp
+4532403;Item/ObjectComponents/shoulder/7FX_FB_WhispyExplosion01_Blurred.blp
 4532407;item/objectcomponents/shoulder/shoulder_plate_raiddeathknightprimalist_d_01_l00.skin
 4532409;item/objectcomponents/shoulder/shoulder_plate_raiddeathknightprimalist_d_01_l_lod01.skin
 4532414;item/objectcomponents/shoulder/shoulder_plate_raiddeathknightprimalist_d_01_l_lod02.skin
@@ -218073,7 +218079,7 @@
 4571491;item/objectcomponents/cape/cape_special_tuskarr_b_02.m2
 4571492;item/objectcomponents/cape/cape_special_tuskarr_b_03.m2
 4571515;item/objectcomponents/weapon/staff_2h_broodkeeper_d_01.blp
-4571516;items/dragonflight_todo/4546272/10FX_BlueDragonRune_Strip.blp
+4571516;Item/ObjectComponents/Head/10FX_BlueDragonRune_Strip.blp
 4571517;item/objectcomponents/head/helm_cloth_sindragosa_d_01_dr_m00.skin
 4571518;item/objectcomponents/head/helm_cloth_sindragosa_d_01_dr_m_lod01.skin
 4571519;item/objectcomponents/head/helm_cloth_sindragosa_d_01_dr_m_lod02.skin
@@ -234038,7 +234044,7 @@
 5046293;item/objectcomponents/head/helm_plate_legiondungeon_c_03_hum_lod01.skin
 5046295;item/objectcomponents/head/helm_plate_legiondungeon_c_03_hum_lod02.skin
 5046296;item/objectcomponents/head/helm_plate_legiondungeon_c_03_hum_lod03.skin
-5047285;item/objectcomponents/collections/hand_1h_evokerlegendary_d_01.m2
+5047285;Item/ObjectComponents/Weapon/hand_1h_evokerlegendary_d_01.m2
 5048901;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_be_f_lod01.skin
 5048902;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_be_f_lod02.skin
 5048903;item/objectcomponents/head/helm_leather_raidmonkdragon_d_01_be_f_lod03.skin
@@ -235250,10 +235256,10 @@
 5095656;item/objectcomponents/collections/chest_plate_raiddeathknightdragon_d_01_za_f_lod01.skin
 5095659;item/objectcomponents/collections/chest_plate_raiddeathknightdragon_d_01_za_f_lod02.skin
 5095662;item/objectcomponents/collections/chest_plate_raiddeathknightdragon_d_01_za_f_lod03.skin
-5098438;item/objectcomponents/collections/hand_1h_evokerlegendary_d_0100.skin
-5098439;item/objectcomponents/collections/hand_1h_evokerlegendary_d_01_lod01.skin
-5098440;item/objectcomponents/collections/hand_1h_evokerlegendary_d_01_lod02.skin
-5098441;item/objectcomponents/collections/hand_1h_evokerlegendary_d_01_lod03.skin
+5098438;Item/ObjectComponents/Weapon/hand_1h_evokerlegendary_d_0100.skin
+5098439;Item/ObjectComponents/Weapon/hand_1h_evokerlegendary_d_01_lod01.skin
+5098440;Item/ObjectComponents/Weapon/hand_1h_evokerlegendary_d_01_lod02.skin
+5098441;Item/ObjectComponents/Weapon/hand_1h_evokerlegendary_d_01_lod03.skin
 5098456;item/objectcomponents/weapon/wand_1h_draenordungeon_c_01_lod01.skin
 5098458;item/objectcomponents/weapon/wand_1h_draenordungeon_c_01_lod02.skin
 5098459;item/objectcomponents/weapon/wand_1h_draenordungeon_c_01_lod03.skin
@@ -236146,7 +236152,7 @@
 5149793;item/objectcomponents/collections/belt_armor_civilianadventurer_b_01_lod01.skin
 5149794;item/objectcomponents/collections/belt_armor_civilianadventurer_b_01_lod02.skin
 5149795;item/objectcomponents/collections/belt_armor_civilianadventurer_b_01_lod03.skin
-5150354;item/objectcomponents/collections/crown_01_Ni_f.m2
+5150354;Item/ObjectComponents/Head/head_crown_01_Ni_f.m2
 5150392;item/objectcomponents/waist/buckle_cloth_raidmagedragon_d_01_FrostMythic.blp
 5150919;item/objectcomponents/shield/shield_1h_emeralddreamoutdoor_d_0100.skin
 5150923;item/objectcomponents/shield/shield_1h_emeralddreamoutdoor_d_01_lod01.skin
@@ -236310,10 +236316,10 @@
 5152148;item/objectcomponents/head/helm_circlet_firelands_d_01_dt_m_lod01.skin
 5152149;item/objectcomponents/head/helm_circlet_firelands_d_01_dt_m_lod02.skin
 5152151;item/objectcomponents/head/helm_circlet_firelands_d_01_dt_m_lod03.skin
-5152265;item/objectcomponents/collections/crown_01_Ni_f00.skin
-5152269;item/objectcomponents/collections/crown_01_Ni_f_lod01.skin
-5152273;item/objectcomponents/collections/crown_01_Ni_f_lod02.skin
-5152277;item/objectcomponents/collections/crown_01_Ni_f_lod03.skin
+5152265;Item/ObjectComponents/Head/head_crown_01_Ni_f00.skin
+5152269;Item/ObjectComponents/Head/head_crown_01_Ni_f_lod01.skin
+5152273;Item/ObjectComponents/Head/head_crown_01_Ni_f_lod02.skin
+5152277;Item/ObjectComponents/Head/head_crown_01_Ni_f_lod03.skin
 5152880;item/objectcomponents/weapon/axe_1h_emeralddreamraid_d_0100.skin
 5152882;item/objectcomponents/weapon/axe_1h_emeralddreamraid_d_01_lod01.skin
 5152884;item/objectcomponents/weapon/axe_1h_emeralddreamraid_d_01_lod02.skin
@@ -328470,7 +328476,7 @@
 7712003;Item/ObjectComponents/cape/cape_special_camping_d_01_green_lod03.skin
 7712004;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_l.m2
 7712005;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_r.m2
-7712027;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_r/7FX_SnowChunks02_Blur.blp
+7712027;Item/ObjectComponents/Shoulder/7FX_SnowChunks02_Blur.blp
 7712028;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_r00.skin
 7712029;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_r_lod01.skin
 7712030;Item/ObjectComponents/shoulder/shoulder_armor_spring_d_01_r_lod02.skin
@@ -342582,6 +342588,7 @@
 8147928;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Red.blp
 8147929;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Silver.blp
 8147930;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_Yellow.blp
+8147963;item/objectcomponents/shield/7FX_FB_WhispyExplosion01_Blurred.blp
 8147964;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_0100.skin
 8147965;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_lod01.skin
 8147966;item/objectcomponents/shield/Shield_1H_RaidWorldsoul_D_01_lod02.skin

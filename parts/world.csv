@@ -177777,8 +177777,6 @@
 3089543;world/expansion08/doodads/valkyr/grey_04.blp
 3089603;world/expansion07/doodads/gnome/8gn_gnome_chestattachment.blp
 3089604;world/expansion07/doodads/gnome/8gn_gnome_chestattachment00.skin
-3089606;World/Expansion10/Doodads/Arathor/7FX_AlphaMask_Glow.blp
-3089607;World/Expansion10/Doodads/Arathor/Fire_FlameLicks_DissolveFBs_Blend.blp
 3089646;world/expansion08/doodads/ardenweald/7fx_arcane_starfield_purple.blp
 3089647;world/expansion08/doodads/ardenweald/9ard_nebulacloud_b0100.skin
 3089929;world/expansion08/doodads/maldraxxus/9mal_bonerock_c04.m2
@@ -183891,7 +183889,6 @@
 3396453;world/expansion08/doodads/fairy/9fa_fae_basket1000.skin
 3396457;world/expansion08/doodads/fairy/9fa_fae_basket0900.skin
 3403220;world/expansion08/doodads/vampire/9vm_vampire_statue0300.skin
-3405460;World/Expansion10/Doodads/Arathor/7FX_EnergyScroll_Fire_A.blp
 3405501;world/expansion08/doodads/maw/9mw_domination_floorspike0100.skin
 3405541;world/expansion08/doodads/dungeon/9du_vampire_raid_door01.m2
 3405768;world/expansion08/doodads/dungeon/9du_vampire_raid_door0100.skin
@@ -230554,12 +230551,17 @@
 4640841;World/MapTextures/2567/2567_28_15_n.blp
 4640844;World/MapTextures/2567/2567_28_16_n.blp
 4640849;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04.m2
+4640850;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01.m2
 4640852;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource0400.skin
 4640854;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod01.skin
 4640856;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod02.skin
 4640858;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod03.skin
 4640861;World/Expansion09/Doodads/Tuskarr/Water_Caustic_BlendadD4.blp
 4640862;world/expansion09/doodads/tuskarr/8fx_water_scroll_alpha2.blp
+4640864;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy0100.skin
+4640865;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01_lod01.skin
+4640866;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01_lod02.skin
+4640867;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01_lod03.skin
 4640932;World/Expansion09/Doodads/Dragon/10DG_Dragon_Anvil02.m2
 4641224;World/Expansion09/Doodads/Dragon/GREY_03.blp
 4641225;World/Expansion09/Doodads/Dragon/10DG_Dragon_ArcaneBase0100.skin
@@ -246855,9 +246857,11 @@
 5143690;World/Expansion11/Doodads/delete_me.blp
 5143692;World/Expansion10/Doodads/Arathor/ember_chunky_blankmorerotation_A.blp
 5143697;World/Expansion10/Doodads/Arathor/Smoke_Puffy_Mask_BlendAdd.blp
+5143699;World/Expansion10/Doodads/Arathor/7FX_EnergyScroll_Fire_A.blp
 5143700;World/Expansion10/Doodads/Arathor/Smoke_Wispy_Mask_Blend.blp
 5143702;World/Expansion10/Doodads/Arathor/Cloud_WispySoft_Mod4x.blp
 5143704;World/Expansion10/Doodads/Arathor/Cloud_PuffySofter_Mod4x.blp
+5143706;World/Expansion10/Doodads/Arathor/7FX_AlphaMask_Glow.blp
 5143779;World/Expansion10/Doodads/Arathor/11AT_Arathor_Brazier01.m2
 5143780;World/Expansion10/Doodads/Arathor/11AT_Arathor_Brazier02.m2
 5143781;World/Expansion10/Doodads/Earthen/11EA_Earthen_Fortification01.m2
@@ -250727,6 +250731,7 @@
 5215160;World/Expansion10/Doodads/Arathor/11AT_Arathor_Candle02_lod01.skin
 5215162;World/Expansion10/Doodads/Arathor/11AT_Arathor_Candle02_lod02.skin
 5215164;World/Expansion10/Doodads/Arathor/11AT_Arathor_Candle02_lod03.skin
+5215169;World/Expansion10/Doodads/Arathor/Fire_FlameLicks_DissolveFBs_Blend.blp
 5215171;World/Expansion10/Doodads/Arathor/Smoke_Generic_PaintyMask01_Blend.blp
 5215173;World/Expansion10/Doodads/Arathor/8FX_ExplosionSmoke_A.blp
 5215175;World/Expansion10/Doodads/Arathor/11AT_Arathor_Torch0100.skin
