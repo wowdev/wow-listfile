@@ -308626,6 +308626,8 @@
 7879319;world/expansion07/doodads/desertzone/8des_fossilgiantsnakeskull_c02_lod03.skin
 7881333;World/Expansion11/Doodads/WorldCore/12COR_Ordered_CrystalCube_Blue_A02.m2
 7881801;World/Expansion11/Doodads/WorldCore/12COR_Ordered_CrystalCube_Blue_A0200.skin
+7889095;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe01.m2
+7889097;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02.m2
 7889249;World/Expansion11/Doodads/WorldCore/12COR_Ordered_CrystalCube_Blue_A03.m2
 7889259;World/Expansion11/Doodads/WorldCore/12COR_Ordered_CrystalCube_Blue_A0300.skin
 7889444;World/Expansion12/Doodads/Titan/Alpha_Gradient_Texture.blp
@@ -308633,7 +308635,15 @@
 7894667;World/Expansion11/Doodads/Snakoid/wispymagic_vert_azeritemist_blue_128_greyrotate_solid.blp
 7894669;World/Expansion11/Doodads/Snakoid/7FX_EnergyScroll_Desat01Bright_NoAlpha.blp
 7894679;World/Expansion11/Doodads/Snakoid/smoke_loose_02_256_blend_contrast.blp
+7894732;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe0200.skin
+7894733;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_lod01.skin
+7894735;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_lod02.skin
+7894737;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_lod03.skin
 7894763;World/LiquidFlow/Azeroth/Azeroth_34_32.blp
+7894965;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe0100.skin
+7894969;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe01_lod01.skin
+7894973;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe01_lod02.skin
+7894977;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe01_lod03.skin
 7894981;World/LiquidFlow/2991/2991_28_25.blp
 7894982;World/LiquidFlow/2991/2991_28_26.blp
 7894983;World/LiquidFlow/2991/2991_28_27.blp
