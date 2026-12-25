@@ -135833,7 +135833,9 @@
 2132398;world/expansion07/doodads/8xp_gnome_azeritedetectormap01.blp
 2132399;world/expansion07/doodads/8xp_gnome_azeritedetectormap02.blp
 2132400;world/expansion07/doodads/8xp_gnome_azeritedetectormap03.blp
+2132401;World/Expansion07/Doodads/FX_FlipBook_Lightning03.blp
 2132402;world/expansion07/doodads/7fx_alphamask_glow_blue.blp
+2132403;World/Expansion07/Doodads/Sha_Cloud_Blue.blp
 2132405;world/expansion07/doodads/7fx_alphamask_glow_redargus.blp
 2132406;world/expansion07/doodads/cloud_puffysofter_highmountain.blp
 2132407;world/expansion07/doodads/8xp_gnome_azeritedetector0100.skin
@@ -151700,6 +151702,8 @@
 2367502;world/expansion07/doodads/dungeon/doodads/8gn_gnome_barrelmap02.blp
 2367507;world/expansion07/doodads/dungeon/doodads/8du_mechagonstump_b0200.skin
 2367509;world/expansion07/doodads/dungeon/doodads/8du_mechagonstump_b0100.skin
+2367514;World/Environment/Doodad/8.0/General/WMO/Textures/8XP_Oceanicicles_03.blp
+2367515;World/Environment/Doodad/8.0/General/WMO/Textures/8XP_Oceanicicles_01.blp
 2367537;World/MapTextures/RingOfValorScenario/RingOfValorScenario_40_27.blp
 2367538;World/MapTextures/RingOfValorScenario/RingOfValorScenario_40_27_n.blp
 2367539;World/MapTextures/RingOfValorScenario/RingOfValorScenario_41_27.blp
@@ -230559,6 +230563,7 @@
 4640858;World/Expansion09/Doodads/Titan/10TI_Titan_LightSource04_lod03.skin
 4640861;World/Expansion09/Doodads/Tuskarr/Water_Caustic_BlendadD4.blp
 4640862;world/expansion09/doodads/tuskarr/8fx_water_scroll_alpha2.blp
+4640863;World/Expansion09/Doodads/Tuskarr/8FX_Water_Scroll_AlphaDissolve02.blp
 4640864;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy0100.skin
 4640865;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01_lod01.skin
 4640866;World/Expansion09/Doodads/Tuskarr/10TS_Tuskarr_Boat01_Toy01_lod02.skin

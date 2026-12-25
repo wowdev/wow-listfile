@@ -178120,6 +178120,8 @@
 8535169;Interface/Gamepad/UIUnitFramePlayerOnPartyHealthMask2xc60.blp
 8538921;Interface/Glues/Common/Glues-Wow-ForeverLogo-FreeTrial_zhcn.blp
 8538922;Interface/Glues/Common/Glues-Wow-ForeverLogo-FreeTrial_zhtw.blp
+8539403;Interface/Journeys/JourneysFrameEncountersButtonPvP2x.blp
+8539405;Interface/Journey/JourneysFrameEncountersButtonPvP.blp
 8539471;Interface/AddOns/Blizzard_GlueParent/Camelot/GlueParentUtil.lua
 8539472;Interface/AddOns/Blizzard_GlueParent/Mainline/GlueParentUtil.lua
 8539473;Interface/AddOns/Blizzard_GlueXML/Camelot/AccountReactivateOverrides.lua

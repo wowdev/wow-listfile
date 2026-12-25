@@ -43998,12 +43998,14 @@
 2165648;creature/corehoundsmall/7fx_energyscroll_fire_stylized.blp
 2165649;creature/corehoundsmall/fire_bright_mod2x_a.blp
 2165650;creature/corehoundsmall/bubble_soft_distortion.blp
+2165651;Creature/CorehoundSmall/8FX_Drips_02.blp
 2165652;creature/corehoundsmall/7fx_alphamask_liquid_puddle.blp
 2165655;creature/darkirondwarfcorehound/7fx_fire_puff_white_v2.blp
 2165656;creature/darkirondwarfcorehound/7fx_energyscroll_fire_stylized.blp
 2165657;creature/darkirondwarfcorehound/fire_bright_mod2x_a.blp
 2165658;creature/darkirondwarfcorehound/bubble_soft_distortion.blp
 2165659;creature/darkirondwarfcorehound/ember_offset_streak_fire2.blp
+2165660;Creature/DarkIronDwarfCoreHound/8FX_Drips_02.blp
 2165661;creature/darkirondwarfcorehound/7fx_alphamask_liquid_puddle.blp
 2165662;creature/darkirondwarfcorehound/7fx_smoketile_fire_a2.blp
 2166239;creature/forsakendreadguard_f/deathknighteyeglow.blp
@@ -73745,6 +73747,7 @@
 6025345;Creature/IGC_Jaina2/IGC_Jaina21452-05.anim
 6025347;Creature/IGC_Jaina2/IGC_Jaina21452-06.anim
 6025479;Creature/RidingPhoenix2/Gray8x8.blp
+6025480;Creature/RidingPhoenix2/8FX_Glow_Dot_Irregular_Gold.blp
 6025481;Creature/RidingPhoenix2/White8x8.blp
 6025499;Creature/RidingPhoenix/Gray8x8.blp
 6025501;Creature/RidingPhoenix/White8x8.blp
@@ -74533,6 +74536,7 @@
 6157033;creature/GoblinTrike01_HD/GoblinTrike01_HD_lod02.skin
 6157034;creature/GoblinTrike01_HD/GoblinTrike01_HD_lod03.skin
 6157078;Creature/DarkPhoenix/Gray8x8.blp
+6157079;Creature/DarkPhoenix/8FX_Glow_Dot_Irregular_Gold.blp
 6157080;Creature/DarkPhoenix/White8x8.blp
 6157081;Creature/DarkPhoenix/PlasmaPartiBaseGlow2_Mask.blp
 6157082;Creature/DarkPhoenix/Ribbon_Test1_Blur_02.blp
@@ -80051,6 +80055,7 @@
 7267464;Creature/SnapLizard/SnapLizard0096-00.anim
 7267467;Creature/SnapLizard/SnapLizard0097-00.anim
 7267468;Creature/SnapLizard/SnapLizard0098-00.anim
+7272623;Creature/LunarHorsePet/8FX_Fireworks_Flares_Bits_Red.blp
 7272624;Creature/LunarHorsePet/grey50percentsquare16x16.blp
 7272625;Creature/LunarHorsePet/Smoke_Generic_PaintyMask01_Blend.blp
 7272626;Creature/LunarHorsePet/8FX_ExplosionSmoke_A.blp
@@ -84627,6 +84632,7 @@
 8024258;Creature/MothFluffyMount/Beam_Frost_01_scrolling.blp
 8024259;Creature/MothFluffyMount/Flare1_TC_Holy2Tone.blp
 8024261;Creature/MothFluffyMount/8FX_Bit_Glow_03.blp
+8024263;Creature/MothFluffyMount/7VS_Butterfly_01_White.blp
 8024265;Creature/MothFluffyMount/7FX_AlphaMask_Glow_Blend.blp
 8027268;Creature/FlyingSerpentMount/FlyingSerpentMount_Saddle_Black.blp
 8027269;Creature/FlyingSerpentMount/FlyingSerpentMount_Black.blp
@@ -85086,6 +85092,7 @@
 8203476;Creature/CrabTuskarrMount/7FX_Alphamask_Glow_GreenBlue_01.blp
 8203477;Creature/CrabTuskarrMount/12GFX_WaterBubble_Flip.blp
 8203478;Creature/CrabTuskarrMount/10FX_Blue_Fresnel_Blend.blp
+8203479;Creature/CrabTuskarrMount/10FX_Generic_Water_Drip_01.blp
 8203480;Creature/CrabTuskarrMount/Smoke_PaintyLoose_00.blp
 8203481;Creature/CrabTuskarrMount/11FX_Poison_Bubble_05.blp
 8203482;Creature/CrabTuskarrMount/Glass_Beveled_Distortion_Grainy.blp
