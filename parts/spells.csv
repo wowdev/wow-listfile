@@ -21512,6 +21512,7 @@
 2198708;spells/8fx_drustvar_witch_portal_billboarded_lod01.skin
 2198709;spells/8fx_drustvar_witch_portal_billboarded_lod02.skin
 2198710;spells/8fx_drustvar_witch_portal_billboarded_lod03.skin
+2199089;Spells/8FX_EnergyTile_HardGrayGreen_A.blp
 2199369;spells/8fx_voldun_sethrak_falloff_player_state_lightning.m2
 2199371;spells/8fx_voldun_sethrak_falloff_player_state_lightning00.skin
 2199374;spells/electric_liquid_cyan_a_slide.blp
@@ -21946,6 +21947,7 @@
 2433145;spells/7fx_wind_rift_double_thick_glow.blp
 2445749;spells/8fx_generic_necromancy_beamemitter.m2
 2445752;spells/8fx_generic_necromancy_beamemitter00.skin
+2445796;Spells/8FX_ArcaneNecroBright_A.blp
 2445892;spells/tigerloa_small.blp
 2445901;spells/7fx_energyscroll_paladin_v_bright_thick.blp
 2445950;spells/7fx_energyscroll_paladin_v_darkdesat.blp
@@ -22068,6 +22070,7 @@
 2469019;spells/8fx_vaultguardian_crush_rightimpact00.skin
 2469219;spells/8fx_ground_crack_semicircle_b.blp
 2469220;Spells/8FX_Alphamask_WavyHalf_Vert.blp
+2469222;Spells/WispyMagic_DarkEarth_V2.blp
 2469223;spells/smoke_thickest_mod.blp
 2470362;spells/8fx_fire_toon_a.blp
 2470363;SPELLS/Fire_SmokeFire_YellowRedDesat_AlphaLift.blp
@@ -22131,6 +22134,7 @@
 2480164;spells/8fx_zuldazarraid_monk_flankingstrikes_spiritplane_lod02.skin
 2480168;Spells/8FX_Monk_WallRune.blp
 2480169;Spells/8FX_Monk_WallRune_Center.blp
+2480170;Spells/8FX_Monk_WallRune_Scroller.blp
 2480171;Spells/8FX_LongThin_Horizontal.blp
 2480172;Spells/8FX_Plane_Glow_Bright.blp
 2480173;spells/8fx_zuldazarraid_monkmage_combowall00.skin
@@ -23487,6 +23491,7 @@
 3061978;Spells/8fx_generic_shadow_missile00.skin
 3061981;SPELLS/8fx_generic_shadow_casthand00.skin
 3062148;Spells/8FX_ShadowRibbons_Blura.blp
+3062150;Spells/WispyMagic_ShadowBlur_ALift.blp
 3062155;SPELLS/7FX_Snow_ThickWhite.blp
 3062157;SPELLS/8fx_generic_shadow_impacthigh00.skin
 3062393;Spells/9fx_generic_aether_bastion_precasthand.m2
@@ -35131,6 +35136,7 @@
 5927963;spells/FX_HouseofCards_Impact.m2
 5927964;Spells/FX_SoulSweep_Precast.m2
 5927966;spells/11FX_UndermineRaid_MugZee_MoltenGoldKnuckles_Precast.m2
+5927980;Spells/8FX_Fire_Toon_BW_Contrast03_Blur.blp
 5927983;Spells/11GFX_Holy_Scrolling_LightStreams_GreyScale.blp
 5927984;spells/11GFX_Holy_Precast_Base00.skin
 5927985;Spells/11GFX_Holy_Precast_Base_lod01.skin
@@ -35211,6 +35217,7 @@
 6006565;spells/CFX_Priest_EntropicRift_AreaTrigger_lod01.skin
 6006566;spells/CFX_Priest_EntropicRift_AreaTrigger_lod02.skin
 6006567;spells/CFX_Priest_EntropicRift_AreaTrigger_lod03.skin
+6006715;Spells/11FX_Arcane_EnergyStars_Blend_A.blp
 6006758;Spells/1FX_ManaforgeOmega_ForgeweaverAraz_ArcaneSiphon_Missile00.skin
 6008976;Spells/7FX_Alphamask_Glow_01_Blue.blp
 6008977;spells/CFX_Paladin_BlindingLight_Aura00.skin
@@ -35744,6 +35751,7 @@
 6310605;Spells/11FX_Arcane_Smoke_Energy.blp
 6310606;Spells/11FX_Arcane_Star_Core_A_Blue.blp
 6310608;Spells/11FX_Arcane_Rune_Circle_05.blp
+6310609;Spells/11FX_Arcane_Purple_WindTile_A.blp
 6310610;spells/FX_CrowdDivider_Precast00.skin
 6310611;spells/FX_CrowdDivider_Precast_lod01.skin
 6310612;spells/FX_CrowdDivider_Precast_lod02.skin
