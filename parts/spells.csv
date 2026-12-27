@@ -19100,6 +19100,8 @@
 1889839;spells/8fx_toldagor_korgus_massiveblast_cast00.skin
 1890056;spells/7fx_ribbon_movement_white.blp
 1890078;spells/7fx_energybeamhoritiled_red.blp
+1890526;Spells/RibbonBlur1_OnTarget.blp
+1890531;Spells/RibbonBlur1_OnCaster.blp
 1890619;spells/8fx_toldagor_korgus_heartstoppervenom_impact.m2
 1890621;spells/8fx_toldagor_korgus_heartstoppervenom_impact00.skin
 1890706;spells/8fx_toldagor_korgus_azeriteammo_incendiary_state.m2
@@ -19241,6 +19243,8 @@
 1936767;spells/muzzle_flare.blp
 1936771;spells/verticalgradient_caustic_03.blp
 1936779;spells/clouds01_purple_offset_256_thicka.blp
+1936952;Spells/Beam_Pulsing_WarlockDrainLife.blp
+1936954;Spells/Beam_Warlock_DrainLifeBase.blp
 1939049;spells/7af_priest_bigtome.blp
 1939052;spells/orbreflect_prison.blp
 1940755;spells/8fx_voldun_sethrak_beamemitter.m2
@@ -19711,6 +19715,7 @@
 2037252;spells/targetarea_blood_grayscale.blp
 2037596;spells/8fx_ringthick_a.blp
 2037598;spells/clouds01_discpriest_brightblue256_alphafull.blp
+2037631;Spells/Beam_Cthun_Gradient_A.blp
 2046957;spells/8fx_discboss_roilingdeceit_precast.m2
 2046959;spells/8fx_discboss_roilingdeceit_precast00.skin
 2053765;spells/8fx_chimera_cone_precast.m2
@@ -19968,6 +19973,7 @@
 2109158;spells/8fx_azerite_generic_directionalimpactup_base00.skin
 2109181;spells/clouds01_flesh_alphafull.blp
 2109192;spells/ribbon_magic_01_sharpblendfade.blp
+2109202;Spells/FB_Generic_Sparkle_Blue_BA.blp
 2109292;spells/8fx_bloodgod_sanguineorb_state.m2
 2109296;spells/8fx_bloodgod_sanguineorb_state00.skin
 2109357;spells/8fx_speckledwarp_swirl_a.blp
@@ -20115,6 +20121,8 @@
 2126417;spells/cinematics_donotuse.blp
 2126418;spells/cinematicsalpha_donotuse.blp
 2126786;spells/cloud_pyroclastic_fel_warlock_lessnoise.blp
+2126804;Spells/Wispymagic_Hori_VoidDouble_128.blp
+2126805;spells/7FX_Desat_Ghostly_CyanDouble.blp
 2126806;spells/urn_mist_flipped_warlock_void.blp
 2126808;spells/urn_mist_flipped_warlock_shadow.blp
 2126809;SPELLS/7FX_EnergyBeam_Desat_256.blp
@@ -20480,7 +20488,9 @@
 2175352;spells/cfx_warlock_genericportalshadow_petsummon_world00.skin
 2175444;spells/urn_mist_flipped_warlock_redshadow.blp
 2175446;spells/7FX_Arcane_Starfield_RedBlight.blp
-2175452;spells/cfx_warlock_summoningstone01_portaledge.blp
+2175448;Spells/cfx_warlock_summoningstone01_horntexture.blp
+2175450;Spells/cfx_warlock_summoningstone01_chainglow01.blp
+2175452;Spells/cfx_warlock_summoningstone01_portaledge.blp
 2175455;spells/caustic_medfreq2_blend_highcontrast_grey.blp
 2175456;spells/cfx_warlock_summoningstone0100.skin
 2175565;spells/8fx_voldun_sethrak_electrifiedscales.m2
@@ -22648,6 +22658,7 @@
 2817386;spells/8fx_alphamask_void_circle.blp
 2817389;spells/8fx_shrineraid_uunat_obliviontear_areatrigger00.skin
 2817408;spells/8fx_beam_red.blp
+2817409;spells/8FX_AlphaMask_BeamBaseFlair.blp
 2817410;spells/8fx_alphamask_void_edge.blp
 2817411;spells/8fx_void_noise.blp
 2817412;spells/8fx_shrineraid_uunat_piercinggaze_beam00.skin
@@ -22748,6 +22759,7 @@
 2833952;SPELLS/8fx_generic_spark_ambient_welder.m2
 2833953;SPELLS/8fx_generic_spark_ambient_small_nocollision.m2
 2833954;spells/8fx_generic_oil_ambient_puddle.m2
+2833969;spells/VJ_LightShaft_Scroll2.blp
 2833971;spells/8hu_kultiras_orangebird_map02.blp
 2833977;spells/8fx_mechagon_hologramprojector_noimage00.skin
 2833978;spells/8fx_mechagon_lightning_threefourths_pulse00.skin
@@ -23492,6 +23504,7 @@
 3061981;SPELLS/8fx_generic_shadow_casthand00.skin
 3062148;Spells/8FX_ShadowRibbons_Blura.blp
 3062150;Spells/WispyMagic_ShadowBlur_ALift.blp
+3062151;Spells/8FX_SphereMap_ShadowBright.blp
 3062155;SPELLS/7FX_Snow_ThickWhite.blp
 3062157;SPELLS/8fx_generic_shadow_impacthigh00.skin
 3062393;Spells/9fx_generic_aether_bastion_precasthand.m2
@@ -28153,6 +28166,7 @@
 4393296;spells/CFX_Evoker_Recall_Cast_lod01.skin
 4393297;spells/CFX_Evoker_Recall_Cast_lod02.skin
 4393298;spells/CFX_Evoker_Recall_Cast_lod03.skin
+4393299;Spells/10FX_Generic_Water_Drip_01.blp
 4393300;spells/FX_WaterBolt_Precast00.skin
 4393301;spells/FX_WaterBolt_Precast_lod01.skin
 4393302;spells/FX_WaterBolt_Precast_lod02.skin
@@ -28803,6 +28817,7 @@
 4500302;spells/10FX_AzureVault_Azureblade_UnstableMagic_TravelE_lod03.skin
 4500305;spells/10FX_AzureVault_Azureblade_UnstableMagic_TravelE0100.skin
 4500313;spells/Water_Caustic_BlendadD4.blp
+4500314;spells/8FX_Water_Scroll_AlphaDissolve02.blp
 4500330;spells/CFX_Evoker_Stasis_Aura.m2
 4500501;spells/CFX_Evoker_Echo_Impact.m2
 4500503;spells/CFX_Evoker_Echo_Impact00.skin
@@ -34523,6 +34538,7 @@
 5757661;spells/FX_TeleportAwakeningMachine_Impact_lod01.skin
 5757663;spells/FX_TeleportAwakeningMachine_Impact_lod02.skin
 5757665;spells/FX_TeleportAwakeningMachine_Impact_lod03.skin
+5757678;Spells/8MagePortalDif.blp
 5757684;Spells/10FX_Spell5500.skin
 5757685;Spells/10FX_Spell55_lod01.skin
 5757686;Spells/10FX_Spell55_lod02.skin
@@ -34643,6 +34659,7 @@
 5790077;spells/CFX_Priest_Premonition_Aura_lod01.skin
 5790078;spells/CFX_Priest_Premonition_Aura_lod02.skin
 5790079;spells/CFX_Priest_Premonition_Aura_lod03.skin
+5790080;Spells/8FX_Glow_Dot_Irregular_Gold.blp
 5790081;spells/CFX_Priest_Premonition_Aura0200.skin
 5790082;spells/CFX_Priest_Premonition_Aura02_lod01.skin
 5790083;spells/CFX_Priest_Premonition_Aura02_lod02.skin

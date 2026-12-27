@@ -48911,6 +48911,7 @@
 2564538;creature/kezancrowdpummeler_gallywix/8FX_AlphaMask_BubbleShockwave.blp
 2564540;creature/kezancrowdpummeler_gallywix/7fx_arcane_wisps_blank.blp
 2564542;creature/kezancrowdpummeler_gallywix/8FX_Basic_Spark_GrayScale.blp
+2564544;creature/kezancrowdpummeler_gallywix/Spark_Bounce_01.blp
 2564595;creature/deepseafish/deepseafish.m2
 2564611;creature/deepseafish/deepseafish_black.blp
 2564612;creature/deepseafish/deepseafish_green.blp
@@ -49915,6 +49916,7 @@
 2903843;creature/hunterkillership/7fx_smoketile_fire_ahard.blp
 2903844;creature/hunterkillership/7fx_wavey_mask_horizontal.blp
 2903846;creature/hunterkillership/AlphaMask_VerticalGradient.blp
+2903847;creature/hunterkillership/Spark_Bounce_01.blp
 2903848;creature/hunterkillership/8FX_Arc_FlowerRing_Full.blp
 2903849;creature/hunterkillership/lightning_large_01.blp
 2903850;creature/hunterkillership/soft_flare_.blp
@@ -49931,6 +49933,7 @@
 2903866;creature/encrypted16/8fx_cloud_gradient.blp
 2903867;creature/encrypted16/soft_flare_.blp
 2903868;creature/encrypted16/8FX_Basic_Spark_Sheet.blp
+2903870;creature/encrypted16/Spark_Bounce_01.blp
 2903873;creature/encrypted16/8fx_hard_flash_broken.blp
 2903876;creature/encrypted16/White8x8.blp
 2903878;creature/encrypted16/ring_distortion.blp
@@ -52581,9 +52584,11 @@
 3154969;creature/facelessgeneralnzoth/fb_shadoweataway_void1_ba.blp
 3154970;creature/facelessgeneralnzoth/clouds01_discpriest_bluepurple_alphalift.blp
 3154971;creature/facelessgeneralnzoth/genericglow2_64.blp
+3154972;creature/facelessgeneralnzoth/Wispymagic_Hori_VoidDouble_128.blp
 3154973;creature/facelessgeneralnzoth/facelessgeneralnzoth00.skin
 3154974;creature/facelessgeneralnzoth/facelessgeneralnzoth01.skin
 3154977;creature/facelessgeneralnzothtentacle/genericglow2_64.blp
+3154978;Creature/FacelessGeneralNZothTentacle/Wispymagic_Hori_VoidDouble_128.blp
 3154979;creature/facelessgeneralnzothtentacle/fb_shadoweataway_void1_ba.blp
 3154980;creature/facelessgeneralnzothtentacle/clouds01_discpriest_bluepurple_alphalift.blp
 3154981;creature/facelessgeneralnzothtentacle/facelessgeneralnzothtentacle00.skin
@@ -52605,6 +52610,7 @@
 3155388;creature/automatonlionmount2/automatonlionmount2_silver.blp
 3155408;creature/aspirantmale/aspirantmale1194-00.anim
 3155412;creature/voidetherealbosstentacle02/8FX_Alphamask_WavyHalf_Vert.blp
+3155413;creature/voidetherealbosstentacle02/Wispymagic_Hori_VoidDouble_128.blp
 3155414;creature/voidetherealbosstentacle02/voidetherealbosstentacle0200.skin
 3155463;creature/gargoyle2_female/gargoyle2_female.m2
 3155894;creature/gargoyle2_female/ArmorReflect_Rainbow.blp
@@ -63109,6 +63115,7 @@
 4501213;creature/rabbitmount/10FX_Generic_Water_Drops_02.blp
 4501217;creature/rabbitmount/White8x8.blp
 4501229;creature/rabbitmount/Smoke_PaintyLoose_00.blp
+4501231;creature/rabbitmount/10FX_Generic_Water_Drip_01.blp
 4501238;creature/raszagethboss/raszagethboss.m2
 4501242;creature/raszagethboss/ArmorReflect_Rainbow.blp
 4501250;creature/raszagethboss/raszagethboss0100-00.anim
@@ -64984,6 +64991,7 @@
 4721321;creature/rocketshredder9001/7fx_smoketile_fire_ahard.blp
 4721324;creature/rocketshredder9001/7fx_wavey_mask_horizontal.blp
 4721330;creature/rocketshredder9001/AlphaMask_VerticalGradient.blp
+4721333;creature/rocketshredder9001/Spark_Bounce_01.blp
 4721337;creature/rocketshredder9001/rocketshredder90010060-00.anim
 4721339;creature/rocketshredder9001/rocketshredder900100.skin
 4721340;creature/rocketshredder9001/rocketshredder9001_lod01.skin
@@ -73751,6 +73759,7 @@
 6025480;Creature/RidingPhoenix2/8FX_Glow_Dot_Irregular_Gold.blp
 6025481;Creature/RidingPhoenix2/White8x8.blp
 6025499;Creature/RidingPhoenix/Gray8x8.blp
+6025500;Creature/RidingPhoenix/8FX_Glow_Dot_Irregular_Gold.blp
 6025501;Creature/RidingPhoenix/White8x8.blp
 6025502;Creature/RidingPhoenix/PlasmaPartiBaseGlow2_Mask.blp
 6025503;Creature/RidingPhoenix/Ribbon_Test1_Blur_02.blp
@@ -85618,6 +85627,7 @@
 8518065;Creature/LunarGoatPet/9FX_Sand.blp
 8518069;Creature/LunarGoatPet/7FX_AlphaMask_Glow_Red01.blp
 8518071;Creature/LunarGoatPet/grey50percentsquare16x16.blp
+8518072;Creature/LunarGoatPet/8FX_Fireworks_Flares_Bits_Red.blp
 8518073;Creature/LunarGoatPet/FairyDust_2x2_A3_Red.blp
 8518074;Creature/LunarGoatPet/white_64.blp
 8518075;Creature/LunarGoatPet/Mage_RuneOfPower_Streak.blp

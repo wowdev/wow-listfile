@@ -127,10 +127,6 @@
 1880891;sound/doodad/go_9du_skycity_bell_grand01_oneshot_1880891.ogg
 1880892;sound/doodad/go_9du_skycity_bell_grand01_oneshot_1880892.ogg
 1890052;spells/cfx_warlock_handofguldan_impfelfirebolt_missile_4_1890052.blp
-1890526;spells/textures/spellchaineffect_5891_1890526.blp
-1890531;spells/textures/spellchaineffect_5892_1890531.blp
-1936952;spells/textures/spellchaineffect_5891_1936952.blp
-1936954;spells/textures/spellchaineffect_5888_1936954.blp
 1957650;spells/textures/textureblendset_638_1957650.blp
 1983598;spells/textures/spellchaineffect_6010_1983598.blp
 1983790;spells/textures/spellchaineffect_6013_1983790.blp
@@ -140,7 +136,6 @@
 2024181;Environments/ColorGrading/ColorGrading_8riv_sky1_2024181.blp
 2024182;Environments/ColorGrading/ColorGrading_8riv_sky2_2024182.blp
 2024183;Environments/ColorGrading/ColorGrading_8riv_sky3_2024183.blp
-2037631;spells/textures/spellchaineffect_6018_2037631.blp
 2062368;spells/textures/textureblendset_1989_2062368.blp
 2067104;spells/textures/textureblendset_602_2067104.blp
 2113595;spells/textures/textureblendset_767_2113595.blp
@@ -156,8 +151,6 @@
 2126784;Spells/11FX_WarlockCircle01_2126784.blp
 2126785;spells/cfx_warlock_genericportalfel_petsummon_world_7_2126785.blp
 2126803;spells/cfx_warlock_genericportalvoid_world_10_2126803.blp
-2126804;Spells/11FX_VoidInfusion01_2126804.blp
-2126805;spells/cfx_warlock_genericportalvoid_petsummon_world_9_2126805.blp
 2126812;World/Expansion10/Doodads/11XP_VoidMaterialize01_2126812.blp
 2126813;spells/cfx_warlock_genericportalvoid_world_6_2126813.blp
 2126814;spells/cfx_warlock_genericportalshadow_notbillboarded_ground_3_2126814.blp
@@ -242,8 +235,6 @@
 2175439;spells/cfx_warlock_summoningstone01_0_2175439.blp
 2175441;spells/cfx_warlock_summoningstone01_1_2175441.blp
 2175442;world/expansion08/doodads/fx/9fx_rl_annihilation_state_revendreth_2175442.blp
-2175448;spells/cfx_warlock_summoningstone01_5_2175448.blp
-2175450;spells/cfx_warlock_summoningstone01_7_2175450.blp
 2175500;sound/creature/horse2ardenwealdmount/horse2ardenwealdmount_impact_oneshot_2175500.ogg
 2175696;spells/cfx_hunter_harpoon_impactchest_10_2175696.blp
 2175704;world/expansion07/doodads/nazjatar/8nzj_largekelp_b01_0_2175704.blp
@@ -470,7 +461,6 @@
 2373498;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2373498.blp
 2385635;world/expansion07/doodads/ashenvale/8ash_tree_a02_0_2385635.blp
 2386683;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2386683.blp
-2387276;world/expansion07/doodads/stormwind/8sw_stormwind_mageportal_0_2387276.blp
 2388007;spells/8fx_world_sunwell_necromancy_0_2388007.blp
 2388168;spells/8fx_generic_necromancy_novahigh_base_8_2388168.blp
 2388183;tileset/unused/2388183_512.blp
@@ -501,7 +491,6 @@
 2394387;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Cave01_2394387.blp
 2394391;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2394391.blp
 2394392;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2394392.blp
-2394714;world/expansion07/doodads/dalaran/8dl_dalaran_mageportal_0_2394714.blp
 2394740;tileset/unused/2394740_512.blp
 2394741;tileset/unused/2394740_512_h.blp
 2394742;tileset/unused/2394740_512_s.blp
@@ -604,7 +593,6 @@
 2438862;World/Expansion07/Doodads/NightElf/8ne_nazjatar_glassrubble01_0_2438862.blp
 2438953;World/Expansion07/Doodads/NightElf/8ne_nazjatar_pillar01_0_2438953.blp
 2439409;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Cave01_2439409.blp
-2439526;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable02_3_2439526.blp
 2439528;world/expansion07/doodads/dungeon/doodads/8du_mechagon_mainvaultdoor01_11_2439528.blp
 2439529;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcable02_5_2439529.blp
 2440651;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Boulder23_2440651.blp
@@ -862,7 +850,6 @@
 2564481;world/expansion08/doodads/castlezone/9cas_wildcedar_2564481.blp
 2564482;world/expansion08/doodads/castlezone/9cas_wildcedar_2564482.blp
 2564485;spells/textures/textureblendset_823_2564485.blp
-2564544;creature/kezancrowdpummeler_gallywix/kezancrowdpummeler_gallywix_18_2564544.blp
 2564597;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2564597.blp
 2564598;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2564598.blp
 2564756;world/expansion08/doodads/castlezone/9cas_deathtree_b01_2564756.blp
@@ -1114,7 +1101,6 @@
 2734969;world/expansion07/doodads/naga/8ng_nazjatar_fishskeletonbones_small01_0_2734969.blp
 2734993;world/expansion07/doodads/gnome/8gn_gnome_battery01_0_2734993.blp
 2734994;world/expansion07/doodads/gnome/8gn_gnome_battery02_2_2734994.blp
-2734998;world/expansion07/doodads/gnome/8gn_gnome_battery02_5_2734998.blp
 2735090;models/unktextures/T_VFX_FLARE05_2735090.blp
 2735091;models/unktextures/T_VFX_FIRE05_B_2735091.blp
 2735092;models/unktextures/T_VFX_FIRE01_A64_2735092.blp
@@ -1184,7 +1170,6 @@
 2744404;models/unktextures/Smoke_04_2744404.blp
 2744738;item/objectcomponents/weapon/misc_1h_mechagonbattery_blue_a_01_0_2744738.blp
 2744739;item/objectcomponents/weapon/misc_1h_mechagonbattery_blue_a_01_2_2744739.blp
-2744745;item/objectcomponents/weapon/misc_2h_mechagnomefishingpole_b_01_5_2744745.blp
 2745972;world/expansion07/doodads/jinyu/8jn_deepjinyu_barrel01_large_0_2745972.blp
 2746229;world/expansion07/doodads/naga/8ng_nazjatar_hanglight01_0_2746229.blp
 2746824;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hologramprojector02_5_2746824.blp
@@ -1277,7 +1262,6 @@
 2816757;models/unktextures/shockwavewater_shaman_2816757.blp
 2816951;world/expansion08/doodads/babylonzone/9pln_featherbush_red_b01_2816951.blp
 2817407;spells/8fx_shrineraid_uunat_piercinggaze_beam_2817407.blp
-2817409;spells/8fx_shrineraid_uunat_piercinggaze_beam_2817409.blp
 2817846;world/expansion08/doodads/babylonzone/9pln_duckweed_a01_2817846.blp
 2818019;spells/8fx_herald_crushinggrasp_cast_ground_2818019.blp
 2819385;world/expansion07/doodads/naga/8ng_nazjatar_slavefence01_2_2819385.blp
@@ -1401,7 +1385,6 @@
 2833930;models/unktextures/7fx_arcane_wisps_voidrich_2833930.blp
 2833956;world/expansion07/doodads/naga/8ng_nazjatar_bowl01_0_2833956.blp
 2833968;spells/8fx_mechagon_hologramprojector_noimage_1_2833968.blp
-2833969;spells/8fx_mechagon_hologramprojector_noimage_2_2833969.blp
 2833973;spells/8fx_mechagon_hologramprojector_noimage_5_2833973.blp
 2833976;spells/8fx_mechagon_hologramprojector_noimage_8_2833976.blp
 2834041;world/expansion07/doodads/dungeon/doodads/8du_mechagon_robodogpoodad01_0_2834041.blp
@@ -1428,7 +1411,6 @@
 2835400;world/expansion07/doodads/human/8hu_human_bookshelf_2835400.blp
 2835401;world/expansion07/doodads/human/8hu_human_bookshelf_2835401.blp
 2835421;Spells/8fx_mechagon_kujo_trashcube_10_2835421.blp
-2835672;world/expansion07/doodads/dungeon/doodads/8du_mechagon_mainvaultdoor01_17_2835672.blp
 2835746;World/WMO/Expansion07/8XP_HearthstoneTavern_2835746.blp
 2835753;world/expansion07/doodads/dungeon/doodads/8du_mechagon_arenabomb01_1_2835753.blp
 2835757;World/WMO/Expansion08/Vampire/9VM_Vampire_CryptDungeon01_2835757.blp
@@ -1466,6 +1448,7 @@
 2839339;models/unktextures/holydust_blendadd_2839339.blp
 2839343;models/unktextures/holydust_ba_2839343.blp
 2839476;world/expansion08/doodads/valkyr/9vl_valkyr_inviscollision01_2839476.blp
+2839527;models/unktextures/Spark_Bounce_01_2839527.blp
 2839529;models/unktextures/8fx_precast_smoke_2839529.blp
 2839530;models/unktextures/7fx_energyscroll_desat_2839530.blp
 2839532;world/expansion07/doodads/gnome/8gn_mechagonreaver_magnet_10_2839532.blp
@@ -2894,7 +2877,6 @@
 2888620;World/WMO/Expansion08/BabylonZone/9VL_Valkyr_CovenantSanctum01_2888620.blp
 2892998;creature/ashvanemonstrosity2/ashvanemonstrosity2_9_2892998.blp
 2901411;world/expansion07/doodads/gnome/8gn_gnome_hologramprojector02_1_2901411.blp
-2901412;world/expansion07/doodads/gnome/8gn_gnome_hologramprojector02_2_2901412.blp
 2901413;world/expansion07/doodads/gnome/8gn_gnome_hologramprojector02_3_2901413.blp
 2901414;world/expansion07/doodads/gnome/8gn_gnome_hologramprojector02_5_2901414.blp
 2901415;world/expansion07/doodads/gnome/8gn_gnome_hologramprojector02_8_2901415.blp
@@ -3061,9 +3043,7 @@
 2903622;world/expansion07/doodads/naga/8ng_nazjatar_curb01_cap_0_2903622.blp
 2903770;world/expansion07/doodads/dungeon/doodads/8du_mechagon_hangingcablecoupler01_0_2903770.blp
 2903845;creature/hunterkillership/hunterkillership_4_2903845.blp
-2903847;creature/hunterkillership/hunterkillership_6_2903847.blp
 2903855;creature/hunterkillership/hunterkillership_15_2903855.blp
-2903870;creature/encrypted16/encrypted16_2903870.blp
 2903882;creature/encrypted16/encrypted16_2903882.blp
 2903908;world/expansion07/doodads/fx/8fx_nazjatar_ambient_lightray01_small_1_2903908.blp
 2903912;world/expansion07/doodads/fx/8fx_nazjatar_ambient_lightray01_small_2_2903912.blp
@@ -5908,7 +5888,6 @@
 2990570;world/maps/2232/2990570.unk
 2990572;world/maps/2232/2990572.unk
 2990660;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_0_2990660.blp
-2990662;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_2_2990662.blp
 2990663;world/expansion07/doodads/fx/8FX_Azshara_PiercingGaze_3_2990663.blp
 2990675;Spells/FX_ArcaneSlash_Cast_2990675.blp
 2990698;SPELLS/8fx_nazjatarraid_ashvane_cuttingcoral_2990698.blp
@@ -6775,7 +6754,6 @@
 3050297;world/expansion08/doodads/vampire/9vm_vampire_3050297.blp
 3050378;world/expansion08/doodads/necro/9nc_necro_tent01_3050378.blp
 3050379;world/expansion08/doodads/necro/9nc_necro_tent01_3050379.blp
-3050383;world/expansion08/doodads/necro/9nc_necro_crystal01_3050383.blp
 3050386;world/expansion08/doodads/necro/9nc_necro_portal_3050386.blp
 3051047;world/expansion08/doodads/valkyr/9vl_aspirants_centerpiece01_cloth_3051047.blp
 3051050;world/expansion08/doodads/valkyr/9vl_aspirants_lounge_largerug01_silver_3051050.blp
@@ -7342,7 +7320,6 @@
 3061972;Spells/10FX_LavaBlob01_3061972.blp
 3061982;World/WMO/Expansion08/Maldraxxus/9MAL_Maldraxxus_Bone01_3061982.blp
 3062147;World/WMO/Expansion08/Ardenweald/9ARD_Ardenweald_RootPlatform01_3062147.blp
-3062151;Spells/11FX_VoidImpact01_3062151.blp
 3062153;Spells/11FX_DarkJet02_3062153.blp
 3062158;creature/kyrianmaw/kyrianmaw_3062158.blp
 3062160;creature/kyrianmaw/kyrianmaw_3062160.blp
@@ -8072,8 +8049,6 @@
 3154930;world/expansion08/doodads/ardenweald/9ard_depleted_roots_small_3154930.blp
 3154931;world/expansion08/doodads/ardenweald/9ard_depleted_roots_small_3154931.blp
 3154951;world/expansion08/doodads/valkyr/9vl_valkyr_animacanister01_3154951.blp
-3154972;creature/facelessgeneralnzoth/facelessgeneralnzoth_3154972.blp
-3154978;Creature/FacelessGeneralNZothTentacle/FacelessGeneralNZothTentacle02_3154978.blp
 3155002;world/expansion08/doodads/vampire/9vm_vampire_3155002.blp
 3155007;world/expansion08/doodads/vampire/9vm_vampire_wallshelf01_3155007.blp
 3155011;world/expansion08/doodads/vampire/9vm_vampire_3155011.blp
@@ -8107,7 +8082,6 @@
 3155370;world/expansion07/doodads/titan/8ti_titan_heartchamberiris_3155370.blp
 3155378;item/objectcomponents/shield/shield_1h_bastion_d_01_3155378.blp
 3155398;World/WMO/Expansion08/Maldraxxus/9MAL_Maldraxxus_Entrance03_3155398.blp
-3155413;creature/voidetherealbosstentacle02/voidetherealbosstentacle02_3155413.blp
 3155428;World/WMO/Expansion08/Ardenweald/9ARD_Ardenweald_TreeBridge01_3155428.blp
 3155691;world/expansion07/doodads/blackempire/8bl_nzoth_tumour0_3155691.blp
 3155996;world/expansion08/doodads/valkyr/9vl_aspirants_obelisk01_3155996.blp
@@ -9070,7 +9044,6 @@
 3222058;item/objectcomponents/weapon/axe_2h_maldraxxus_d_01_3222058.blp
 3222237;world/expansion08/doodads/valkyr/9vl_valkyr_memory_centerpiece01_3222237.blp
 3222398;item/objectcomponents/cape/cape_special_maldraxxus_d_03_3222398.blp
-3222402;item/objectcomponents/cape/cape_special_maldraxxus_d_03_3222402.blp
 3222428;world/expansion08/doodads/fairy/9fa_fae_boat01_3222428.blp
 3222429;world/expansion08/doodads/fairy/9fa_fae_boat01_3222429.blp
 3225601;World/WMO/Expansion08/Oribos/9OB_Oribos_City_3225601.blp
@@ -17473,7 +17446,6 @@
 3566423;world/expansion08/doodads/maw/9mw_deadsoul_guillotine01_3566423.blp
 3566426;world/expansion08/doodads/maw/9mw_deadsoul_guillotine01_3566426.blp
 3566429;world/expansion08/doodads/maw/9mw_deadsoul_guillotine01_3566429.blp
-3566438;world/expansion08/doodads/maw/9mw_domination_guillotine02_3566438.blp
 3566523;World/WMO/Expansion08/Ardenweald/9ARD_Ardenweald_Wood18_3566523.blp
 3566530;world/expansion08/doodads/valkyr/9vl_valkyr_covenant_banner01_3566530.blp
 3566531;world/expansion08/doodads/valkyr/9vl_valkyr_covenant_banner01_3566531.blp
@@ -18782,7 +18754,6 @@
 3591375;world/expansion08/doodads/dungeon/9du_vampire_raid_gargoyle01_3591375.blp
 3591456;Sound/Emitters/11.0-Amb-MythicPlusPortalRoom-Flavor-MistsofTirnaScitheA_0_3591456.ogg
 3591513;world/expansion08/doodads/dungeon/9du_bwonsamdidungeon_glowpaint02_3591513.blp
-3591515;world/expansion08/doodads/dungeon/9du_bwonsamdidungeon_glowpaint02_3591515.blp
 3591520;creature/mawconstruct/mawconstruct_3591520.blp
 3591531;creature/mawconstruct/mawconstruct_3591531.blp
 3591571;World/WMO/Dungeon/TorghastRaid/9DU_TorghastRaid_GarroshScene01_3591571.blp
@@ -19391,7 +19362,6 @@
 3596224;world/expansion08/doodads/broker/9bo_brokers_cage_round_variant02_3596224.blp
 3596227;world/expansion08/doodads/broker/9bo_brokers_cage_round_variant01_3596227.blp
 3596230;world/expansion08/doodads/broker/9bo_brokers_cage_round_variant01_3596230.blp
-3596234;world/expansion08/doodads/broker/9bo_brokers_cage_round_variant01_3596234.blp
 3596236;world/expansion08/doodads/broker/9bo_brokers_cage_round_variant01_3596236.blp
 3596582;item/objectcomponents/shoulder/shoulder_mail_ardenweald_d_02_r_3596582.blp
 3597112;World/WMO/Dungeon/CastleNathriaRaid/9DU_CastleNathriaRaid_Main01_3597112.blp
@@ -19741,7 +19711,7 @@
 3603424;world/expansion08/doodads/maw/9maw_skyscene01_anima_3603424.blp
 3603433;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_warlord01_3603433.blp
 3603439;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_warlord01_3603439.blp
-3603442;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_warlord01_3603442.blp
+3603442;world/expansion08/doodads/dungeon/8FX_ArcaneNecroBright_A_3603442.blp
 3603450;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_lich01_3603450.blp
 3603454;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_lich01_3603454.blp
 3603459;world/expansion08/doodads/dungeon/9du_necroarena_dungeonrune_destroyed01_3603459.blp
@@ -45095,7 +45065,6 @@
 4393287;World/Expansion09/Doodads/Djaradin/10DJ_Djaradin_DragonSkull_Campfire01_4393287.blp
 4393288;World/Expansion09/Doodads/Djaradin/10DJ_Djaradin_DragonSkull_Campfire01_4393288.blp
 4393294;spells/CFX_Evoker_Recall_Cast_4393294.blp
-4393299;Spells/11FX_CirclingSmoke01_4393299.blp
 4393316;World/WMO/Expansion09/Volcanic/10CAN_ObsidianCitadel01_4393316.blp
 4393317;World/WMO/Expansion09/Volcanic/10CAN_ObsidianCitadel01_4393317.blp
 4393318;World/WMO/Expansion09/Volcanic/10CAN_ObsidianCitadel01_4393318.blp
@@ -46668,7 +46637,6 @@
 4500281;world/wmo/dungeon/LifePoolsDungeon/10DU_LifePoolsDungeon_4500281.blp
 4500282;world/wmo/dungeon/LifePoolsDungeon/10DU_LifePoolsDungeon_4500282.blp
 4500283;world/wmo/dungeon/LifePoolsDungeon/10DU_LifePoolsDungeon_4500283.blp
-4500314;spells/8fx_jaina_flagship_state_small_4500314.blp
 4500321;spells/textures/textureblendset_1163_4500321.blp
 4500333;World/Expansion09/Doodads/Centaur/10CT_Centaur_CookingPot04_4500333.blp
 4500347;World/Expansion09/Doodads/Centaur/10CT_Centaur_CookingPot05_4500347.blp
@@ -46716,7 +46684,6 @@
 4501223;creature/rabbitmount/rabbitmount_4501223.blp
 4501225;creature/rabbitmount/rabbitmount_4501225.blp
 4501227;creature/rabbitmount/rabbitmount_4501227.blp
-4501231;creature/rabbitmount/rabbitmount_4501231.blp
 4501240;creature/raszagethboss/raszagethboss_4501240.blp
 4501243;creature/raszagethboss/raszagethboss_4501243.blp
 4501244;creature/raszagethboss/raszagethboss_4501244.blp
@@ -65908,7 +65875,6 @@
 4720748;sound/creature/tuskarrchild/tuskarrchild_fidget_4720748.ogg
 4720750;sound/creature/tuskarrchild/tuskarrchild_fidget_4720750.ogg
 4721327;creature/rocketshredder9001/rocketshredder9001_4721327.blp
-4721333;creature/rocketshredder9001/rocketshredder9001_4721333.blp
 4721401;sound/creature/igc_sarkareth/igc_sarkareth_aggro_4721401.ogg
 4721408;sound/creature/igc_sarkareth/igc_sarkareth_aggro_4721408.ogg
 4721412;sound/creature/igc_sarkareth/igc_sarkareth_aggro_4721412.ogg
@@ -85358,8 +85324,6 @@
 5014192;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar25_5014192.blp
 5014206;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014206.blp
 5014210;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014210.blp
-5014213;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014213.blp
-5014214;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar24_5014214.blp
 5014221;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar28_5014221.blp
 5014222;World/Expansion09/Doodads/Dungeon/10DU_Aberrus_Jar28_5014222.blp
 5014253;item/objectcomponents/collections/collections_mail_raidhunterdragon_d_01_chest_5014253.blp
@@ -110847,7 +110811,6 @@
 5757675;Spells/10FX_Spell55_5757675.blp
 5757676;Spells/10FX_Spell55_5757676.blp
 5757677;Spells/FX_WellVisual_AreaTrigger_5757677.blp
-5757678;Spells/10FX_Spell55_5757678.blp
 5757679;Spells/10FX_Spell55_5757679.blp
 5757680;Spells/10FX_Spell55_5757680.blp
 5757681;Spells/10FX_Spell55_5757681.blp
@@ -111764,7 +111727,6 @@
 5788714;models/unktextures/ArmorReflect_Hard_5788714.blp
 5788718;World/Expansion10/Doodads/Earthen/11EA_Earthen_SconceCrystal03_5788718.blp
 5788719;World/Expansion10/Doodads/Earthen/11EA_Earthen_SconceCrystal03_5788719.blp
-5788720;World/Expansion10/Doodads/Earthen/11EA_Earthen_SconceCrystal03_5788720.blp
 5788725;World/Expansion10/Doodads/Earthen/11EA_Earthen_SconceCrystal03_5788725.blp
 5788741;world/expansion10/doodads/goblin/11go_goblin_painting02_5788741.blp
 5788768;world/expansion10/doodads/goblin/11go_goblin_blueprint01_5788768.blp
@@ -111854,7 +111816,6 @@
 5790073;Spells/FX_CorruptedDevastation_Aura_5790073.blp
 5790074;spells/CFX_Priest_Premonition_Aura_5790074.blp
 5790075;spells/CFX_Priest_Premonition_Aura_5790075.blp
-5790080;Spells/FX_CorruptedDevastation_Aura01_5790080.blp
 5790097;World/Expansion10/Doodads/Nerubian/11NB_Nerubian_Barrier01_5790097.blp
 5790098;World/WMO/Dungeon/KoboldCatacombs/11DU_KoboldCatacombs_Main01_5790098.blp
 5791106;World/Expansion11/Doodads/Troll/12TR_Amani_Ivy07_5791106.blp
@@ -115638,6 +115599,7 @@
 5912793;unkmaps/maptextures/5912793.blp
 5912901;models/unktextures/robospec_5912901.blp
 5912902;Creature/GoblinFlyingMachineBoss/GoblinFlyingMachineBoss_5912902.blp
+5912906;models/unktextures/Spark_Bounce_01_5912906.blp
 5913019;unkmaps/unk_exp10_5913019-5913023/5913019-5913023_36_29.adt
 5913020;unkmaps/unk_exp10_5913019-5913023/5913019-5913023_36_29_obj0.adt
 5913021;unkmaps/unk_exp10_5913019-5913023/5913019-5913023_36_29_obj1.adt
@@ -128744,7 +128706,6 @@
 6025395;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Pylon01_6025395.blp
 6025397;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Pylon02_6025397.blp
 6025474;models/unknown/unk_exp11_6018165/6018165_6025474.blp
-6025500;Creature/RidingPhoenix/RidingPhoenix_6025500.blp
 6025573;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025573.blp
 6025574;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025574.blp
 6025575;World/WMO/Expansion11/BloodElf/12BE_BloodElf_Tower01_6025575.blp
@@ -146092,7 +146053,7 @@
 6703409;Spells/11FX_ArcaneOrb01_6703409.blp
 6703410;Spells/11FX_ArcaneOrb01_6703410.blp
 6703411;Spells/11FX_ArcaneOrb01_6703411.blp
-6703412;Spells/11FX_ArcaneOrb01_6703412.blp
+6703412;Spells/11FX_Arcane_Purple_WindTile_A_6703412.blp
 6703413;Spells/11FX_ArcaneOrb01_6703413.blp
 6703414;Spells/11FX_ArcaneOrb01_6703414.blp
 6703415;Spells/FX_LensFlare_AreaTrigger_6703415.blp
@@ -156541,6 +156502,7 @@
 6870592;Spells/11FX_ArcanomatrixSieve_Aura01_6870592.blp
 6870593;Spells/11FX_ArcanomatrixSieve_Aura01_6870593.blp
 6870594;Spells/11FX_ArcanomatrixSieve_Aura01_6870594.blp
+6870595;models/unktextures/11FX_Arcane_EnergyStars_Blend_A_6870595.blp
 6870596;models/unktextures/7FX_RuneFire_Thicc_6870596.blp
 6870597;Spells/11FX_ArcanomatrixSieve_Aura01_6870597.blp
 6870598;Spells/11FX_ArcanomatrixSieve_Aura01_6870598.blp
@@ -208249,7 +208211,7 @@
 7850529;models/unknown/unk_exp11_7850529/7850529.m2
 7850530;models/unknown/unk_exp11_7850530/7850530.m2
 7850531;models/unknown/unk_exp11_7850531/7850531.m2
-7850603;Spells/FX_HelicalToxins_Aura04_7850603.blp
+7850603;Spells/WispyMagic_ShadowBlur_ALift_7850603.blp
 7850605;Spells/FX_HelicalToxins_Aura04_7850605.blp
 7850609;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Seaside_FirePit01_7850609.blp
 7850611;World/Expansion11/Doodads/PlayerHousing/12PH_Shop_Seaside_FirePit01_7850611.blp
@@ -209713,6 +209675,7 @@
 7877913;Creature/CauldronDrustvarMount/CauldronDrustvarMount_7877913.blp
 7877932;Creature/CauldronDrustvarMount/CauldronDrustvarMount_7877932.blp
 7877936;Creature/CauldronDrustvarMount/CauldronDrustvarMount_7877936.blp
+7877961;models/unktextures/SpringPandaMount_Footprint_7877961.blp
 7878417;World/Kalimdor/Kalidar/PassiveDoodads/OracleTree/OracleTreeBank_7878417.blp
 7878418;World/Kalimdor/Kalidar/PassiveDoodads/OracleTree/OracleTreeBank_7878418.blp
 7878419;World/Kalimdor/Kalidar/PassiveDoodads/OracleTree/OracleTreeBank_7878419.blp
@@ -210150,12 +210113,10 @@
 7894691;World/Expansion12/Doodads/Titan/13TI_Titan_Lighting_Hologram01_7894691.blp
 7894700;Housing/Icons/INV_12SN_Snakeoid_Lighting_Torch02_7894700.blp
 7894705;World/Expansion12/Doodads/Titan/13TI_Titan_Crafting_ToolRack02_7894705.blp
-7894711;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894711.blp
 7894713;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894713.blp
 7894715;World/Expansion11/Doodads/Dungeon/White8x8_7894715.blp
 7894717;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894717.blp
 7894719;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894719.blp
-7894721;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894721.blp
 7894723;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894723.blp
 7894725;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894725.blp
 7894727;World/Expansion11/Doodads/Dungeon/12DU_Ulatek_Special_Pipe02_7894727.blp
@@ -221100,7 +221061,7 @@
 8125109;models/unknown/unk_exp11_7135979/7135979_8125109.blp
 8125111;models/unknown/unk_exp11_7135979/7FX_AlphaMask_Glow.blp
 8125113;models/unknown/unk_exp11_7135979/gradient_01.blp
-8125115;models/unknown/unk_exp11_7135979/7135979_8125115.blp
+8125115;models/unknown/unk_exp11_7135979/8FX_ArcaneNecroBright_A.blp
 8125183;models/unknown/unk_exp11_7135980/7135980_8125183.blp
 8125184;models/unknown/unk_exp11_7135980/7135980_8125184.blp
 8125186;models/unknown/unk_exp11_7135980/7135980_8125186.blp
@@ -231185,7 +231146,6 @@
 8518067;Creature/LunarGoatPet/LunarGoatPet_8518067.blp
 8518068;Creature/LunarGoatPet/LunarGoatPet_8518068.blp
 8518070;Creature/LunarGoatPet/LunarGoatPet_8518070.blp
-8518072;Creature/LunarGoatPet/LunarGoatPet_8518072.blp
 8518076;Creature/LunarGoatPet/LunarGoatPet_8518076.blp
 8518077;Creature/LunarGoatPet/LunarGoatPet_8518077.blp
 8518080;Creature/LunarGoatPet/LunarGoatPet_8518080.blp
