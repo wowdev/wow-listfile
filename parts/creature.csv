@@ -48903,7 +48903,7 @@
 2564526;creature/kezancrowdpummeler_gallywix/AlphaMask_VerticalGradient.blp
 2564527;creature/kezancrowdpummeler_gallywix/7fx_alphamask_glow_pala.blp
 2564528;creature/kezancrowdpummeler_gallywix/Lightning_Spike_SpriteSheet_Radial.blp
-2564530;creature/kezancrowdpummeler_gallywix/8xp_mechagonarena_lightningidle01.blp
+2564530;creature/kezancrowdpummeler_gallywix/8FX_Lightning_Scroll_Brushed.blp
 2564531;creature/kezancrowdpummeler_gallywix/7fx_alphamask_glow_blue3.blp
 2564533;creature/kezancrowdpummeler_gallywix/lightning_large_02.blp
 2564534;creature/kezancrowdpummeler_gallywix/beam_lightning_01.blp
@@ -59491,6 +59491,7 @@
 4036733;creature/sylvanasbanshee/Smoke_Loose_02_256_Blend.blp
 4036735;creature/sylvanasbanshee/8FX_BloodBlur_A.blp
 4036739;creature/sylvanasbanshee/Smoke_Soft_01.blp
+4036741;creature/sylvanasbanshee/9FX_Anima_Smoke_Rev_01.blp
 4036743;creature/sylvanasbanshee/flash_plain_directed_centered_ba_softer.blp
 4036745;creature/fishpterois/fishpterois_blue.blp
 4036746;creature/fishpterois/fishpterois_green.blp
@@ -66555,6 +66556,7 @@
 5000486;Creature/MurkyYsera/grey50percentsquare16x16.blp
 5000489;Creature/MurkyYsera/8FX_Fire_Toon_BW_Contrast.blp
 5000490;Creature/MurkyYsera/7FX_AlphaMask_Glow_Blur.blp
+5000492;Creature/MurkyYsera/9FX_Eclipse_Moon.blp
 5000494;Creature/MurkyYsera/aura_square2.blp
 5000496;Creature/MurkyYsera/Urn_Mist_Flipped_Grey_Thicker.blp
 5000497;Creature/MurkyYsera/AlphaMask_VerticalGradient.blp
@@ -71875,6 +71877,7 @@
 5753691;Creature/OwlDragonMount/8fx_jaina_rune01.blp
 5753892;Creature/CelestialPandarenSerpentPet/CelestialPandarenSerpentPet.m2
 5753918;Creature/OwlDragonMount/8fx_BloodBlur_b.blp
+5753919;Creature/OwlDragonMount/9FX_Anima_Smoke_Rev_01.blp
 5754534;Creature/CelestialPandarenSerpentPet/star11b.blp
 5754536;Creature/CelestialPandarenSerpentPet/T_VFX_FLARE05_32.blp
 5754537;Creature/CelestialPandarenSerpentPet/star2_32.blp
@@ -76572,6 +76575,7 @@
 6651370;Creature/GoblinShredderMechBoss/8fx_muzzleflare_stylized_a.blp
 6651372;Creature/GoblinShredderMechBoss/8FX_Basic_Spark_Sheet_GrayScale.blp
 6651376;Creature/GoblinShredderMechBoss/Gray8x8.blp
+6651378;Creature/GoblinShredderMechBoss/9FX_Somic_Bar_Lines.blp
 6651380;Creature/GoblinShredderMechBoss/8fx_cloud_gradientvertical.blp
 6651384;Creature/GoblinShredderMechBoss/7FX_HeroAura_Shadowflame52.blp
 6651390;Creature/GoblinShredderMechBoss/flare1_tc_witchmagicspirit.blp
@@ -79416,6 +79420,7 @@
 7152584;Creature/IGC_Wrathion3/IGC_Wrathion3.m2
 7152708;Creature/DragonHawk2LightMount/8FX_Painted_CloudScroll_ThickAlpha_512.blp
 7152709;Creature/DragonHawk2LightMount/Gray8x8.blp
+7152711;Creature/DragonHawk2LightMount/11GFX_Holy_Alphamask_LightCast.blp
 7152712;Creature/DragonHawk2LightMount/7fx_energyscroll_desat.blp
 7152713;Creature/DragonHawk2LightMount/9FX_HeroAura_RibbonMask_14_Gradual_Blend.blp
 7152714;Creature/DragonHawk2LightMount/textureblendset_4194.blp
@@ -80329,6 +80334,7 @@
 7304552;Creature/BullMount/Gray8x8.blp
 7304553;Creature/BullMount/9FX_Constellar_Stars.blp
 7304554;Creature/BullMount/7FX_Crystal_Geometric_Small_02.blp
+7304555;Creature/BullMount/9FX_AlphaMask_BrighterA_Desat.blp
 7304556;Creature/BullMount/7FX_EnergyScroll_Gray_Bright_02.blp
 7304557;Creature/BullMount/urn_mist_flipped_azerite.blp
 7304558;Creature/BullMount/Smoke_Soft_01.blp
@@ -80354,12 +80360,14 @@
 7304582;Creature/BullMount/Ring_Distortion_01.blp
 7304583;Creature/BullMount/7FX_AlphaMask_Glow.blp
 7304584;Creature/BullMount/7FX_LightRaySup_Full2.blp
+7304585;Creature/BullMount/9FX_Somic_Bar_Lines.blp
 7304586;Creature/BullMount/7FX_LightRaysUp_A_90.blp
 7304587;Creature/BullMount/7FX_AlphaMask_Glow_512_02.blp
 7304588;Creature/BullMount/8FX_AlphaMask_SharpLarge_A.blp
 7304589;Creature/BullMount/9FX_NebulaClouds_A.blp
 7304590;Creature/BullMount/White_64.blp
 7304591;Creature/BullMount/Fog_Mask_Opaque.blp
+7304592;Creature/BullMount/9FX_Eclipse_Moon_Umbra.blp
 7304593;Creature/BullMount/8FX_AlphaMask_Void_Circle.blp
 7307304;Creature/WarpstalkerMount/WarpstalkerMount_Blue.blp
 7307356;Creature/WarpstalkerMountBC/WarpstalkerMountBC_Armor_Blue.blp
@@ -81322,6 +81330,7 @@
 7464968;Creature/DarkwellPhoenixMount/white8x8.blp
 7464969;Creature/DarkwellPhoenixMount/DarkwellPhoenixMount_Dark_Feathers.blp
 7464970;Creature/DarkwellPhoenixMount/smoke_soft_01.blp
+7464971;Creature/DarkwellPhoenixMount/8FX_Painted_CloudScroll_ThickAlpha_512_Chromatic.blp
 7464972;Creature/DarkwellPhoenixMount/grey50percentsquare16x16_a.blp
 7464974;Creature/DarkwellPhoenixMount/10FX_Void_Stars.blp
 7464975;Creature/DarkwellPhoenixMount/gray_64.blp
@@ -81336,6 +81345,7 @@
 7464998;Creature/DarkwellPhoenixMount/DarkwellPhoenixMount_Dark.blp
 7465328;Creature/Phoenix2Darkwell/white8x8.blp
 7465330;Creature/Phoenix2Darkwell/smoke_soft_01.blp
+7465331;Creature/Phoenix2Darkwell/8FX_Painted_CloudScroll_ThickAlpha_512_Chromatic.blp
 7465332;Creature/Phoenix2Darkwell/grey50percentsquare16x16_a.blp
 7465334;Creature/Phoenix2Darkwell/10FX_Void_Stars.blp
 7465335;Creature/Phoenix2Darkwell/gray_64.blp
@@ -84448,6 +84458,7 @@
 7949375;Creature/DarkwellPhoenixMount2/DarkwellPhoenixMount2_Saddle.blp
 7949379;Creature/DarkwellPhoenixMount2/White8x8.blp
 7949381;Creature/DarkwellPhoenixMount2/Smoke_Soft_01.blp
+7949382;Creature/DarkwellPhoenixMount2/8FX_Painted_CloudScroll_ThickAlpha_512_Chromatic.blp
 7949383;Creature/DarkwellPhoenixMount2/grey50percentSquare16x16_A.blp
 7949385;Creature/DarkwellPhoenixMount2/10FX_Void_Stars.blp
 7949386;Creature/DarkwellPhoenixMount2/Gray_64.blp
@@ -85838,6 +85849,7 @@
 8601085;Creature/MurlocChenBrewmaster_C60/MurlocChenBrewmaster_C60_lod01.skin
 8601086;Creature/MurlocChenBrewmaster_C60/MurlocChenBrewmaster_C60_lod02.skin
 8601087;Creature/MurlocChenBrewmaster_C60/MurlocChenBrewmaster_C60_lod03.skin
+8613304;Creature/AzeritePegasusMount/WispyMagic_Vert_AzeriteMist_BlueRotate_128_Brighter01.blp
 8617952;Creature/IGC_1220_Brinthe/IGC_1220_Brinthe1452-01.anim
 8617953;Creature/IGC_1220_Brinthe/IGC_1220_Brinthe1452-02.anim
 8617954;Creature/IGC_1220_Brinthe/IGC_1220_Brinthe1452-03.anim
@@ -86072,6 +86084,7 @@
 8711897;Creature/FlyingGlassElemental/7FX_EnergyScroll_Gray_Bright.blp
 8711898;Creature/FlyingGlassElemental/7FX_AlphaMask_Glow_01.blp
 8711901;Creature/FlyingGlassElemental/7FX_EnergyScroll_Gray_03.blp
+8711903;Creature/FlyingGlassElemental/9FX_AlphaMask_BrighterA_Desat.blp
 8711909;Creature/FlyingGlassElemental/7fx_energybeamhoritiled_small_desat.blp
 8711911;Creature/FlyingGlassElemental/WispyMagic_Vert_AzeriteMist_Blue_128_LessAlpha_Sphere_Grey.blp
 8711912;Creature/FlyingGlassElemental/Gray8x8.blp

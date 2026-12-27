@@ -184843,7 +184843,7 @@
 3447832;item/objectcomponents/head/helm_leather_revendreth_d_01_wo_m.m2
 3447833;item/objectcomponents/head/helm_leather_revendreth_d_01_wo_f.m2
 3447834;item/objectcomponents/head/helm_leather_revendreth_d_01_za_m.m2
-3447835;item/objectcomponents/collections/Leather_Revendreth_D_01_Za_f.m2
+3447835;item/objectcomponents/head/Helm_Leather_Revendreth_D_01_Za_f.m2
 3447836;item/objectcomponents/shoulder/shoulder_leather_revendreth_d_01_l.m2
 3447837;item/objectcomponents/shoulder/shoulder_leather_revendreth_d_01_r.m2
 3447838;item/objectcomponents/waist/buckle_leather_revendreth_d_01.m2
@@ -185679,8 +185679,8 @@
 3484560;item/objectcomponents/head/helm_cloth_gilneashat_a_02baked.m2
 3486055;item/objectcomponents/weapon/polearm_2h_maldraxxus_d_01.m2
 3486056;item/objectcomponents/weapon/polearm_2h_maldraxxusguard_d_01.m2
-3486058;item/objectcomponents/weapon/bullet_firearm_2h_maldraxxus_d_01.m2
-3486125;item/objectcomponents/weapon/bullet_firearm_2h_maldraxxus_d_0100.skin
+3486058;item/objectcomponents/ammo/bullet_firearm_2h_maldraxxus_d_01.m2
+3486125;item/objectcomponents/ammo/bullet_firearm_2h_maldraxxus_d_0100.skin
 3486869;item/objectcomponents/weapon/polearm_2h_maldraxxus_d_0100.skin
 3486873;item/objectcomponents/weapon/polearm_2h_maldraxxusguard_d_0100.skin
 3486893;item/objectcomponents/weapon/Polearm_2H_Maldraxxus_D_01_Black.blp
