@@ -468,7 +468,7 @@ namespace ListfileTool
 
             sourceListfile = sourceListfile.Where(x => !placeholderFiles.ContainsKey(x.Key)).ToDictionary(x => x.Key, x => x.Value);
 
-            File.WriteAllText(Path.Combine(outputDir, "placeholder.csv"), string.Join("\r\n", placeholderFiles.Select(x => x.Key + ";" + x.Value.Replace("\\", "/"))) + "\r\n");
+            File.WriteAllText(Path.Combine(outputDir, "placeholder.csv"), string.Join("\r\n", placeholderFiles.OrderBy(x => x.Key).Select(x => x.Key + ";" + x.Value.Replace("\\", "/"))) + "\r\n");
 
             var splitFilters = new string[] { "creature", "item", "spells", "sound", "interface", "world/maps", "world/wmo", "world/minimaps", "world/" };
 
@@ -582,7 +582,7 @@ namespace ListfileTool
                     }
                 }
 
-                foreach(var remainingLookup in lookups)
+                foreach (var remainingLookup in lookups)
                     unkLookups.TryAdd(remainingLookup.Key, remainingLookup.Value);
 
                 unkLookups = unkLookups.OrderBy(x => x.Key).ToDictionary(x => x.Key, x => x.Value);
