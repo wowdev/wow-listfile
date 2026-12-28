@@ -20129,6 +20129,7 @@
 2126808;spells/urn_mist_flipped_warlock_shadow.blp
 2126809;SPELLS/7FX_EnergyBeam_Desat_256.blp
 2126811;Spells/7FX_EnergyBeam_Desat_SharpBlend_256.blp
+2126812;Spells/WispyMagic_Hori_ShadowDouble_128.blp
 2126817;spells/7fx_shadow_core.blp
 2126818;spells/urn_mist_flipped_warlock_fel.blp
 2126819;spells/flare1_tc_fel.blp
@@ -20159,6 +20160,7 @@
 2128589;spells/8fx_mythrax_debuff01.m2
 2128590;spells/8fx_mythrax_debuff0200.skin
 2128591;spells/8fx_mythrax_debuff0100.skin
+2128651;Spells/WispyMagic_Vert_ShadowDouble_128.blp
 2128652;spells/fire_stylized_mod2x_a_shadowwarlock_v2.blp
 2128658;spells/cfx_warlock_demonboltecho_missile.m2
 2128660;spells/cfx_warlock_demonboltecho_missile00.skin
@@ -20489,6 +20491,7 @@
 2175348;spells/cfx_warlock_genericportalfel_petsummon_world00.skin
 2175350;spells/cfx_warlock_genericportalshadow_petsummon_world.m2
 2175352;spells/cfx_warlock_genericportalshadow_petsummon_world00.skin
+2175442;Spells/WispyMagic_Hori_RedDouble_128.blp
 2175444;spells/urn_mist_flipped_warlock_redshadow.blp
 2175446;spells/7FX_Arcane_Starfield_RedBlight.blp
 2175448;Spells/cfx_warlock_summoningstone01_horntexture.blp
@@ -21535,6 +21538,7 @@
 2199510;SPELLS/SpellObject_InvisibleTrap00.skin
 2199511;SPELLS/SpellObject_InvisibleTrap.m2.meta
 2199925;Spells/8FX_Decal_FrostGray.blp
+2199926;Spells/8FX_Decal_FrostMod_A.blp
 2200320;spells/8fx_kultiras_stormsage_buff_state.m2
 2200390;spells/8fx_kultiras_stormsage_buff_state00.skin
 2200494;spells/ring_ani01_alpha.blp
@@ -22196,6 +22200,7 @@
 2484354;spells/8fx_jaina_freezingblast_impactworld03.skin
 2486681;spells/8fx_vaultguardian_diamondshield_state.m2
 2486683;spells/8fx_vaultguardian_diamondshield_state00.skin
+2486685;Spells/7FX_Wavey_Mask_Horizontal_BlueBlend.blp
 2486686;spells/8fx_energygeo_a.blp
 2486828;spells/8fx_vaultguardian_topazbuff_state.m2
 2486830;spells/8fx_vaultguardian_topazbuff_state00.skin
@@ -22275,6 +22280,7 @@
 2495184;spells/7fx_heroaura_shadowflame2.blp
 2495185;spells/8fx_nightelf_moonwell_lunar_dark00.skin
 2495253;spells/8fx_alphamask_blob_a.blp
+2495255;Spells/8FX_WaveyCappedBright_A.blp
 2495350;spells/8fx_generic_necromancy_nova_raidlow.m2
 2495352;spells/8fx_generic_necromancy_nova_raidlow00.skin
 2495357;spells/8fx_generic_geoanimatedlightning_strike.m2
