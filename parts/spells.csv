@@ -22193,7 +22193,9 @@
 2484188;spells/8fx_jaina_icetomb_state00.skin
 2484189;spells/8fx_jaina_icetomb_state01.skin
 2484190;spells/8fx_zuldazarraid_monkmage_orb_untargetable00.skin
+2484347;Spells/7FX_LightRaysBoth_Bright.blp
 2484348;Spells/8FX_HalfArcMask_Harder.blp
+2484349;Spells/7FX_LightRaysBoth_Harsh.blp
 2484350;spells/8fx_ice01.blp
 2484351;spells/8fx_jaina_freezingblast_impactworld00.skin
 2484352;spells/8fx_jaina_freezingblast_impactworld01.skin
@@ -30033,6 +30035,7 @@
 4637450;spells/CFX_Mage_ArcaneSurge_Precast_lod03.skin
 4637451;Spells/AuraRune_Arcane_03.blp
 4637455;SPELLS/10FX_Gray_Fresnel_Scarf02.blp
+4637456;Spells/10FX_BlurEnergy_Pink_ALift.blp
 4637457;spells/CFX_Mage_ArcaneSurge_Impact00.skin
 4637458;spells/CFX_Mage_ArcaneSurge_Impact_lod01.skin
 4637459;spells/CFX_Mage_ArcaneSurge_Impact_lod02.skin

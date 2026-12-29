@@ -682,8 +682,6 @@
 2482699;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2482699.blp
 2482700;World/WMO/Dungeon/MechagonDungeon/8DU_MechagonDungeon_Main01_2482700.blp
 2484182;spells/8fx_jaina_icefall_precast_2_2484182.blp
-2484347;spells/8fx_jaina_crystallinedust_impactworld_8_2484347.blp
-2484349;spells/cfx_azerite_speakersboon_crystal_major_state_6_2484349.blp
 2484372;World/Expansion07/Doodads/NightElf/8ne_nazjatar_walllight01_wrecked_0_2484372.blp
 2484374;World/Expansion07/Doodads/NightElf/8ne_nazjatar_light01_wrecked_2_2484374.blp
 2484446;World/WMO/Expansion07/Nazjatar/8NZJ_Nazjatar_Boulder32_2484446.blp
@@ -63057,7 +63055,6 @@
 4637452;Spells/11FX_ArcaneDagger_Missile01_4637452.blp
 4637453;Spells/FX_AegisguardCanister_Aura_4637453.blp
 4637454;Spells/11FX_EcoDomeAldani_TaahbatandAwazj_WarpStrike_Missile_4637454.blp
-4637456;Spells/11FX_Warp_Aura_4637456.blp
 4637470;Spells/11FX_EcoDomeAldani_TaahbatandAwazj_WarpStrike_Missile_4637470.blp
 4637483;spells/CFX_Rogue_Deathmark_Aura_4637483.blp
 4637492;world/wmo/expansion09/BlackCitadel/10BC_BlackCitadel_TowerMedium01_Ruined01_4637492.blp
@@ -129653,7 +129650,6 @@
 6105154;spells/11FX_UndermineRaid_RikReverb_ResonantEchoes_Aura_6105154.blp
 6105157;spells/FX_ColdflameTempest_Precast_6105157.blp
 6105542;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Rod01_6105542.blp
-6105546;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Forcefield09_6105546.blp
 6105547;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Forcefield09_6105547.blp
 6105549;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Forcefield09_6105549.blp
 6105550;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Forcefield09_6105550.blp
@@ -134721,7 +134717,6 @@
 6254332;Item/ObjectComponents/weapon/mace_1h_etherealdefense_b_01_6254332.blp
 6254336;Item/ObjectComponents/weapon/mace_1h_etherealdefense_b_01_6254336.blp
 6254383;Item/ObjectComponents/shield/shield_1h_etherealdefense_b_01_6254383.blp
-6254387;Item/ObjectComponents/shield/shield_1h_etherealdefense_b_01_6254387.blp
 6254388;Item/ObjectComponents/shield/shield_1h_etherealdefense_b_01_6254388.blp
 6254412;Item/ObjectComponents/weapon/staff_2h_etherealdefense_b_01_6254412.blp
 6254417;Item/ObjectComponents/weapon/knife_1h_etherealtool_b_01_6254417.blp
@@ -143160,7 +143155,7 @@
 6692703;spells/wispymagic_vert_azeritemist_blue_128_greyrotate_6692703.blp
 6692766;World/Expansion10/Doodads/Ethereal/10FX_Blue_Fresnel_Scarf_6692766.blp
 6692768;World/Expansion10/Doodads/Ethereal/8FX_General_WindTile_B_Arcane_6692768.blp
-6692770;World/Expansion10/Doodads/Ethereal/11ET_Ethereal_Forcefield03_6692770.blp
+6692770;World/Expansion10/Doodads/Ethereal/7FX_LightRaysBoth_Bright_6692770.blp
 6692773;World/Expansion10/Doodads/Dungeon/EtherealRaid/11DU_EtherealRaid_Main_Pipe01_6692773.blp
 6692775;World/Expansion10/Doodads/Dungeon/EtherealRaid/11DU_EtherealRaid_Decor_Pad01_6692775.blp
 6692777;World/Expansion10/Doodads/Dungeon/EtherealRaid/11DU_EtherealRaid_Decor_Pad01_6692777.blp
@@ -182755,7 +182750,6 @@
 7472978;Sound/Creature/6984000/6984000_fidget_7472978.ogg
 7473065;Spells/FX_Starsplinter_AreaTrigger_7473065.blp
 7473283;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/10XP_Generic_Toy_DragonPillarToy01_Gold_7473283.blp
-7473285;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/10XP_Generic_Toy_DragonPillarToy01_Gold_7473285.blp
 7473288;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/10XP_Generic_Toy_DragonPillarToy01_Gold_7473288.blp
 7473290;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/10XP_Generic_Toy_DragonPillarToy01_Gold_7473290.blp
 7473299;World/Expansion10/Doodads/10XP_Generic_Toy_DragonPillarToy01/10XP_Generic_Toy_DragonPillarToy01_Blue_7473299.blp
