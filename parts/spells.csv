@@ -20006,6 +20006,7 @@
 2111473;spells/8fx_mythrax_awakening_precast02.skin
 2111601;spells/8fx_mythrax_awakening_cast.m2
 2111602;spells/8fx_mythrax_awakening_cast00.skin
+2113595;Spells/WispyMagic_Vert_AzeriteMist_Yellow_128_MoltenDouble.blp
 2113597;spells/dissolvemask_granite_lift.blp
 2114552;spells/textures/alphamasks/7fx_alphamask_glow_red.blp
 2114689;spells/7fx_energyscroll_holy_des.blp
@@ -20122,6 +20123,7 @@
 2126415;spells/starfield04_v5.blp
 2126417;spells/cinematics_donotuse.blp
 2126418;spells/cinematicsalpha_donotuse.blp
+2126785;Spells/WispyMagic_Vert_WarlockFel_Rotate_128.blp
 2126786;spells/cloud_pyroclastic_fel_warlock_lessnoise.blp
 2126804;Spells/Wispymagic_Hori_VoidDouble_128.blp
 2126805;spells/7FX_Desat_Ghostly_CyanDouble.blp
@@ -20130,11 +20132,14 @@
 2126809;SPELLS/7FX_EnergyBeam_Desat_256.blp
 2126811;Spells/7FX_EnergyBeam_Desat_SharpBlend_256.blp
 2126812;Spells/WispyMagic_Hori_ShadowDouble_128.blp
+2126813;Spells/Energy1B_WarlockVoidDark_NoAlpha.blp
+2126814;Spells/Energy1B_WarlockShadowDark_NoAlpha.blp
 2126817;spells/7fx_shadow_core.blp
 2126818;spells/urn_mist_flipped_warlock_fel.blp
 2126819;spells/flare1_tc_fel.blp
 2126820;spells/fire_sharp_brighter_mod2x_fel_doublealpha.blp
 2126821;spells/fire_sharp_brighter_mod2x_fel.blp
+2126822;Spells/Energy1B_WarlockFel_NoAlpha.blp
 2126823;spells/7fx_fel_core.blp
 2126960;spells/7fx_targetred.blp
 2127026;spells/flare_grey2.blp
@@ -20912,6 +20917,7 @@
 2189495;Spells/BLOBS2.BLP.meta
 2189496;SPELLS/UnholyShackles_State_Base.m2.meta
 2189525;SPELLS/CorrosiveSandBreath.m2.meta
+2189528;Spells/Fire_SmokeFire_YellowRed_AlphaLift.blp
 2189551;Spells/STAR8.BLP.meta
 2189552;SPELLS/Purge_Impact_Chest.m2.meta
 2189577;Spells/SKULLWHITE.BLP.meta
@@ -21537,6 +21543,7 @@
 2199509;SPELLS/SpellObject_InvisibleTrap.m2
 2199510;SPELLS/SpellObject_InvisibleTrap00.skin
 2199511;SPELLS/SpellObject_InvisibleTrap.m2.meta
+2199924;Spells/8FX_Decal_FrostCracks_A.blp
 2199925;Spells/8FX_Decal_FrostGray.blp
 2199926;Spells/8FX_Decal_FrostMod_A.blp
 2200320;spells/8fx_kultiras_stormsage_buff_state.m2
@@ -21576,6 +21583,7 @@
 2202543;spells/8fx_voldun_dunegorgerkraulok_sonicbellow_missile00.skin
 2202544;spells/8fx_motherload_echoblade00.skin
 2202570;spells/7fx_energyring_tileorangered3_recklessness.blp
+2202649;Spells/8FX_EnergyTileA_Blue_AlphaLift.blp
 2202651;Spells/8FX_Lightning_Blue_AlphaLift.blp
 2202653;spells/7fx_arcane_wisps_hunter.blp
 2202655;Spells/7FX_Ribbon_GreenHunter.blp
@@ -21969,6 +21977,7 @@
 2445749;spells/8fx_generic_necromancy_beamemitter.m2
 2445752;spells/8fx_generic_necromancy_beamemitter00.skin
 2445796;Spells/8FX_ArcaneNecroBright_A.blp
+2445798;Spells/8FX_Beam_NecroThick_A.blp
 2445892;spells/tigerloa_small.blp
 2445901;spells/7fx_energyscroll_paladin_v_bright_thick.blp
 2445950;spells/7fx_energyscroll_paladin_v_darkdesat.blp
@@ -22040,6 +22049,7 @@
 2458582;spells/8xp_gnome_azeritedetectormap03.blp
 2458583;spells/8fx_mekkatorque_shrinkray00.skin
 2458591;spells/8fx_gnome_klaxonmap01.blp
+2458592;Spells/8GN_Gnome_Glow_Blank.blp
 2458593;spells/gnome_icons_glow.blp
 2458594;spells/7fx_targetspore4.blp
 2458595;spells/gnome_icons.blp
@@ -22161,6 +22171,7 @@
 2480171;Spells/8FX_LongThin_Horizontal.blp
 2480172;Spells/8FX_Plane_Glow_Bright.blp
 2480173;spells/8fx_zuldazarraid_monkmage_combowall00.skin
+2480174;Spells/8FX_FlameMask_Short_A.blp
 2480176;spells/8fx_coin_trailscroll.blp
 2480349;spells/8fx_vaultguardian_coinmeteor_impact.m2
 2480351;spells/8fx_vaultguardian_coinmeteor_impact00.skin
@@ -22394,6 +22405,7 @@
 2510380;spells/8fx_jainaraid_tranout00.skin
 2510385;spells/7fx_crystal_geometric_invert_128.blp
 2510386;spells/blurry_scroll_bright.blp
+2510389;Spells/7FX_EnergyScroll_HolyDarkDouble_Dull.blp
 2510390;Spells/8FX_Consecration_HandSeal_Player.blp
 2510393;spells/8fx_fire_toon_holy_a.blp
 2510394;SPELLS/7FX_EnergyScroll_Paladin_V_HolyComboWings.blp
@@ -22450,6 +22462,7 @@
 2530391;spells/8fx_generic_necromancy_root_state01.skin
 2530514;spells/8fx_painted_rocks_gray_2x2.blp
 2530515;spells/8fx_warfronts_ivus_earth_shockwave00.skin
+2530673;Spells/WispyMagic_Vert_AzeriteMist_Blue_128_SnowGround.blp
 2530674;spells/7fx_smoketile_bright_na_horizontal3.blp
 2530675;spells/mask_fullscreen_01_scroll_a2.blp
 2530676;Spells/7FX_SmokeTile_Bright_Ice.blp
@@ -23519,6 +23532,7 @@
 3061966;spells/8fx_enchant_raf_short_down00.skin
 3061968;spells/8fx_enchant_raf_short_up00.skin
 3061971;Spells/8FX_ShadowRibbons_Bright.blp
+3061972;Spells/WispyMagic_Hori_WarlockShadow_Purple_Rotate_128_BlurFixed.blp
 3061973;Spells/Curse_Wispy_Vertical_Blur.blp
 3061974;SPELLS/8FX_ShadowClouds_A.blp
 3061976;SPELLS/8FX_ShadowClouds_ThickA.blp
@@ -23528,6 +23542,7 @@
 3062148;Spells/8FX_ShadowRibbons_Blura.blp
 3062150;Spells/WispyMagic_ShadowBlur_ALift.blp
 3062151;Spells/8FX_SphereMap_ShadowBright.blp
+3062153;Spells/Flash_Plain_Directed_Centered_FullSofter.blp
 3062155;SPELLS/7FX_Snow_ThickWhite.blp
 3062157;SPELLS/8fx_generic_shadow_impacthigh00.skin
 3062393;Spells/9fx_generic_aether_bastion_precasthand.m2
@@ -33551,6 +33566,7 @@
 5501525;Spells/Doodads/FB_ShadowEatAway_Warlock_Small_BA.blp
 5501526;Spells/Doodads/WispyMagic_Vert_Shadow_A_Gray.blp
 5501527;Spells/Doodads/wispymagic_hori_warlockshadow_purple_128.blp
+5501528;Spells/Doodads/WispyMagic_Hori_WarlockShadow_Purple_Rotate_128_BlurFixed.blp
 5501531;Spells/Doodads/11AT_Arathor_BrazierPurple0100.skin
 5501532;Spells/Doodads/11AT_Arathor_BrazierPurple01_lod01.skin
 5501533;Spells/Doodads/11AT_Arathor_BrazierPurple01_lod02.skin
@@ -38154,6 +38170,7 @@
 7446443;Spells/11FX_SquirrelFlying_Holy_Nova.m2
 7446444;Spells/11FX_SquirrelFlying_Arcane_Nova_Low.m2
 7447509;Spells/Prism_HolyPriest_DustyArea_GroundMaska.blp
+7447512;Spells/11FX_Squirrel_Mask_Holy_Energy_A.blp
 7447513;Spells/11FX_SquirrelFlying_Holy_Nova00.skin
 7447514;Spells/11FX_SquirrelFlying_Holy_Nova_lod01.skin
 7447515;Spells/11FX_SquirrelFlying_Holy_Nova_lod02.skin
@@ -38195,6 +38212,7 @@
 7455480;Spells/11FX_HorseDragonMount_MountSpecial_Base_Blue_lod01.skin
 7455481;Spells/11FX_HorseDragonMount_MountSpecial_Base_Blue_lod02.skin
 7455484;Spells/11FX_HorseDragonMount_MountSpecial_Base_Blue_lod03.skin
+7455514;spells/11FX_Squirrel_Shadow_EnergyAura_A.blp
 7455517;Spells/11FX_Squirrel_WarlockShadow_WispyMagic_A.blp
 7455519;Spells/11FX_SquirrelFlying_Shadow_Nova_Low00.skin
 7455520;Spells/11FX_SquirrelFlying_Shadow_Nova_Low_lod01.skin
@@ -38224,6 +38242,7 @@
 7456085;Spells/11FX_HorseDragonMount_MountSpecial_Breath_Yellow_lod03.skin
 7456101;Spells/12FX_Wispy_Gold_Thin_Desat.blp
 7456103;Spells/11FX_HorseDragonMount_Footprint_Yellow00.skin
+7456436;Spells/11FX_Squirrel_Frost_EnergyAura_A.blp
 7456439;Spells/11FX_Squirrel_Frost_Glow_A.blp
 7456442;Spells/11FX_Frost_Rune_A.blp
 7456444;Spells/11FX_SquirrelFlying_Frost_Nova_Low00.skin

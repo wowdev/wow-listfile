@@ -60164,6 +60164,7 @@
 4094816;creature/murkastrasza/7FX_Arc_FlowerRing_Full.blp
 4094817;creature/murkastrasza/7FX_AlphaMask_Glow.blp
 4094818;creature/murkastrasza/9FX_HeroAura_RibbonMask_YellowBlend.blp
+4094819;creature/murkastrasza/Fire_SmokeFire_YellowRed_AlphaLift.blp
 4094820;creature/murkastrasza/8FX_ScorchOut_A.blp
 4094905;creature/tyrande2/deathknighteyeglow.blp
 4095154;creature/progenitorwormpet/progenitorwormpet.m2
@@ -65435,6 +65436,7 @@
 4755162;Creature/MurkyYsera/7FX_Arc_FlowerRing_Full.blp
 4755163;Creature/MurkyYsera/7FX_AlphaMask_Glow.blp
 4755164;Creature/MurkyYsera/9FX_HeroAura_RibbonMask_YellowBlend.blp
+4755165;Creature/MurkyYsera/Fire_SmokeFire_YellowRed_AlphaLift.blp
 4755166;Creature/MurkyYsera/8FX_ScorchOut_A.blp
 4755167;Creature/MurkyYsera/ArmorReflect_Rainbow.blp
 4755168;Creature/MurkyYsera/OrbReflect_BabyEye_Additive.blp
@@ -67132,6 +67134,7 @@
 5099636;creature/dragonelementium/8fx_mask_glowgeneric_a_128_brighter.blp
 5099637;creature/dragonelementium/7fx_energyscroll_pinkpurple_dark_noa.blp
 5099639;creature/dragonelementium/Smoke_Loose_01.blp
+5099640;creature/dragonelementium/WispyMagic_Hori_WarlockShadow_Purple_Rotate_128_BlurFixed.blp
 5099641;creature/dragonelementium/wispymagic_hori_warlockshadow_purple_128.blp
 5099642;creature/dragonelementium/Bubble_Soft_Distortion.blp
 5099643;creature/dragonelementium/9FX_HeroAura_RibbonMask_02.blp
@@ -68192,6 +68195,7 @@
 5201962;creature/azmerlothmurlocpet/7FX_Arc_FlowerRing_Full.blp
 5201963;creature/azmerlothmurlocpet/7FX_AlphaMask_Glow.blp
 5201964;creature/azmerlothmurlocpet/9FX_HeroAura_RibbonMask_YellowBlend.blp
+5201965;creature/azmerlothmurlocpet/Fire_SmokeFire_YellowRed_AlphaLift.blp
 5201966;creature/azmerlothmurlocpet/8FX_ScorchOut_A.blp
 5201967;creature/azmerlothmurlocpet/ArmorReflect4.blp
 5201969;creature/azmerlothmurlocpet/azmerlothmurlocpet00.skin
@@ -72604,6 +72608,7 @@
 5833481;Creature/DireKobold/Fire_FlameLicks_DissolveFBs_Blend.blp
 5833482;Creature/DireKobold/WispyMagic_Vert_Grey.blp
 5834792;Creature/MurlocBabyThrall/9FX_HeroAura_RibbonMask_YellowBlend.blp
+5834794;Creature/MurlocBabyThrall/Fire_SmokeFire_YellowRed_AlphaLift.blp
 5834795;Creature/MurlocBabyThrall/MurlocBabyThrall_Skin.blp
 5834796;Creature/MurlocBabyThrall/ArmorReflect4.blp
 5834798;Creature/MurlocBabyThrall/OrbReflect_BabyEye_Additive.blp
@@ -81304,6 +81309,7 @@
 7456406;Creature/SquirrelFlyingMount/8FX_ShadowEmbers_A.blp
 7456407;Creature/SquirrelFlyingMount/8FX_ShadowClouds_A.blp
 7456408;Creature/SquirrelFlyingMount/Smoke_Loose_01.blp
+7456409;Creature/SquirrelFlyingMount/WispyMagic_Hori_WarlockShadow_Purple_Rotate_128_BlurFixed.blp
 7456410;Creature/SquirrelFlyingMount/wispymagic_hori_warlockshadow_purple_128.blp
 7456411;Creature/SquirrelFlyingMount/11FX_Arcane_Star_Core_A_Blue.blp
 7456412;Creature/SquirrelFlyingMount/Flares_Varied_ArcaneVariety_BA.blp

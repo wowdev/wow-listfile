@@ -173245,6 +173245,7 @@
 2923215;world/expansion07/doodads/fx/7fx_crystal_geometric2_blurred.blp
 2923217;world/expansion07/doodads/fx/nex_envmap01t.blp
 2923222;world/expansion07/doodads/fx/8FX_Basic_Spark_Sheet_blue.blp
+2923223;world/expansion07/doodads/fx/8GN_Gnome_Glow_Blank.blp
 2923224;world/expansion07/doodads/fx/8fx_cone_mask_light.blp
 2923225;world/expansion07/doodads/fx/t_vfx_border_slide.blp
 2923226;world/expansion07/doodads/fx/8fx_mechagon_energyshield0200.skin
@@ -174116,6 +174117,7 @@
 2982044;world/expansion08/doodads/vampire/9vm_vampire_rubblerocks01corner.m2
 2982052;world/expansion07/doodads/7FX_Strings2.blp
 2982053;world/expansion07/doodads/7FX_Crystal_Geometric2_Blurred.blp
+2982056;world/expansion07/doodads/8GN_Gnome_Glow_Blank.blp
 2982058;world/expansion07/doodads/8fx_cone_mask_light.blp
 2982059;world/expansion07/doodads/8xp_mechagonarena_pvpdoor0100.skin
 2982068;world/expansion08/doodads/castlezone/9cas_feralroot_b04_ash00.skin
@@ -212608,6 +212610,7 @@
 4066490;world/expansion08/doodads/maw/cloud_soft_mod2x_darkspirit_light.blp
 4066491;world/expansion08/doodads/maw/Snowflake_Flipping_01.blp
 4066492;world/expansion08/doodads/maw/wispymagic_vert_azeritemist_blue_128_greyrotate_solid.blp
+4066494;world/expansion08/doodads/maw/WispyMagic_Vert_AzeriteMist_Blue_128_SnowGround.blp
 4066611;World/MapTextures/2482/2482_42_29_n.blp
 4066613;World/MapTextures/2482/2482_43_29_n.blp
 4066615;World/MapTextures/2482/2482_44_29_n.blp
@@ -214279,6 +214282,7 @@
 4185884;world/expansion09/doodads/highlands/10hgl_pinecone_a01.m2
 4185885;world/expansion09/doodads/highlands/10hgl_pinecone_b01.m2
 4185886;world/expansion09/doodads/highlands/10hgl_pinecone_b02.m2
+4185920;world/expansion08/doodads/fx/7FX_EnergyScroll_HolyDarkDouble_Dull.blp
 4185925;world/expansion08/doodads/fx/7FX_AlphaMask_GlowBrightDonut_01.blp
 4185926;world/expansion08/doodads/fx/9fx_progenitor_forgeofafterlives_state00.skin
 4185927;world/expansion08/doodads/fx/9fx_progenitor_forgeofafterlives_state_lod01.skin
@@ -215370,6 +215374,7 @@
 4207463;world/expansion08/doodads/progenitor/9pg_progenitor_devouredenergyfx0300.skin
 4207466;world/expansion08/doodads/progenitor/9pg_progenitor_devouredenergyfx0200.skin
 4207467;world/expansion08/doodads/progenitor/9pg_progenitor_devouredenergyfx0100.skin
+4208119;world/expansion08/doodads/progenitor/7FX_EnergyScroll_HolyDarkDouble_Dull.blp
 4208681;world/expansion09/doodads/dragon/7FX_EnergyScroll_LightGreen.blp
 4208685;world/expansion09/doodads/dragon/10dg_dragon_rope01.m2
 4208686;world/expansion09/doodads/dragon/10dg_dragon_rope02.m2
@@ -242273,9 +242278,11 @@
 5014203;World/Expansion09/Doodads/Dungeon/8FX_AlphaMask_donutthick_outer.blp
 5014204;World/Expansion09/Doodads/Dungeon/8FX_ShadowRibbons_BlurA.blp
 5014205;World/Expansion09/Doodads/Dungeon/Smoke_Loose_01.blp
+5014206;World/Expansion09/Doodads/Dungeon/WispyMagic_Hori_WarlockShadow_Purple_Rotate_128_BlurFixed.blp
 5014207;World/Expansion09/Doodads/Dungeon/wispymagic_hori_warlockshadow_purple_128.blp
 5014208;World/Expansion09/Doodads/Dungeon/8FX_ShadowEmbers_A.blp
 5014209;World/Expansion09/Doodads/Dungeon/8FX_ShadowClouds_A.blp
+5014210;World/Expansion09/Doodads/Dungeon/Flash_Plain_Directed_Centered_FullSofter.blp
 5014211;World/Expansion09/Doodads/Dungeon/7FX_Snow_ThickWhite.blp
 5014212;World/Expansion09/Doodads/Dungeon/7fx_alphamask_glowbright_black.blp
 5014213;World/Expansion09/Doodads/Dungeon/WispyMagic_ShadowBlur_ALift.blp
@@ -307562,6 +307569,7 @@
 7512924;World/MapTextures/2912/2912_53_07.blp
 7512926;World/MapTextures/2912/2912_54_07.blp
 7513158;World/Expansion11/Doodads/PlayerHousing/8FX_Basic_Spark_Sheet_blue.blp
+7513168;World/Expansion11/Doodads/PlayerHousing/8GN_Gnome_Glow_Blank.blp
 7513170;World/Expansion11/Doodads/PlayerHousing/8fx_cone_mask_light.blp
 7513177;World/Expansion11/Doodads/PlayerHousing/6HU_Garrison_BS_stump_forge_floor_texture.blp
 7513181;World/Expansion11/Doodads/PlayerHousing/7FX_Strings2.blp
